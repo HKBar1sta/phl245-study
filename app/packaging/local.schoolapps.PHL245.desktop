@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PHL245 Study
+Comment=Notes, flashcards, quizzes and logic practice for PHL245
+Exec=phl245-study
+Icon=local.schoolapps.PHL245
+Terminal=false
+Categories=Education;
+Keywords=logic;philosophy;flashcards;truth table;derivation;
+StartupNotify=true

@@ -1,0 +1,969 @@
+{
+ "note": "Derivation problems. source 'app': written for this app, validity checked by truth table in the tests. source 'lecture': the argument as typed on screen in the cited video. No solutions are stored: the checker only checks the student's own lines. For a lecture problem, 'rules' is 'basic' when the lecturer's own derivation on the board uses only the ten basic rules; whether the lecturer set it as a basic-rules problem is not always stated. 'no' (optional) lists the assumptions ('ass id', 'ass cd') the source exercise switches off, only where the exercise says so on screen (Logic 2010 Deriv 1.0003: 'ASS ID has been disabled for this problem', research/frames/HDmCo9bbWpA.md section 2). 'unit' (6 or 8; only on the predicate-logic problems, which have quantifiers) is the course unit of the cited lecture; those arguments are the ones the lecturer finishes on screen in Units 6 and 8, in lecture order, and their validity is checked in the tests by a board derivation the checker accepts (tests/fixtures/board_derivations_predicate.json) and by a search for a countermodel of size 1 to 3. For them 'basic' means the ten basic rules with ui, eg, ei and ud; qn and av are derived rules.",
+ "problems": [
+  {
+   "id": "dv-b1",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P → Q",
+    "P"
+   ],
+   "conclusion": "Q",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b2",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P → Q",
+    "∼Q"
+   ],
+   "conclusion": "∼P",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b3",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P ∧ Q"
+   ],
+   "conclusion": "Q ∧ P",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b4",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P ∨ Q",
+    "∼P"
+   ],
+   "conclusion": "Q ∨ R",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b5",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P ↔ Q",
+    "Q"
+   ],
+   "conclusion": "P",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b6",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "P → Q",
+    "Q → R",
+    "P"
+   ],
+   "conclusion": "R",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-b7",
+   "group": "Basic rules, direct derivation",
+   "premises": [
+    "∼∼P → Q",
+    "P"
+   ],
+   "conclusion": "Q",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-c1",
+   "group": "Conditional derivation",
+   "premises": [
+    "P → Q",
+    "Q → R"
+   ],
+   "conclusion": "P → R",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-c2",
+   "group": "Conditional derivation",
+   "premises": [
+    "P → (Q → R)"
+   ],
+   "conclusion": "P ∧ Q → R",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-c3",
+   "group": "Conditional derivation",
+   "premises": [],
+   "conclusion": "P → (Q → P)",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-i1",
+   "group": "Indirect derivation",
+   "premises": [
+    "P → Q",
+    "P → ∼Q"
+   ],
+   "conclusion": "∼P",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-i2",
+   "group": "Indirect derivation",
+   "premises": [
+    "∼P → P"
+   ],
+   "conclusion": "P",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-i3",
+   "group": "Indirect derivation",
+   "premises": [
+    "P ∨ Q",
+    "P → R",
+    "Q → R"
+   ],
+   "conclusion": "R",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-d1",
+   "group": "Deriving the derived rules with basic rules",
+   "premises": [
+    "∼(P → Q)"
+   ],
+   "conclusion": "P ∧ ∼Q",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-d2",
+   "group": "Deriving the derived rules with basic rules",
+   "premises": [
+    "∼(P ∨ Q)"
+   ],
+   "conclusion": "∼P ∧ ∼Q",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-d3",
+   "group": "Deriving the derived rules with basic rules",
+   "premises": [
+    "P → Q"
+   ],
+   "conclusion": "∼P ∨ Q",
+   "rules": "basic",
+   "source": "app"
+  },
+  {
+   "id": "dv-a1",
+   "group": "All rules",
+   "premises": [
+    "∼(P ∧ Q)",
+    "P"
+   ],
+   "conclusion": "∼Q",
+   "rules": "all",
+   "source": "app"
+  },
+  {
+   "id": "dv-a2",
+   "group": "All rules",
+   "premises": [
+    "∼(P ↔ Q)",
+    "P"
+   ],
+   "conclusion": "∼Q",
+   "rules": "all",
+   "source": "app"
+  },
+  {
+   "id": "dv-00HLGCZdYiQ-1",
+   "group": "From the lectures",
+   "premises": [
+    "W → ∼(S ∧ T)",
+    "∼S → ∼Z",
+    "∼T → ∼Z"
+   ],
+   "conclusion": "∼W ∨ ∼Z",
+   "rules": "all",
+   "source": "lecture",
+   "title": "Derivations in SL, part 3: 3.13 E2b",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "00:05"
+    }
+   ]
+  },
+  {
+   "id": "dv-00HLGCZdYiQ-2",
+   "group": "From the lectures",
+   "premises": [
+    "(X → ∼R) → ∼(Z → W)",
+    "∼(P ∨ W) ∨ Q",
+    "∼W → ∼(Z ∧ Q)"
+   ],
+   "conclusion": "∼P ∨ (Q ↔ R)",
+   "rules": "all",
+   "source": "lecture",
+   "title": "Derivations in SL, part 3: untitled (argument typed at top, no label)",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "00:05"
+    }
+   ]
+  },
+  {
+   "id": "dv-6OoV1YyMP-Y-1",
+   "group": "From the lectures",
+   "premises": [
+    "P → Q",
+    "R → ∼Q",
+    "∼R → ∼P"
+   ],
+   "conclusion": "∼P",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 1: opening slide sample derivation (typed)",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "dv-6OoV1YyMP-Y-2",
+   "group": "From the lectures",
+   "premises": [
+    "P → Q",
+    "R → ∼Q",
+    "∼S → R",
+    "P"
+   ],
+   "conclusion": "S",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 1: S 3.3 E2a",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "dv-6OoV1YyMP-Y-3",
+   "group": "From the lectures",
+   "premises": [
+    "Y",
+    "X → (Y → Z)",
+    "∼X → ∼W",
+    "W"
+   ],
+   "conclusion": "∼∼Z",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 1: S 3.3 E2b",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "dv-6OoV1YyMP-Y-4",
+   "group": "From the lectures",
+   "premises": [
+    "W → (X → ∼Y)",
+    "Z → Y",
+    "Z"
+   ],
+   "conclusion": "W → ∼X",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 1: CD Example 2",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "dv-6OoV1YyMP-Y-5",
+   "group": "From the lectures",
+   "premises": [
+    "P → ∼Q",
+    "R → Q",
+    "∼R → ∼P"
+   ],
+   "conclusion": "∼P",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 1: ID Example 1",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "dv-BlngZYYyD08-1",
+   "group": "From the lectures",
+   "premises": [
+    "P ∧ ∼R → T",
+    "(S ↔ T) ∧ ∼(P ∧ S)",
+    "∼P ∨ ∼R"
+   ],
+   "conclusion": "Z ∨ (P → W)",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 2: EG4",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "00:05"
+    }
+   ]
+  },
+  {
+   "id": "dv-BlngZYYyD08-2",
+   "group": "From the lectures",
+   "premises": [],
+   "conclusion": "P ∧ Q ↔ ∼(∼P ∨ ∼Q)",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivations in SL, part 2: T63",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "00:05"
+    }
+   ]
+  },
+  {
+   "id": "dv-GwdkzuCLgjo-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼(Z ↔ Q)",
+    "(X → ∼W) → ∼(R → ∼T)",
+    "∼(Z → P) → ∼(W ∧ X)",
+    "∼T"
+   ],
+   "conclusion": "∼(P ∨ Q) → S",
+   "rules": "all",
+   "source": "lecture",
+   "title": "All Rules 2: All Rules 2",
+   "cite": [
+    {
+     "v": "GwdkzuCLgjo",
+     "t": "00:02"
+    }
+   ]
+  },
+  {
+   "id": "dv-HDmCo9bbWpA-1",
+   "group": "From the lectures",
+   "premises": [
+    "P",
+    "R → ∼Q",
+    "P → Q"
+   ],
+   "conclusion": "∼R",
+   "rules": "basic",
+   "no": [
+    "ass id"
+   ],
+   "source": "lecture",
+   "title": "Derivation: Deriv 1.0003",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-HDmCo9bbWpA-2",
+   "group": "From the lectures",
+   "premises": [
+    "(P → Q) → ∼(Q → P)"
+   ],
+   "conclusion": "P → ∼Q",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Derivation: Deriv 1.031",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-k0fK1nfJ3Sk-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼(∼Z ↔ Q)",
+    "T ∨ ∼W",
+    "(T → S ∧ ∼Z) → ∼(W → R)",
+    "∼(T ∧ ∼R)"
+   ],
+   "conclusion": "P → Q ∨ ∼S",
+   "rules": "all",
+   "source": "lecture",
+   "title": "All Rules 1: All Rules 1",
+   "cite": [
+    {
+     "v": "k0fK1nfJ3Sk",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-NI1ZHlvxidk-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼P ∧ (∼Z → S)",
+    "W → ∼S",
+    "W ∨ P"
+   ],
+   "conclusion": "Z",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Indirect Derivation: Basic 10 ID"
+  },
+  {
+   "id": "dv-Qbwm-p78q54-1",
+   "group": "From the lectures",
+   "premises": [
+    "R ∧ ∼S"
+   ],
+   "conclusion": "(∼S → ∼R ∨ P) → P ∨ Q",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Conditional Derivation: Basic 10 CD",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-Ru-q3WycDro-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼(P ∧ Q)",
+    "∼Q → T",
+    "∼T"
+   ],
+   "conclusion": "∼P",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Contradiction Generators: Skill: Contradiction Generators (left example)",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-UvNOZhH0p2Q-1",
+   "group": "From the lectures",
+   "premises": [
+    "P ∧ ∼R",
+    "∼P ∨ S",
+    "Q → R",
+    "S ∧ ∼Q → W"
+   ],
+   "conclusion": "W ∨ ∼T",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Direct Derivation: Basic 10 DD",
+   "cite": [
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-vAZRacu3RIA-1",
+   "group": "From the lectures",
+   "premises": [
+    "(∼Q → P) ∧ (P → R)"
+   ],
+   "conclusion": "∼(P ↔ ∼Q) → W ∨ R",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Harder Basic Rules 2: Harder Basic Rules 2",
+   "cite": [
+    {
+     "v": "vAZRacu3RIA",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-Y1I_O48XGdM-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼(R → S) ∨ ∼(P → ∼T)",
+    "W ∨ X → ∼(T ↔ S)"
+   ],
+   "conclusion": "∼W ∨ T",
+   "rules": "all",
+   "source": "lecture",
+   "title": "All Rules 3: All Rules 3",
+   "cite": [
+    {
+     "v": "Y1I_O48XGdM",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-MD3rNgsj_qE-1",
+   "group": "From the lectures",
+   "premises": [
+    "∼Q → P",
+    "(R ∨ W → ∼S) ∧ (W ∨ ∼S)",
+    "(∼R → Q) → ∼P"
+   ],
+   "conclusion": "∼S ∧ (P ↔ ∼Q)",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Harder Basic Rules: Basic Rules 1",
+   "cite": [
+    {
+     "v": "MD3rNgsj_qE",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-cAKT6inHKUg-1",
+   "group": "From the lectures",
+   "premises": [],
+   "conclusion": "∼(P → Q) ↔ P ∧ ∼Q",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Theorem 1 Biconditional: Theorem Basic 1",
+   "cite": [
+    {
+     "v": "cAKT6inHKUg",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-93iVmELn4yY-1",
+   "group": "From the lectures",
+   "premises": [],
+   "conclusion": "P → (∼(Q ∨ ∼R) ∧ ∼(Z ↔ P) → ∼Z ∧ R)",
+   "rules": "basic",
+   "source": "lecture",
+   "title": "Theorem 2: Theorem Basic 2",
+   "cite": [
+    {
+     "v": "93iVmELn4yY",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "dv-2uF6WwyuT9g-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∀x(Fx → Gx)",
+    "Fa"
+   ],
+   "conclusion": "Ga",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Single Place Derivations in PL, part 1: D1 “Prove that this argument is valid” (typed slide)",
+   "cite": [
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "10:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-2uF6WwyuT9g-2",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∃x(Fx ∨ ∼Gx)",
+    "∀y(Fy → Ay)",
+    "∀zGz"
+   ],
+   "conclusion": "∼∀x∼Ax",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Single Place Derivations in PL, part 1: D2 notebook derivation (EI first)",
+   "cite": [
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "14:30"
+    }
+   ]
+  },
+  {
+   "id": "dv-2uF6WwyuT9g-3",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∃y∼Fy",
+    "∀x(Gx → Fx)",
+    "∀x∼(Hx ∧ ∼Gx)",
+    "∀y(Ly ∨ Hy)"
+   ],
+   "conclusion": "∃z(Lz ∨ Jz)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Single Place Derivations in PL, part 1: D3 notebook derivation (EG at the end)",
+   "cite": [
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "25:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-L0YtcJTSngk-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∃xFx → ∀y(Jy ∨ Hy)",
+    "∼∃xHx",
+    "∀x(Jx → Gx)"
+   ],
+   "conclusion": "∀x(Fx → Gx)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Single Place Derivations in PL, part 2: D3 derivation with UD",
+   "cite": [
+    {
+     "v": "L0YtcJTSngk",
+     "t": "06:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-L0YtcJTSngk-2",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∼∀x(Dx ∨ Ex)",
+    "∃x(Fx ↔ ∼Ex) → ∀zDz"
+   ],
+   "conclusion": "∃x∼Fx",
+   "rules": "all",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Single Place Derivations in PL, part 2: D4 derivation with QN",
+   "cite": [
+    {
+     "v": "L0YtcJTSngk",
+     "t": "18:00"
+    },
+    {
+     "v": "M8M46NecJU8",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-HEdbcNPX4Aw-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "Ha",
+    "∃w∃z(Hz ∧ ∼Gw) → ∀xAx",
+    "∃i∼Ai"
+   ],
+   "conclusion": "∀x∀y(Fx → Gy)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Double UD: Double UD (V)",
+   "cite": [
+    {
+     "v": "HEdbcNPX4Aw",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-joNLORjYtNk-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∀x∃y(Fx ∧ Gy)",
+    "∃w(Gw ∧ Fw) ↔ ∃y(Ay ∨ Hy)",
+    "∀x∼Ax"
+   ],
+   "conclusion": "∼∀y∼Hy",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Blind UI: Blind UI (V)",
+   "cite": [
+    {
+     "v": "joNLORjYtNk",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-xIWzzVU4lZ8-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∀x(Gx → Bx) → ∃xHx",
+    "∀xBx",
+    "∃x(Fx ↔ Ax)",
+    "∀yAy"
+   ],
+   "conclusion": "∃y∃x(Fx ∧ Hy)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Order Matters: Order Matters (V)",
+   "cite": [
+    {
+     "v": "xIWzzVU4lZ8",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-OROAXl9ND00-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∀x(Fx → Gx)",
+    "∀x(Gx → Hx)"
+   ],
+   "conclusion": "Fa → ∃x(Gx ∧ Hx)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "PL Derivations: Logic 2010 Deriv 3.004",
+   "cite": [
+    {
+     "v": "OROAXl9ND00",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-OROAXl9ND00-2",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∀x(Fx ↔ P)",
+    "∃xFx"
+   ],
+   "conclusion": "∀xFx",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "PL Derivations: Logic 2010 Deriv 3.010",
+   "cite": [
+    {
+     "v": "OROAXl9ND00",
+     "t": "05:30"
+    }
+   ]
+  },
+  {
+   "id": "dv-Z3QRzh-8dnk-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∼∃x(Ax ∧ Bx)",
+    "∀y(Ay ↔ ∼Cy)",
+    "∀y(Dy → By)",
+    "∼∀xCx"
+   ],
+   "conclusion": "∃x∼Dx",
+   "rules": "all",
+   "source": "lecture",
+   "unit": 6,
+   "title": "All Rules: Parsons 3.9 p.36",
+   "cite": [
+    {
+     "v": "Z3QRzh-8dnk",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-oUFrEfh5rOk-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [],
+   "conclusion": "∃x∼(Ax ∨ Gx) ∧ ∀y∼(By → Hy) → ∃x(Hx ↔ Ax)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Basic SP Derivation: Harder 3",
+   "cite": [
+    {
+     "v": "oUFrEfh5rOk",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-6rmpC2W5Qpo-1",
+   "group": "From the lectures, Unit 6 (quantifiers)",
+   "premises": [
+    "∃w(∼Fw ∨ Hw)",
+    "∃xGx → ∀y∼Dy",
+    "∀z((Az → Hz) → ∃yDy)"
+   ],
+   "conclusion": "∀y∼∀x(Fx ∧ Gy)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 6,
+   "title": "Basic SP Derivation 2: Basic Rules Derivation",
+   "cite": [
+    {
+     "v": "6rmpC2W5Qpo",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-E1weRMzM08I-1",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [
+    "∃x∀yL(b(x)yb(y))"
+   ],
+   "conclusion": "∃xL(xxb(x))",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 8,
+   "title": "EG and UD with Example: page 3 derivation",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "05:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-xrUthjZyFcU-1",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [
+    "∀x∃y∼(Fx ∨ Gy)",
+    "∃x(Fx ↔ Gx) → ∀x∃y∀zL(xyz)"
+   ],
+   "conclusion": "∃x∃yL(xyy)",
+   "rules": "all",
+   "source": "lecture",
+   "unit": 8,
+   "title": "All Rules Derivation: All Rules Derivation",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-mZjXO07Rk7o-1",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [
+    "∀z(∃wA(wz) → B(zz))",
+    "∀x∃y∀zH(xyz)",
+    "∃x∀y(H(xyy) → ∀z∼G(xz))",
+    "∀x∀y(A(xy) → ∼M(yx)) → ∼∃y∼G(yy)"
+   ],
+   "conclusion": "∼∀x(B(xx) → ∼∃zM(xz))",
+   "rules": "all",
+   "source": "lecture",
+   "unit": 8,
+   "title": "All Rules Harder: All Rules Harder",
+   "cite": [
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-IPKT1nKipkY-1",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [
+    "∃xFx",
+    "∀x∃y(Fx → Gy ∧ L(xy))",
+    "∀x∀y(L(xy) → ∼H(yx))"
+   ],
+   "conclusion": "∃x∃y(Gx ∧ ∼H(xy))",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 8,
+   "title": "Basic Derivation: S6.4EG1 (V)",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-inN_KiEZZ10-1",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [
+    "∀x∀y(Fx ∧ Fy → Fa(xy))",
+    "∃x(Fx ∧ ∀y(Fy → Ga(xy)))"
+   ],
+   "conclusion": "∃x(Fx ∧ Gx)",
+   "rules": "basic",
+   "source": "lecture",
+   "unit": 8,
+   "title": "Basic Derivation 2: Basic Derivation 2 (operation term)",
+   "cite": [
+    {
+     "v": "inN_KiEZZ10",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "dv-cR6P2O6bFlI-2",
+   "group": "From the lectures, Unit 8 (many-place predicates and operation terms)",
+   "premises": [],
+   "conclusion": "∃x∀zM(za(x)b(z)) → ∼∀x∃w∀y∼M(a(w)xy)",
+   "rules": "all",
+   "source": "lecture",
+   "unit": 8,
+   "title": "Test Level Derivations: Practice Test 2, problem 9 (Logic 2010)",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "06:30"
+    }
+   ]
+  }
+ ]
+}

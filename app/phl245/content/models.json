@@ -1,0 +1,580 @@
+{
+ "note": "Model problems for Unit 9 (finite models and truth-functional expansions). kind 'invalid': give a model with every premise true and the conclusion false; 'consistent': a model making every sentence true (one sentence: make it true); 'expansion': type the truth-functional expansion of each sentence over a UD of 'ud' members. source 'lecture': the sentences exactly as on the board of the cited video (research/frames/<video id>.md), with the UD size the lecturer uses; source 'app': written for this app, 'level' 1 (easy) to 3 (hard), 'ud' the size of universe at which a model was verified to exist. No models or expansions are stored: the tests (tests/test_models_content.py) re-verify by search that every invalid and consistent problem has a model within its 'ud', and the lecturer's own final models are in tests/fixtures/board_models.json. Skipped: Logic 2010's second demo problem (aKO7Th4nYg4, Inval 4.6_TDP_002) uses R as a predicate letter, and this course's alphabet keeps R for sentence letters.",
+ "problems": [
+  {
+   "id": "mdl-abf35OSir08-inv",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "Fa∧Ma",
+    "∀x(Mx∨Hx)",
+    "∼∀x(Fx↔Hx)"
+   ],
+   "conclusion": "∀x(Fx→Mx)",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 3: Finite Abstract Models, Invalidities",
+   "cite": [
+    {
+     "v": "abf35OSir08",
+     "t": "15:14"
+    }
+   ],
+   "note": "The lecturer's model has two members; he shows a second one with three (UD {0,1,2}) as equally good."
+  },
+  {
+   "id": "mdl-AaXeebepbb4-inv1",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∃x(Fx∧Gx)",
+    "∀x(Gx→∃yH(xy))"
+   ],
+   "conclusion": "∀x(Fx→∃yH(yx))",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 5: Invalidity example 1",
+   "cite": [
+    {
+     "v": "AaXeebepbb4",
+     "t": "08:08"
+    }
+   ]
+  },
+  {
+   "id": "mdl-AaXeebepbb4-inv2",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∀x(M(xx)→∼Fx)",
+    "∃y(Fa∧Fy∧a≠y∧M(ay)∧∼M(ya))",
+    "∀y(Fy↔∼Gy)"
+   ],
+   "conclusion": "∀x∼M(xx)",
+   "ud": 3,
+   "source": "lecture",
+   "title": "Lecture 5: Invalidity example 2 (a third member is needed)",
+   "cite": [
+    {
+     "v": "AaXeebepbb4",
+     "t": "15:40"
+    }
+   ]
+  },
+  {
+   "id": "mdl-9SGItsKGms4",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∃x(Ax∧∀yH(xy))",
+    "∀x∃y(Bx→H(xy))",
+    "Bc"
+   ],
+   "conclusion": "∼∀x(Bx→∼H(xx))",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Finite Extensional Model 2",
+   "cite": [
+    {
+     "v": "9SGItsKGms4",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-oGDzhyxMp9g",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∀x(M(xx)→∼Fx)",
+    "∀y(Fy↔∼Gy)",
+    "∃x∃y(Fx∧Fy∧x≠y∧M(xy)∧∼M(yx))"
+   ],
+   "conclusion": "∀x∼M(xx)",
+   "ud": 3,
+   "source": "lecture",
+   "title": "Finite Extensional Model 3",
+   "cite": [
+    {
+     "v": "oGDzhyxMp9g",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-aKO7Th4nYg4-1",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∃xGx",
+    "∀x(Gx → Hx)"
+   ],
+   "conclusion": "∀xHx",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Logic 2010 demo, Inval 3.801",
+   "cite": [
+    {
+     "v": "aKO7Th4nYg4",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-RD8B0F7Muzc-inv",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∀x∃yM(yx)",
+    "∃x(Fx∧∀y∼M(xy))"
+   ],
+   "conclusion": "∀x(Hx→Fx)",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 6: Truth-Functional Expansion and Models",
+   "cite": [
+    {
+     "v": "RD8B0F7Muzc",
+     "t": "03:59"
+    }
+   ]
+  },
+  {
+   "id": "mdl-2x3kfHOYGWg-inv",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∃x(Fx∧∀yG(xy))",
+    "∼∃x∀y(Hx∧G(xy))"
+   ],
+   "conclusion": "∀x(Hx→∼G(xx))",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Truth-Functional Expansion 1 (the model)",
+   "cite": [
+    {
+     "v": "2x3kfHOYGWg",
+     "t": "00:02"
+    }
+   ]
+  },
+  {
+   "id": "mdl--b-gkmfDBHU-inv",
+   "group": "From the lectures, Unit 9",
+   "kind": "invalid",
+   "premises": [
+    "∃x∀y(Gx∨L(xy))",
+    "∃yL(yy)→∀x(Gx→Hx)",
+    "∃x(Hx∧L(xx))"
+   ],
+   "conclusion": "∃x(Hx→∀yL(yx))",
+   "ud": 2,
+   "source": "lecture",
+   "title": "Truth-Functional Expansion 2 (the model)",
+   "cite": [
+    {
+     "v": "-b-gkmfDBHU",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-abf35OSir08-con",
+   "group": "From the lectures, Unit 9",
+   "kind": "consistent",
+   "sentences": [
+    "∀x(Bx↔Dx)",
+    "∃x(Ax∧∼Dx)",
+    "∃xDx"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 3: Finite Abstract Models, a consistent set",
+   "cite": [
+    {
+     "v": "abf35OSir08",
+     "t": "08:42"
+    }
+   ]
+  },
+  {
+   "id": "mdl-Bl8xnPVtBIE",
+   "group": "From the lectures, Unit 9",
+   "kind": "consistent",
+   "sentences": [
+    "∃x∀y(Fx∧L(xy))",
+    "∀x(Gx→∃y∼L(xy))",
+    "∼∀x(L(xx)→∼Gx)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Finite Extensional Model 1",
+   "cite": [
+    {
+     "v": "Bl8xnPVtBIE",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-true",
+   "group": "From the lectures, Unit 9",
+   "kind": "consistent",
+   "sentences": [
+    "∀x(Fx∧∃y(∼By↔Gx))"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 4: Make it true",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "17:57"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-all2",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x(Fx→Gx)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 4: Universal",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "01:40"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-all3",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x(Fx→Gx)"
+   ],
+   "ud": 3,
+   "source": "lecture",
+   "title": "Lecture 4: Universal, three members",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-some",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∃x(Fx∧Gx)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 4: Existential",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "04:24"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-nested",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x(Fx∧∃y(∼By↔Gx))"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 4: Nested quantifiers",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "09:13"
+    }
+   ]
+  },
+  {
+   "id": "mdl-OCbafT5WnJ8-scope",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∃xFx→∼∀y(Fy↔Gy)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 4: Quantifiers that do not cover the whole sentence",
+   "cite": [
+    {
+     "v": "OCbafT5WnJ8",
+     "t": "13:06"
+    }
+   ]
+  },
+  {
+   "id": "mdl-RD8B0F7Muzc-A",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x∃yM(yx)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 6: Multi-place expansion, example A",
+   "cite": [
+    {
+     "v": "RD8B0F7Muzc",
+     "t": "00:38"
+    }
+   ]
+  },
+  {
+   "id": "mdl-RD8B0F7Muzc-B",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∃x(Fx∧∀y∼M(xy))"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 6: Multi-place expansion, example B",
+   "cite": [
+    {
+     "v": "RD8B0F7Muzc",
+     "t": "02:20"
+    }
+   ]
+  },
+  {
+   "id": "mdl-RD8B0F7Muzc-arg",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x∃yM(yx)",
+    "∃x(Fx∧∀y∼M(xy))",
+    "∀x(Hx→Fx)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 6: Expanding an argument",
+   "cite": [
+    {
+     "v": "RD8B0F7Muzc",
+     "t": "03:59"
+    }
+   ]
+  },
+  {
+   "id": "mdl-RD8B0F7Muzc-order",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∀x∃yN(xy)",
+    "∃y∀xN(xy)"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Lecture 6: Quantifier order",
+   "cite": [
+    {
+     "v": "RD8B0F7Muzc",
+     "t": "10:39"
+    }
+   ]
+  },
+  {
+   "id": "mdl-2x3kfHOYGWg-tfe",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∃x(Fx∧∀yG(xy))",
+    "∼∃x∀y(Hx∧G(xy))",
+    "∀x(Hx→∼G(xx))"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Truth-Functional Expansion 1 (the expansions)",
+   "cite": [
+    {
+     "v": "2x3kfHOYGWg",
+     "t": "00:02"
+    }
+   ]
+  },
+  {
+   "id": "mdl--b-gkmfDBHU-tfe",
+   "group": "From the lectures, Unit 9",
+   "kind": "expansion",
+   "sentences": [
+    "∃x∀y(Gx∨L(xy))",
+    "∃yL(yy)→∀x(Gx→Hx)",
+    "∃x(Hx∧L(xx))",
+    "∃x(Hx→∀yL(yx))"
+   ],
+   "ud": 2,
+   "source": "lecture",
+   "title": "Truth-Functional Expansion 2 (the expansions)",
+   "cite": [
+    {
+     "v": "-b-gkmfDBHU",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "mdl-p01",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "∃xFx",
+    "∃xGx"
+   ],
+   "conclusion": "∃x(Fx∧Gx)",
+   "ud": 2,
+   "source": "app",
+   "level": 1
+  },
+  {
+   "id": "mdl-p02",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "∀x(Fx→Gx)"
+   ],
+   "conclusion": "∀x(Gx→Fx)",
+   "ud": 1,
+   "source": "app",
+   "level": 1
+  },
+  {
+   "id": "mdl-p03",
+   "group": "Practice",
+   "kind": "consistent",
+   "sentences": [
+    "∃x(Fx∧∼Gx)",
+    "∃x(Gx∧∼Fx)",
+    "∀x(Fx∨Gx)"
+   ],
+   "ud": 2,
+   "source": "app",
+   "level": 1
+  },
+  {
+   "id": "mdl-p04",
+   "group": "Practice",
+   "kind": "expansion",
+   "sentences": [
+    "∀x(Fx∨∼Gx)"
+   ],
+   "ud": 2,
+   "source": "app",
+   "level": 1
+  },
+  {
+   "id": "mdl-p05",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "∀x(Fx∨Gx)"
+   ],
+   "conclusion": "∀xFx∨∀xGx",
+   "ud": 2,
+   "source": "app",
+   "level": 2
+  },
+  {
+   "id": "mdl-p06",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "Fa",
+    "∀x(Fx→∃yL(xy))"
+   ],
+   "conclusion": "L(aa)",
+   "ud": 2,
+   "source": "app",
+   "level": 2
+  },
+  {
+   "id": "mdl-p07",
+   "group": "Practice",
+   "kind": "expansion",
+   "sentences": [
+    "∃x(Fx∧∀yL(xy))"
+   ],
+   "ud": 2,
+   "source": "app",
+   "level": 2
+  },
+  {
+   "id": "mdl-p08",
+   "group": "Practice",
+   "kind": "consistent",
+   "sentences": [
+    "∀x∃yL(xy)",
+    "∀x∼L(xx)",
+    "∃x(Fx∧∀y(L(xy)→∼Fy))"
+   ],
+   "ud": 2,
+   "source": "app",
+   "level": 2
+  },
+  {
+   "id": "mdl-p09",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "∀x∃yL(xy)"
+   ],
+   "conclusion": "∃y∀xL(xy)",
+   "ud": 2,
+   "source": "app",
+   "level": 3
+  },
+  {
+   "id": "mdl-p10",
+   "group": "Practice",
+   "kind": "expansion",
+   "sentences": [
+    "∀x∃y(L(xy)→Fy)",
+    "∃xFx→∀y(Fy→Gy)"
+   ],
+   "ud": 2,
+   "source": "app",
+   "level": 3
+  },
+  {
+   "id": "mdl-p11",
+   "group": "Practice",
+   "kind": "invalid",
+   "premises": [
+    "∃x∃y(Fx∧Fy∧x≠y)",
+    "∀x(Fx→∼Gx)"
+   ],
+   "conclusion": "∀x(∼Fx→Gx)",
+   "ud": 3,
+   "source": "app",
+   "level": 3
+  },
+  {
+   "id": "mdl-p12",
+   "group": "Practice",
+   "kind": "consistent",
+   "sentences": [
+    "∀x∃yL(xy)",
+    "∀x∼L(xx)",
+    "∀x∀y(L(xy)→∼L(yx))"
+   ],
+   "ud": 3,
+   "source": "app",
+   "level": 3
+  }
+ ]
+}

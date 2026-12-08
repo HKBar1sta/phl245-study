@@ -1,0 +1,3936 @@
+{
+ "unit": 8,
+ "title": "Multi-place predicate derivations",
+ "sections": [
+  {
+   "id": "u8-s1",
+   "heading": "What Unit 8 adds: operations in derivations and the lecture's loose ends",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The lecturer recalls that multi-place symbolization added operations and identity. Operations are not complicated: they 'just pick up individual terms', so they fit 'seamlessly' into the derivation system. You just have to remember that you can UI to them and you can EG from them; he says this is best demonstrated in the example videos.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "00:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Identity comes with its own set of derivation rules, and the system would need extra rules before it could handle derivations with identity as a predicate. The course does not teach those rules. The lecturer says it would not be too difficult to add identity to the system in the future.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "00:04"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "00:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What you need to know about derivations in multi-place predicate logic is that everything already learned about derivations holds here, and that is enough to solve every question in the lecture video. The lecture only ties up loose ends, introduces one more derived rule (alphabetic variants, AV), and clears up some lingering confusion about how certain things were introduced.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "00:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "At the end of the lecture he says that nothing taught in it is 'really necessary or critical' for solving derivations. Some of these skills do open up derivations from other texts that he does not assign.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "11:12"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "11:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The skill video says the skills that need updating for multi-place derivations are how universal derivation and existential generalization work (the caption reads this way). What it then demonstrates is UI to operation terms, EG with operation terms, and one example derivation that he calls the hardest question he can ask in multi-place derivations.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lecture video (xKN3MNZhlqY): scope conflict, alphabetic variance (AV), the restrictions on UD, free variables in premises, arbitrary variables.",
+      "Skill video (E1weRMzM08I): UI to operation terms, EG with operation terms, stacking predicates, one derivation.",
+      "Five example videos: All Rules Derivation, All Rules Harder, Basic Derivation, Basic Derivation 2, Test Level Derivations (two Logic 2010 problems)."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    }
+   ]
+  },
+  {
+   "id": "u8-s2",
+   "heading": "Notation on the lecturer's boards: many-place predicates and operation terms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "On the boards the terms of a many-place predicate stand side by side inside one pair of brackets, with no commas: F(xa(x)y), L(b(x)yb(y)), H(ijj), D(ya(i)b(y)). The same predicate letter takes the same single bracket pair even when a variable repeats, for example B(xx) and G(yy).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "00:01"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "05:29"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "00:01"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:09"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An operation term is an operation letter followed by brackets round its entries, for example a(x), b(i), a(a(i)). An operation applied to its entries is itself one term, so operations nest. A many-place operation lists its entries in one bracket pair with no commas: the lecturer's 'bizarro' example is the operation d applied to the three terms a, e(f) and g, written d(ae(f)g).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:05"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A one-place predicate letter is followed directly by its term, with no brackets, even when the term is an operation term. In the Basic Derivation 2 video the lecturer points at the G in Ga(iy) (his line 5 is ∀y(Fy→Ga(iy))) and says the G predicate is one-place because there are no brackets: that is the 'tell'. The a is an operation with two places, here taking i and y. The same G later appears with the term a(ii), after the UI of that line and the modus ponens (02:16).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "01:44"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "02:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When a UI instantiates to an operation term, the lecturer's board writes the term after a slash: 2 UI/b(i). The Logic 2010 program uses the same form in lower case: pr2 ui/a(i), 3 ui/a(i), 4 ui/b(a(i)).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "08:46"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:43"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:47"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:21"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "The app writes a many-place term list in one bracket pair with no commas, as the boards do: L(b(i)yb(y)) is read as the three-place predicate L with the terms b(i), y and b(y). Checked by parsing it.",
+      "A one-place predicate takes an operation term with no extra brackets: Fa(xy) is read as F applied to a(xy). Typing F(a(xy)) is refused with the message 'a one-place predicate takes its term with no parentheses: write Fa(xy)'. Checked by parsing both.",
+      "Two terms after a predicate letter with no brackets, as in Fab, are refused: a predicate with more than one term needs its terms in brackets, F(ab). Checked by parsing it.",
+      "A comma between terms (L(x,y)) is also read on input; the app's own messages show the no-comma form. Checked by parsing it.",
+      "In the app the letters i to z are variables, so b(i) is the operation b applied to the variable i, and a name is a letter a to h: in F(a(a)w) the first a is an operation and the second a is a name. Checked by parsing it."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    }
+   ]
+  },
+  {
+   "id": "u8-s3",
+   "heading": "Scope conflict: the most immediate scope wins",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The lecturer shows the sentence ∃x(Fx∧∀x(Gx→Hx)) under the question 'Is this sentence ambiguous?'. The same variable letter x is used inside the scope of an existential x and of a universal x. He had suggested in the past that it is ambiguous: is the x in Gx and Hx part of the existential or of the universal?",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "00:38"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:13"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The convention logicians sometimes use: in a scope conflict it is always the immediate scope that wins. On the slide: 'When there is scope conflict, the most immediate scope wins'. So the x in Gx and Hx belongs to the universal ∀x, not to the existential ∃x.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:13"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide sets that sentence beside ∃y(Fy∧∀x(Gx→Hx)) with the sign ≡. The lecturer's point is that the choice of letter is arbitrary, so one could just write the second sentence. He says there is no real reason to prefer the first: some people write it that way and some do not, but we need to know the convention so that we can decipher such sentences.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Alphabetic variance (next section) gives a formal way to change the variable letter so that sentences like this need not be read by convention. He says one of its uses is to make explicit what the convention already makes clear.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:48"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:21"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "03:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The app can show this change. The line ∃x(Fx∧∀x(Gx→Hx)) is turned into ∃y(Fy∧∀x(Gx→Hx)) by av, and the app accepts it: it changes the outer x only and leaves the inner ∀x(Gx→Hx) alone. Checked by running the checker.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s4",
+   "heading": "Alphabetic variance (AV): the rule",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "",
+      "On the lecturer's AV slide"
+     ],
+     "rows": [
+      [
+       "Rule (universal)",
+       "from ∀αφα infer ∀βφβ"
+      ],
+      [
+       "Rule (existential)",
+       "from ∃αφα infer ∃βφβ"
+      ],
+      [
+       "Substitution",
+       "Where φβ is a substitution of all instances of α for β within φ (as printed on the slide)"
+      ],
+      [
+       "Restriction",
+       "β cannot appear free or bound within φ"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:21"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:56"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "How the slide's schemas read (an app note, not the lecturer's words). The printed wording 'a substitution of all instances of α for β' is backwards as English: the slide's own schemas, from ∀αφα to ∀βφβ and from ∃αφα to ∃βφβ, put the new letter β in place of α. The app reads it so: φβ is φ with β put for the occurrences of α that the leading quantifier binds. An occurrence that a nested quantifier on the same letter binds is left alone, as on the lecturer's scope-conflict slide, where the inner ∀x(Gx→Hx) is the same in both sentences. Checked with the checker: ∃x(Fx∧∀x(Gx→Hx)) to ∃y(Fy∧∀x(Gx→Hx)) is accepted.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "01:48"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:21"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In words: AV is 'sort of like a schematic rule'. If you have a quantifier on the variable α over a sentence, he says you can 'change all the instances of alpha and change the Alpha bounded quantifier to some new variable'. He says this basically means he can change, 'like in that previous example all the X's to Y's' (his shorthand: on his scope-conflict slide only the outer quantifier and the x it binds change, as the app note above describes). The restriction means you may not change or capture too much: it is 'a purely cosmetic change', and you cannot do anything that would dramatically change the relationships in the sentence.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:21"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:56"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AV makes clear that a bound variable is meaningless as far as which letter it is: with a ∀x you can change it to y, or to i, and it makes no difference, because as long as the variable is bound it does not impact the derivation. The new letter is still subject to the slide's restriction in the table above.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:56"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AV is a derived rule in the course's system, so it cannot be treated as one of the basic rules. People think it is a very powerful rule, he says, but it is not that powerful.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Two uses he names: clearing up sentences like the scope-conflict example (where we understand by convention that the sentence is not ambiguous, AV makes it explicit), and understanding what goes on with the restrictions on UD.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "03:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Practice Test 1 problem 8 in the Test Level Derivations video (a Logic 2010 problem) lists AV among the derived rules you may use: 'the basic rules as well as the DERIVED RULES: CDJ, DM, NC, NB, SC, QN, and AV'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "00:00"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "AV is treated as a derived rule: with the 'basic rules only' option, a line justified by av is refused with the message 'av is a derived rule; this problem allows the basic rules only'. Checked by running the checker.",
+      "The quantifier must be the main operator of the line: from ∀xFx∧Ga the app refuses av ('av needs a line whose main operator is a quantifier'). Checked.",
+      "The new letter must be a different variable, and it must appear neither free nor bound in the formula after the quantifier. From ∀x(Fx→Gy) a change to y is refused (y is free there), and from ∀x(Fx→∃yGy) a change to y is refused (y is bound there). Checked.",
+      "Only the occurrences bound by the first quantifier are changed: ∀x∃yL(xy) to ∀z∃yL(zy) is accepted. In ∀z∃zL(zz) the inner ∃z binds both z's, so the only change of the first variable to x is ∀x∃zL(zz); ∀x∃zL(xz) is refused as not that change. Both quantifiers, ∀ and ∃, are accepted. Checked.",
+      "The justification is written like 3 av (the line cited, then av), or pr1 av for a premise. Checked."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "02:21"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s5",
+   "heading": "Universal derivation: the first restriction and the arbitrary letter",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The UD slide shows the pattern: Show ∀αφα; inside it Show φα; closed by CD, ID or DD; then ∀αφα is justified by UD. The slide's restriction reads: 'α cannot appear unbound in any previous available line, or in a premise used in an available line'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer calls the UD rule odd because of these complicated restrictions. The first restriction says that the letter you do the UD to has to be perfectly arbitrary. That is the key feature of a universal derivation, the arbitrariness of α.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "03:31"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In practice, he says, it can be annoying: if α does appear unbound in a previous line (the slide's restriction says 'previous available line'), he will not be allowed to, or able to, close the universal derivation.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A tempting way round: show an instance with a different letter, Show φβ, so that β is free and arbitrary. The lecturer says that in principle there is nothing wrong with this reasoning. But certain texts, including the one behind Logic 2010 (the caption garbles the textbook names), do not allow it: to show ∀α something you have to instantiate to α itself. The system will say the variables do not match up. He adds: 'I don't fully agree with this', but it is a convention adopted by many texts, so the course sticks with it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:38"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "05:10"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "The app follows this convention: UD closing Show ∀xFx needs a line that is exactly Fx, with the same variable. With Show Fy under Show ∀xFx the app answers 'ud needs a line that is exactly Fx: the show line without ∀x, keeping the same variable x'. Checked.",
+      "The app's version of the restriction: the variable must be free in no premise (any premise, used or not) and in no line that is available at the show line. A line written under the show line itself does not count against it. Checked: with ∀xFx as premise, an earlier line Fx (from pr1 ui) that is available at the show line gives 'ud restriction: x cannot appear unbound in any previous available line, but it is free in line 2'.",
+      "A UD closes one show line. The usual closing row has no sentence and cites the inner show line, for example 4 ud. The app also accepts a row with no sentence that cites an ordinary line under the show line that is exactly the body (for example 3 ud), and the body written out with ud at the end of its justification (for example Fx∧Fx justified 2 2 adj ud). In every form the formula cited or written on the closing row must be exactly the show line without its ∀, with the same variable. Checked by running the checker on each form."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s6",
+   "heading": "UD with AV: getting round the first restriction",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "If you want ∀αφα by UD but α is unavailable (it already appears unbound in a previous available line), the lecturer's route is: assuming α is unavailable, show the analogous statement ∀βφβ with a different letter β. He says this letter is 'nice and arbitrary and so the system will allow me to do universal derivation'. Once you have it, use alphabetic variants to change β back into the original letter. On the slide: Want ∀αφα; Show ∀βφβ; inside it Show φβ closed by CD/ID/DD; ∀βφβ UD; then ∀αφα AV. He gives no condition on β beyond its being arbitrary; whether the AV step back to ∀αφα is allowed depends on AV's restriction (on his AV slide: β cannot appear free or bound within φ) and, in the app, on the checks in the app note below.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "05:43"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "He adds that AV is not as powerful as people think. Instead of this whole manoeuvre he could have used quantifier negation, and done the exact same derivation with an assumed ID. So even though AV is nice here, you can often do without it: assume ID, quantifier negation, and you get round the universal-derivation problems in general.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What the route needs in the app (an app note, not the lecturer's words; checked with the checker). The letter β must make the UD work: β is free in no premise and in no line available at Show ∀βφβ. The AV step back must also pass AV's restriction: α must appear neither free nor bound in φβ. β must also not be free in the body φα of the target, so that putting β for α captures nothing there, and the AV step back must give exactly the target. Example: from ∀yL(yy) the app accepts AV only to ∀xL(xx) and refuses ∀xL(xy), so for the target ∀xL(xy) the letter y is a bad choice for β, while z works (∀zL(zy) goes back to ∀xL(xy)). So the route can fail even when β is free nowhere earlier. Example: from the target ∀x(Fx∧∃xGx) the letter z gives ∀z(Fz∧∃xGx), and AV from it back to ∀x(Fx∧∃xGx) is refused, because x appears bound in the body. In the example below, the body Fx has no bound x and y is free nowhere earlier, so both steps pass.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "05:43"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In the All Rules Harder video he uses UD at the start to show ∀x∀y(A(xy)→∼M(yx)), and says this was safe because x and y never appeared free before he did the UD. Had he done some work ahead of it, he says, he would have 'cheated' on his UD and would have needed alphabetic variance to get out of it, or he could just use quantifier negation, which would work just fine. He does not say which earlier work he means.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:12"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What earlier work does to such a UD in the app (an app note, not the lecturer's words). Work before the UD matters only if it leaves the UD's variable free on a line that is available at the show line, or if a premise has it free. Checked on the All Rules Harder derivation: with a line ∃wA(wx)→B(xx) (premise 1 by UI) written before the Show of line 3, the app refuses the UD on x ('x ... is free in line 3 ... which is available at show line 4'); with the EI of premise 3 done first, both UDs are still accepted and the derivation is complete.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:12"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:46"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "An exercise written for the app (not from a lecture) that shows the mechanism. Premise: ∀xFx. Conclusion to show: ∀xFx∧∀xFx. Line 2 puts a free x on an available line, so a UD directly on ∀x would be refused; the route is UD on ∀y, then AV.",
+     "steps": [
+      "1.  Show ∀xFx ∧ ∀xFx",
+      "2.  Fx    pr1 ui",
+      "3.  Show ∀yFy",
+      "4.  Show Fy",
+      "5.  Fy    pr1 ui dd",
+      "6.  [no sentence]    4 ud",
+      "7.  ∀xFx    3 av",
+      "8.  ∀xFx ∧ ∀xFx    7 7 adj dd"
+     ],
+     "answer": "Line 2 is Fx from premise 1 by UI, so x is free in a line that is available at any later show line. Line 3 shows ∀yFy instead (y is free nowhere), line 4 shows its instance Fy, line 5 gets Fy from premise 1 and closes line 4 by dd, line 6 closes line 3 by UD, line 7 changes ∀yFy back to ∀xFx by AV, and line 8 adjoins the two copies and closes line 1. Trying to show ∀xFx at line 3 by UD is the case the first restriction forbids.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "05:43"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Checked with the app's checker under 'all rules': the eight lines as displayed are accepted and the derivation is complete. Writing Show ∀xFx at line 3 and closing it by UD is refused with 'ud restriction: x cannot appear unbound in any previous available line, but it is free in line 2 (Fx), which is available at show line 3'.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s7",
+   "heading": "Free variables in premises and the second UD restriction",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The second restriction on UD is 'a bit odd': α also cannot appear unbound in a premise used in an available line. The lecturer asks why it speaks of premises used in an available line, rather than just saying α may not be unbound in any premise at all. His answer is that this is a weird aspect of logic where logicians have 'taken a cue from mathematicians'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:49"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "His example is the 'evil cat' argument: premises Fx→Gx and Fa, conclusion Ga. Starting with Show Ga, nothing lines up: premise 1 is in terms of x and premise 2 in terms of a, so they cannot be used together. The reason is that Fx→Gx has an unbound free variable.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:49"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "07:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The convention is that free variables in a premise are 'a hidden code' that they should be universally quantified. The slide says: 'Free variables in premises are actually universally quantified'. It is as if the writer was too lazy to write ∀x(Fx→Gx) and left it as Fx→Gx. The lecturer is not sure why this is done; he guesses it is because mathematicians do it and logicians want to legitimize what mathematicians do.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "07:20"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "07:55"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "So you turn the premise into a universal by running a clean universal derivation on it: Show ∀x(Fx→Gx); inside it, Show Fx→Gx; repeat premise 1 (direct derivation); then close with UD. You might object that x appeared free in the premise. His answer, in his words: the UD restriction says that free variables in premises do not affect UD, and 'they only affect it if we somehow use the premise in a subsequent line'. He does not say which lines count as subsequent; the slide's restriction speaks of 'a premise used in an available line'. In his derivation premise 1 is used on line 4, which lies below the Show of line 2 that the UD closes.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "08:28"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "09:02"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "The lecturer's slide derivation (xKN3MNZhlqY, about 8:30 to 9:00): premises Fx→Gx and Fa, conclusion Ga. Only the step that turns premise 1 into a universal is on screen; the derivation is not finished.",
+     "steps": [
+      "1.  Show Ga",
+      "2.  Show ∀x(Fx→Gx)",
+      "3.  Show Fx→Gx",
+      "4.  Fx→Gx    pr1 dd",
+      "5.  [no sentence]    3 ud"
+     ],
+     "answer": "On the slide, Show is struck out on lines 2 and 3, a rectangle is drawn round lines 3 to 5, and a smaller one round line 4. The justifications are in capitals on the board (PR1 DD, 3 UD). It is not finished on screen: line 1 (Show Ga) is not closed on any sampled frame, line 2 has no justification, and line 5 is a closing line with no sentence. Departures from the board: the justifications are shown in lower case.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "08:28"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "How the slide step fits the slide's wording (an app reading; the lecturer does not define 'available' in the video). The app counts as available the lines above the show line being closed that are not in a closed box and are not an uncancelled show line. In the slide derivation the UD closes the Show of line 2, and premise 1 is cited only on line 4, which lies inside that show line, below line 2. So it is not a premise used in an available line for that UD. The textbook reads the same way: its UD rule (ch3 §7) tests the lines 'above and available from the show line', and by ch1 §5 an available line is an earlier line that is not an uncancelled show line and not already in a box. Line 4 is later than line 2 and is in a box, so it is not available from line 2.",
+      "The app does not accept the lecturer's slide step as drawn. Entering the lines above, it refuses the UD row (3 ud) with 'ud restriction: x cannot appear unbound in a premise, but it is free in premise 1'. Checked by running the checker on lines 1 to 5.",
+      "So the app is stricter than the slide's wording. The slide says α may not appear unbound in a premise used in an available line; the app refuses UD on a variable that is free in any premise, used or not. Checked with premises Gx and ∀xFx and Show ∀xFx closed by UD from pr2 ui: refused for premise 1, although premise 1 is not used on any line.",
+      "This is a difference between the app and the lecture, not a statement about what the lecturer says."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "06:49"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "08:28"
+      },
+      {
+       "b": "ch3 §7"
+      },
+      {
+       "b": "ch1 §5"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What to do when premises have free variables: if you meet a derivation loaded with premises such as Fx→Gx with no universal quantification, the first thing to do is prove the universal quantification of each of these premises as above. You can use AV on them to change letters around. Once that is proved, finish the proof as normal.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "09:02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s8",
+   "heading": "Arbitrary variables: UD against EI",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Slide 'Arbitrary Variable'",
+      "Wording on the slide"
+     ],
+     "rows": [
+      [
+       "UD",
+       "α cannot appear unbound in any previous available line, or in a premise used in an available line"
+      ],
+      [
+       "EI",
+       "α cannot appear in any previous line or premise"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "09:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer notes that he seems to have contradicted himself. Arbitrary variables are of critical importance to both universal derivation and existential instantiation, but the two have different requirements. The EI restriction is 'way stronger', much stronger than the UD one: α cannot appear in any previous line or premise at all, even if it is bound, so you cannot EI to it. The UD restriction is much weaker and has the odd restrictions just explained.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "09:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What is an arbitrary variable? Technically speaking, he says, it is just something we don't know anything about. By that basic idea both the UD and the EI restrictions are 'a little even too strong'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "10:07"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Why is the EI restriction so much stronger? He says it is purely convention, based on logic textbooks: different textbooks have different restrictions on what you can EI to or UD to, and these seem 'perfectly arbitrary'. His opinion is that they are put in place for pedagogical reasons: EI is messed up so often that textbook writers placed a super-strong blanket restriction on what counts as arbitrary, so that there is no risk of getting confused. He thinks this arguably backfires, because we end up confused about what arbitrary means.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "10:07"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "10:40"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The moral, in his words: you do not need to worry. The extra restrictions are on top, for non-logical reasons: they are for practical or pedagogical reasons only.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "10:40"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "11:12"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "The slide says: α cannot appear in any previous line or premise. The app implements it as: the new letter must be a variable (a letter i to z) that appears nowhere, free or bound, in any earlier line or in any premise. As an implementation detail it also collects the letters of the conclusion, which the slide does not mention (the conclusion normally already stands on Show line 1). Checked: with premise ∃xGx, EI to i is refused when i is in premise 2 ('i is not a new variable: it already appears in premise 2'), when i is on an earlier line, and EI to x is refused because x is on line 1.",
+      "EI never instantiates to a name or an operation term: an EI line Ga, or Ga(ii) justified ei/a(i), is refused with 'ei must instantiate to a variable (a letter i to z) that is new to the derivation, not to the name a' (or '...the operation term a(i)'). Checked.",
+      "EI must stand alone on its line (one cited line, ei, at most /variable), for example pr1 ei or 4 ei/j. This is how the app's checker reads the rule."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "09:35"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s9",
+   "heading": "UI to operation terms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The skill video starts from the predicate sentence ∀x∃yF(xa(x)y). The universal is the main operator, so UI is the first move. He describes UI as the same operation as always: 'I ditch the quantifier and I replace all instances of the variable with whatever I want'. A legitimate UI would be to change x to d, and both instances of x have to be changed to it (in his sentence the one ∀x binds both). (His 'whatever I want' is about which term you may put in; the restriction on the letter is in the paragraphs below.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "00:01"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "00:33"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Legitimate UIs of ∀x∃yF(xa(x)y), written on the board with ticks: to d, giving ∃yF(da(d)y); to the operation term a(b), giving ∃yF(a(b)a(a(b))y); and to the 'bizarro' operation term d(ae(f)g), giving ∃yF(d(ae(f)g)a(d(ae(f)g))y). Of a(b) he says it could be 'the cousin of Bob': it does not matter. Of the last he says it is just one operation, 'the D operation'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "00:33"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:05"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "He stresses that the same term has to go in every place where the variable stands: 'I would have to put this exact same thing structurally speaking wherever there is an x', which he admits is annoying to write out. So UI to operations does not change how UI works: it has to go to every single x 'if it's indeed an x' (his words), and you are allowed to UI to operations. In his sentence ∀x∃yF(xa(x)y), one ∀x binds every x. In general the term goes in place of every occurrence that the leading ∀ binds (the app note below checks a case where an inner quantifier owns some of the x's).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:05"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "01:38"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "02:10"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "There is one letter you cannot UI to here: y. UI to y violates the capturing rule, because the y would be caught by the ∃y. On the board the instance ∃yF(ya(y)y) is crossed out with a large X.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "02:10"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The Unit 6 UI slide gives the restriction these examples rely on: 'β cannot be a bound variable within φα'. In the Unit 6 lecture he says you cannot instantiate to a letter that is bound by a different quantifier within the original scope, and that you can instantiate to anything else you want.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "01:46"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "06:52"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Checked with the app's UI check: the three board instances above are accepted, and ∃yF(ya(y)y) is refused with 'ui may not put y for x: y is a bound variable within ∃yF(xa(x)y)'.",
+      "The app refuses more widely than real capture: a UI term may not contain any variable that is bound anywhere in the formula after the quantifier. Checked: from ∀x(Fx∧∃yGy), UI to y (Fy∧∃yGy) is refused with 'y is a bound variable within Fx ∧ ∃yGy', although no y is captured, while UI to the name a (Fa∧∃yGy) is accepted. A term that contains such a variable is refused too: from ∀x∃yF(xa(x)y), UI to a(y) is refused. The Unit 6 slide words the restriction for a variable; applying it to the variables inside an operation term is how the app reads it, not something the slide spells out.",
+      "UI replaces only the occurrences the ∀ binds: from ∀x(Fx∧∃xGx), UI to a gives Fa∧∃xGx, which is accepted (the x inside ∃xGx belongs to the ∃x). Checked.",
+      "An instance that changes only some x's is refused: ∃yF(a(b)a(x)y) is refused ('ui drops the ∀x and puts one and the same term for every x it bound'). Checked.",
+      "The instantiating term can be named after a slash, as in 2 ui/b(i). In the worked examples of this unit that form is accepted. The justification can leave the term out (pr1 ui), in which case the app works the term out by matching."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "02:10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s10",
+   "heading": "EG with operation terms",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Because of what UI can do, existential generalization is flexible too. For EG you can pick any singular term, any singular individual, and generalize it, and you can generalize as many instances of that same individual at the same time as you like. The new variable is not free to be any letter: the two restrictions in the next paragraph apply. In his examples 'the same individual' means the same term: a(i) and a(a(i)) are different terms (see the error below).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "02:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The Unit 6 EG slide, which these examples rely on, gives two restrictions on the new variable α when you go from φβ to ∃αφα: 'α cannot be a bound variable within φβ', and 'if α is different from β, then α cannot be free within φβ'. His bad examples there: generalizing the a of Fa∧∀x(Ha→Gx) to x, which violates the first restriction, and going from Fx∧Gy to ∃y(Fy∧Gy), which violates the second.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "19:32"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "20:05"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "22:18"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "22:52"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "23:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Starting from F(a(i)b(i)a(a(i))) the board shows these legitimate EGs, each ticked: all the i's changed to x, giving ∃xF(a(x)b(x)a(a(x))); the whole term a(i) generalized to y, giving ∃yF(yb(i)a(y)); and b(i) generalized to z with a(i) and a(a(i)) left alone, giving ∃zF(a(i)za(a(i))). He stresses that you do not have to generalize all the instances: for example you can generalize the first i, leave the second alone, and generalize the third.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "03:17"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "03:50"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "04:24"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "On generalizing the whole of a(i): he 'ripped out' the a(i) from within the third operation slot, which is fine because the structure is preserved: it is still the pattern y, b(i), a(y).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "03:50"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The common error he describes: someone generalizes and gets F x b(i) x, that is, the attempted existential ∃xF(xb(i)x). The first x replaced a(i), but the second x replaced a(a(i)), which is cheating, because those are not the same term. So two different terms cannot be generalized to one variable. This formula is not on any sampled frame of the board (at 4:30 the fifth line is only begun as ∃x, and the next sampled frame shows the next page), so ∃xF(xb(i)x) is reconstructed from his speech.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "04:24"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "04:56"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In Basic Derivation 2 he generalizes the whole operation term a(ii) in Fa(ii)∧Ga(ii) to x, giving ∃x(Fx∧Gx). As he does it he reminds us how EG works: 'you can existentially generalize any sort of term you want', and 'as many instances of it as I want', changing it to whatever variable letter he wants (here x). That is his reminder at this step; the restrictions on the new letter are the ones in the Unit 6 slide above.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "04:37"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Checked with the app's EG check, from F(a(i)b(i)a(a(i))): the three board results above are accepted, and so is generalizing only the first and third i, ∃xF(a(x)b(i)a(a(x))).",
+      "The error above is refused: ∃xF(xb(i)x) 'does not follow by eg ... eg replaces some or all occurrences of ONE term by x'. So is ∃zF(a(i)zz), which puts one variable for two different terms. Checked.",
+      "The new letter has to meet the Unit 6 restrictions. It may not be bound anywhere in the line being generalized: from Fa∧∀x(Ha→Gx), ∃x(Fx∧∀x(Hx→Gx)) is refused ('x is a bound variable within ...'). If it differs from the term being generalized, it may not be free in that line: from Fx∧Gy, ∃y(Fy∧Gy) is refused, and from F(a(i)x), generalizing a(i) to x (∃xF(xx)) is refused, while ∃yF(yx) is accepted. A term is replaced as a whole, in some, all or none of its occurrences: from Fa∧Ga the app accepts ∃x(Fa∧Ga), which the lecturer calls the 'weirdest generalization' (2uF6WwyuT9g 21:46). Checked."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "03:17"
+      },
+      {
+       "v": "2uF6WwyuT9g",
+       "t": "21:46"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s11",
+   "heading": "Matching slots: stacking, fixed slots and what to do first",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The golden rule is unchanged in multi-place logic: EI first, UI to match. 'Nothing changes in multi-place predicate logic; you just actually have to match more carefully.'",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When matching, the question the lecturer calls the most important is which slots are fixed and cannot change. A UI changes every slot that holds the universal's variable at once, so compare the lines you have, find what is fixed in each, and UI the one that has freedom to match the fixed slots of the other. 'I always match to what is fixed.'",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "08:47"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "09:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The stacking method (skill video, last example). Write what you WANT with blanks for the slots that must agree, for example L(α α b(α)) for ∃xL(xxb(x)). Under it write what you HAVE, leaving blank the slots a UI can still change (for L(b(i) y b(y)), the y and the y inside b). The predicates must agree slot by slot. Here the first slot is pinned to b(i), so α has to be b(i): 'I have no choice'. So UI the y to b(i): the second slot becomes b(i) and the third slot b(y) becomes b(b(i)). Then generalize the three b(i) to x: the whole first slot, the whole second slot and the b(i) inside the third slot.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "06:33"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "07:06"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "07:38"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "08:13"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "08:46"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "09:18"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "His general advice: whenever you have an odd matching puzzle, typically the result of a UI and particularly when you need an EG, it is very handy to stack the predicates on top of each other so you can see how the slots will flow. You do not have to call the blank α; you can leave it blank, or use a question mark.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "06:33"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "09:51"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The same trick in Logic 2010 problem 8: line 7 is ∼∃zF(zb(z)), so he wants an F with the same term in its first slot and inside b in its second. From line 2 he has F(a(a) ?), where the first slot a(a) is fixed. So the blank must be a(a) in both places and the second slot must be b(a(a)): UI line 2 to b(a(a)), then EG.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:53"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "04:26"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:00"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Plan backwards from what you want. For ∃x(Fx∧Gx) you really want Fα and Gα with the same α, on their own; then you adjoin them and EG. That is the plan he writes beside the proof.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "00:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "How he handles premises in his examples: a premise that is a massive universal is left alone until he knows what to match; an existential premise is instantiated first, automatically. In Basic Derivation he says that with no guidance for a UI he does not UI, 'I can always do it later'; when a UI uncovers an existential he EIs it immediately ('Never wait'), picking a letter that has not appeared anywhere in the proof. In All Rules Harder he first says the same of premise 3 ('we are automatically going to do that first'), then changes his mind and starts with the universal derivation, so the EI of premise 3 comes later, at line 20.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "00:34"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "01:08"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "01:39"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "01:05"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "01:37"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Blind UI: the lecturer says the only time he advises a blind UI (a UI to something with no matching guidance) is when the existential is buried under a universal. Then, having done a blind UI, you almost always have to go back and UI again to something you want, to match.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xrUthjZyFcU",
+       "t": "01:46"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "03:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Using a double universal: he UIs both quantifiers of premise 3 in one move, writing the justification as Pr 3 UI UI.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "02:10"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EG on a double existential: do one EG at a time. In Basic Derivation he first generalizes the i of Gj∧∼H(ji) to y, then changes all the j's to x.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "03:22"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "03:54"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An adjunction can use the same line twice: in Basic Derivation 2 he takes line 4 and 'again' line 4 and adjoins them to build Fi∧Fi, remarking that they had never done that before but it is fine (justification 4 4 ADJ).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "04:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Assumed ID: in this Basic Derivation he says he doubts he needs it but puts it in anyway: 'It never hurts, and sometimes it will save you on certain proofs where you actually didn't think you needed it.' That is his remark about this proof.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "00:33"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An assumed ID is not always harmless in the app (an app note, not the lecturer's words). Its sentence stands on a line that is available later, and if that sentence has a free variable it can block a later UD on that variable. In his Basic Derivation the assumed ID is ∼∃x∃y(Gx∧∼H(xy)), which has no free variable, and no UD follows. Checked on a small example: premise ∀xFx; 1 Show ∀xFx; 2 Show Fx; 3 ∼Fx aid; 4 Show ∀xFx; 5 Show Fx; 6 Fx pr1 ui dd; 7 (no sentence) 5 ud. The app refuses line 7: 'x cannot appear unbound in any previous available line, but it is free in line 3 (∼Fx), which is available at show line 4'.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "00:33"
+      },
+      {
+       "v": "xKN3MNZhlqY",
+       "t": "04:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The tell for the number of places: in Ga(iy) the G has no brackets, so G is one-place and a is a two-place operation taking i and y (see the notation section).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "01:44"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s12",
+   "heading": "Worked example: the skill video's derivation (UI to b(i), then EG)",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "Skill video 'EG and UD with Example', page 3, basic rules. Premise: ∃x∀yL(b(x)yb(y)). Conclusion to show: ∃xL(xxb(x)). Shown as the lecturer wrote it, with the justifications in lower case.",
+     "steps": [
+      "1.  Show ∃xL(xxb(x))",
+      "2.  ∀yL(b(i)yb(y))    pr1 ei",
+      "3.  L(b(i)b(i)b(b(i)))    2 ui/b(i)",
+      "4.  ∃xL(xxb(x))    3 eg dd"
+     ],
+     "answer": "Line 2: premise 1 is an existential, so he existentially instantiates at once ('premise one EI'). Line 3: he needs the term in the first slot, the term in the second slot and the argument of b in the third slot to be one and the same term, so that he can generalize. Stacked, the goal is L(α α b(α)) and line 2 gives L(b(i) y b(y)); the first slot is pinned to b(i), so α must be b(i), and line 3 is the UI of line 2 to b(i): L(b(i)b(i)b(b(i))). The first two whole slots are b(i), and the whole third slot is b(b(i)). Line 4: EG changes the three occurrences of b(i) to x: the whole first slot, the whole second slot, and the b(i) inside the third slot b(b(i)). He says he is never afraid of existential generalization and does not assume ID here. Departures from the board: (1) the justifications are in lower case here; the board has P1 EI, 2 UI/b(i), 3 EG. (2) On the board the letters DD are written on the row under 3 EG inside the bracket; here they are on line 4 as 3 eg dd, and the lecturer calls it a 'direct derivation' in speech. (3) The Show of line 1 is struck out on the board once closed. No other line differs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "05:29"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "06:01"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "06:33"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "07:06"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "07:38"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "08:13"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "08:46"
+      },
+      {
+       "v": "E1weRMzM08I",
+       "t": "09:18"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Checker result: with the basic rules only, the lines as displayed are accepted and the derivation is complete. Checked by running the checker.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "E1weRMzM08I",
+       "t": "09:18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s13",
+   "heading": "Worked example: Basic Derivation (double existential, basic rules)",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "Basic Derivation video (board heading S6.4EG1 (V)), basic rules. Premises: 1 ∃xFx; 2 ∀x∃y(Fx→(Gy∧L(xy))); 3 ∀x∀y(L(xy)→∼H(yx)). Conclusion to show: ∃x∃y(Gx∧∼H(xy)).",
+     "steps": [
+      "1.  Show ∃x∃y(Gx ∧ ∼H(xy))",
+      "2.  ∼∃x∃y(Gx ∧ ∼H(xy))    aid",
+      "3.  Fi    pr1 ei",
+      "4.  ∃y(Fi → (Gy ∧ L(iy)))    pr2 ui",
+      "5.  Fi → Gj ∧ L(ij)    4 ei",
+      "6.  Gj ∧ L(ij)    3 5 mp",
+      "7.  L(ij) → ∼H(ji)    pr3 ui ui",
+      "8.  ∼H(ji)    6 s 7 mp",
+      "9.  Gj ∧ ∼H(ji)    6 s 8 adj",
+      "10.  ∃y(Gj ∧ ∼H(jy))    9 eg",
+      "11.  ∃x∃y(Gx ∧ ∼H(xy))    10 eg dd"
+     ],
+     "answer": "Plan (00:01 to 00:33): to show a double existential he needs some Gα and ∼H(αβ), with the α matching and β some other variable. He assumes ID although he doubts he needs it. Line 3: premise 1 is an existential, so EI at once with a letter that has not appeared anywhere (i). Line 4: premise 2 has no guidance for a UI except the fixed Fi, so UI to i (the F predicate is fixed to i). Line 5: this uncovers an existential, so EI immediately ('never wait') to the new letter j. Line 6: modus ponens on 3 and 5. Line 7: the L predicate gives the matching: UI the x to i and the y to j, in one move (UI UI). Line 8: simplify line 6 to get L(ij), then modus ponens with line 7. Line 9: add Gj from line 6 by simplification and adjoin. Lines 10 and 11: generalize one quantifier at a time, i to y and then j to x; the last EG closes the show line with DD. The assumed ID of line 2 is never used. Departures from the board: (1) the justifications are in lower case; the board has Pr1 EI, Pr2 UI, 4 EI, 3 5 MP, Pr 3 UI UI, 6 S 7MP, 6 S 8 ADJ, 9 EG, 10 EG DD. (2) Line 5 is written on the board without brackets round Gj ∧ L(ij); it is shown here exactly as written and is the same sentence in the course's informal notation (∧ beside →). No other line differs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "00:01"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "00:33"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "01:05"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "01:37"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "02:10"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "02:47"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "03:22"
+      },
+      {
+       "v": "IPKT1nKipkY",
+       "t": "03:54"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Checker result: with the basic rules only, the lines as displayed are accepted and the derivation is complete. Checked by running the checker.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "IPKT1nKipkY",
+       "t": "03:54"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s14",
+   "heading": "Worked example: Basic Derivation 2 (an operation inside a one-place predicate)",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "Basic Derivation 2 video, basic rules. Premises: 1 ∀x∀y(Fx∧Fy→Fa(xy)); 2 ∃x(Fx∧∀y(Fy→Ga(xy))). Conclusion to show: ∃x(Fx∧Gx). Here a is a two-place operation, and F and G are one-place predicates.",
+     "steps": [
+      "1.  Show ∃x(Fx ∧ Gx)",
+      "2.  ∼∃x(Fx ∧ Gx)    aid",
+      "3.  Fi ∧ ∀y(Fy → Ga(iy))    pr2 ei",
+      "4.  Fi    3 s",
+      "5.  ∀y(Fy → Ga(iy))    3 s",
+      "6.  Fi → Ga(ii)    5 ui",
+      "7.  Ga(ii)    4 6 mp",
+      "8.  ∀y(Fi ∧ Fy → Fa(iy))    pr1 ui",
+      "9.  Fi ∧ Fi → Fa(ii)    8 ui",
+      "10.  Fi ∧ Fi    4 4 adj",
+      "11.  Fa(ii)    9 10 mp",
+      "12.  Fa(ii) ∧ Ga(ii)    7 11 adj",
+      "13.  ∃x(Fx ∧ Gx)    12 eg dd"
+     ],
+     "answer": "Plan (00:01 to 00:38): for ∃x(Fx∧Gx) he wants Fα and Gα on their own with the same α, to adjoin and then EG; he also assumes ID. Line 3: premise 2 is an existential, so EI to the new letter i. Lines 4 and 5: simplify. Line 6: UI line 5 to i to match the Fi on line 4, so that modus ponens works (line 7: Ga(ii)). Line 8 and onwards: he needs Fa(ii) to go with Ga(ii), and premise 1 can give it: UI x to i (line 8), then UI y to i (line 9), giving Fi∧Fi→Fa(ii). Line 10: adjoin line 4 to itself to build Fi∧Fi. Line 11: modus ponens. Line 12: adjoin Fa(ii) and Ga(ii). Line 13: EG on the whole term a(ii), giving ∃x(Fx∧Gx), closing the show line with DD. Departures from the board: (1) the justifications are in lower case; the board has AID, P2 EI, 3 S, 5UI (written joined), 4 6 MP, P1 UI, 8 UI, 4 4 ADJ, 9 10 MP, 7 11 ADJ, 12 EG DD. (2) Line 8 and line 9 are written on the board without brackets round the antecedent, as Fi ∧ Fy → Fa(iy) and Fi ∧ Fi → Fa(ii); the same here, in the course's informal notation. No other line differs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "00:01"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "00:38"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "01:11"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "01:44"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "02:16"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "02:49"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "03:23"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "04:00"
+      },
+      {
+       "v": "inN_KiEZZ10",
+       "t": "04:37"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Checker result: with the basic rules only, the lines as displayed are accepted and the derivation is complete. Checked by running the checker.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "inN_KiEZZ10",
+       "t": "04:37"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s15",
+   "heading": "Worked example: All Rules Derivation (a blind UI, then UI to match)",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "All Rules Derivation video. Premises: 1 ∀x∃y∼(Fx∨Gy); 2 ∃x(Fx↔Gx)→∀x∃y∀zL(xyz). Conclusion to show: ∃x∃yL(xyy). All rules (QN and DM are used).",
+     "steps": [
+      "1.  Show ∃x∃yL(xyy)",
+      "2.  ∼∃x∃yL(xyy)    aid",
+      "3.  ∀x∼∃yL(xyy)    2 qn",
+      "4.  ∃y∼(Fx ∨ Gy)    pr1 ui",
+      "5.  ∼(Fx ∨ Gi)    4 ei",
+      "6.  ∼Fx ∧ ∼Gi    5 dm",
+      "7.  ∃y∼(Fi ∨ Gy)    pr1 ui",
+      "8.  ∼(Fi ∨ Gj)    7 ei",
+      "9.  ∼Fi ∧ ∼Gj    8 dm",
+      "10.  ∼Fi    9 s",
+      "11.  ∼Gi    6 s",
+      "12.  Show Fi → Gi",
+      "13.  Fi    acd",
+      "14.  ∼Fi    10 r 13 id",
+      "15.  Show Gi → Fi",
+      "16.  Gi    acd",
+      "17.  ∼Gi    11 r 16 id",
+      "18.  Fi ↔ Gi    12 15 cb",
+      "19.  ∃x(Fx ↔ Gx)    18 eg",
+      "20.  ∀x∃y∀zL(xyz)    19 pr2 mp",
+      "21.  ∃y∀zL(xyz)    20 ui",
+      "22.  ∀zL(xkz)    21 ei",
+      "23.  ∼∃yL(xyy)    3 ui",
+      "24.  ∀y∼L(xyy)    23 qn",
+      "25.  ∼L(xkk)    24 ui",
+      "26.  L(xkk)    22 ui 25 id"
+     ],
+     "answer": "Line 2: assumed ID, then line 3 QN at once (an automatic move). He does not QN again inside: you have to peel away the universal first. Premise 1 is a buried existential, so he does a blind UI (to x, line 4; he says it is the only time he advises a blind UI), then EI to the new letter i (line 5) and DM (line 6). He wants ∃x(Fx↔Gx), that is Fα→Gα and Gα→Fα with one α, but lines 5 and 6 have ∼Fx and ∼Gi, which do not match. So he UIs premise 1 again, to i (line 7), EI to the new letter j (line 8), DM (line 9), and gets ∼Fi (line 10) and ∼Gi (line 11) by simplification: now α = i. Lines 12 to 17: Show Fi→Gi and Show Gi→Fi, each by CD with an immediate contradiction (the lines 10 and 11 are repeated in). Line 18: CB. Line 19: EG gives ∃x(Fx↔Gx). Line 20: modus ponens with premise 2. Lines 21 and 22: UI the first universal leaving x as x, then EI at once to the new letter k. Line 23: UI line 3 to x so that the first slots of the two L's match, line 24: QN, line 25: UI to k to match the fixed second slot. Line 26: UI line 22 to k gives L(xkk), which contradicts line 25; ID closes. Departures from the board: the justifications are in lower case (the board has Pr 1 UI, 4 EI, 5 DM, 9 S, 6 S, ACD, 10 R 13 ID, 11 R16 ID, 12 15 CB, 18 EG, 19 P2 MP, 20 UI, 21 EI, 3 UI, 23 QN, 24 UI, 22 UI 25 ID, AID, 2 QN). Two readings are uncertain on the board: the last letter of the justification on line 18 is overwritten (read as CB; the lecturer says 'conditional to biconditional' in speech), and the letter written on lines 22, 25 and 26 is a tall k that could be a capital K (read as lower-case k, because a capital letter would not be a term). Lines 4 to 6 and 23 to 26 keep a free x, exactly as on the board.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "xrUthjZyFcU",
+       "t": "00:00"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "00:37"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "01:11"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "01:46"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "02:19"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "02:59"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "03:32"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "04:08"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "04:40"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "05:13"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "05:57"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "06:31"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "07:05"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "07:39"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "08:17"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "08:51"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "His summary of the proof has three parts: tackling premise 1 (a blind UI, then EI, then another UI to match when you know what you want); building the antecedent of premise 2 so that you can use modus ponens; and getting the assumed ID and the other L line to contradict. He says each part is easy, and that you could do it differently, for example by building the negation of the consequent and using modus tollens, then QN. He also says it can be done with the basic rules only, though the all-rules version is easier. The proof 'flowed from the golden rule: EI first, UI to match'.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xrUthjZyFcU",
+       "t": "00:00"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "09:23"
+      },
+      {
+       "v": "xrUthjZyFcU",
+       "t": "09:55"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Checker result: with all rules, the lines as displayed are accepted and the derivation is complete. With the basic rules only, the app refuses the lines that use qn (3 and 24) and dm (6 and 9) as derived rules. Checked by running the checker in both modes.",
+      "The app accepts the free x kept on lines 4 to 6 and 23 to 26. Checked by the same run."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "xrUthjZyFcU",
+       "t": "07:05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s16",
+   "heading": "Worked example: All Rules Harder (UD, EG, two EIs)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Premises: 1 ∀z(∃wA(wz)→B(zz)); 2 ∀x∃y∀zH(xyz); 3 ∃x∀y(H(xyy)→∀z∼G(xz)); 4 ∀x∀y(A(xy)→∼M(yx))→∼∃y∼G(yy). Conclusion to show: ∼∀x(B(xx)→∼∃zM(xz)). His plan: premise 1 is a massive universal and waits until he knows what to match; premise 2 is a universal-existential-universal that may hide a buried existential; premise 3 starts with an existential, so his first plan is to instantiate it first ('automatically'); premise 4 is a conditional, so he can build its antecedent or the negation of its consequent. Then he changes his mind (01:39): 'let's actually start with the universal derivation'. So the proof below builds the antecedent of premise 4 by a nested universal derivation first, and instantiates premise 3 only afterwards, at line 20.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "00:01"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "00:34"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "01:08"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "01:39"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "All Rules Harder video, as completed by the app. On the board, line 11 has no written justification: the lecturer only names modus ponens in speech (03:53). The 9 10 mp shown on line 11 is the app's completion, not his writing.",
+     "steps": [
+      "1.  Show ∼∀x(B(xx) → ∼∃zM(xz))",
+      "2.  ∀x(B(xx) → ∼∃zM(xz))    aid",
+      "3.  Show ∀x∀y(A(xy) → ∼M(yx))",
+      "4.  Show ∀y(A(xy) → ∼M(yx))",
+      "5.  Show A(xy) → ∼M(yx)",
+      "6.  A(xy)    acd",
+      "7.  Show ∼M(yx)",
+      "8.  M(yx)    aid",
+      "9.  ∃wA(wy) → B(yy)    pr1 ui",
+      "10.  ∃wA(wy)    6 eg",
+      "11.  B(yy)    9 10 mp",
+      "12.  B(yy) → ∼∃zM(yz)    2 ui",
+      "13.  ∼∃zM(yz)    11 12 mp",
+      "14.  ∃zM(yz)    8 eg 13 id",
+      "15.  [no sentence]    7 cd",
+      "16.  [no sentence]    5 ud",
+      "17.  [no sentence]    4 ud",
+      "18.  ∼∃y∼G(yy)    pr4 3 mp",
+      "19.  ∀y∼∼G(yy)    18 qn",
+      "20.  ∀y(H(iyy) → ∀z∼G(iz))    pr3 ei",
+      "21.  ∃y∀zH(iyz)    pr2 ui",
+      "22.  ∀zH(ijz)    21 ei",
+      "23.  H(ijj) → ∀z∼G(iz)    20 ui",
+      "24.  H(ijj)    22 ui",
+      "25.  ∀z∼G(iz)    23 24 mp",
+      "26.  ∼∼G(ii)    19 ui",
+      "27.  ∼G(ii)    25 ui 26 id"
+     ],
+     "answer": "Lines 2 to 17 build the antecedent of premise 4 by two nested UDs: Show ∀x∀y(A(xy)→∼M(yx)), inside it Show ∀y(A(xy)→∼M(yx)), then Show A(xy)→∼M(yx) by CD with A(xy) assumed, and Show ∼M(yx) by ID with M(yx) assumed. He says he could assume ID here but finds UD easy, and that he does it to show what a UD looks like. Premise 1 is UI'd to y ('I changed all the z's to y in order to match', line 9), A(xy) is generalized to ∃wA(wy) (line 10) so modus ponens gives B(yy) (line 11); line 2 UI'd to y gives B(yy)→∼∃zM(yz) (line 12); modus ponens (line 13); M(yx) is generalized to ∃zM(yz) (line 14) and contradicts line 13. The three closing rows are 7 cd, 5 ud and 4 ud (lines 15 to 17). Line 18: modus ponens of premise 4 and line 3; line 19: QN, literal, so the double negation stays: ∀y∼∼G(yy). Lines 20 to 27: EI premise 3 to i; UI premise 2 to i (the first slot of H is fixed to i); EI to j; UI line 20 to j; UI line 22 to j gives H(ijj); modus ponens gives ∀z∼G(iz); UI line 19 to i gives ∼∼G(ii) ('not not G i i'); UI line 25 to i gives ∼G(ii); ID closes. Departures from the board: (1) Line 11 B(yy): the board has no written justification on any frame; the lecturer only names modus ponens in speech (03:53). The justification 9 10 mp is the app's completion (line 9 is the conditional, line 10 is its antecedent), not his writing, so that the displayed proof is complete in the checker. (2) Line 14 is written 8 EG. 13 ID on the board (with a full stop); shown here as 8 eg 13 id. (3) The justifications are in lower case here; the board has P1 UI, 6 EG, 2 UI, 11 12 MP, 7 CD, 5 UD, 4 UD, P4 3 MP, 18 QN, P3 EI, P2 UI, 21 EI, 20 UI, 22 UI, 23 24 MP, 19 UI, 25 UI 26 ID. (4) The word Show is struck out on the board on lines 1, 3, 4, 5 and 7 once they are closed. No other line differs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "01:39"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "02:12"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "02:45"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "03:18"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "03:53"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "04:25"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "04:56"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "05:30"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "06:03"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "06:36"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "07:10"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "07:47"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "08:24"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "09:00"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "09:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "After the proof he says there are many ways to solve it: you could start with the H's, then the G's, and go back to the B's, and you do not need to build the antecedent by UD: quantifier negation avoids the problem. The UD was safe because x and y never appeared free before he did it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:12"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:46"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Checker result: the board version, as written, is refused at line 11 ('every line that is not a show line needs a justification'), and lines that depend on it are refused as knock-on errors. With 9 10 mp on line 11 the displayed derivation is accepted and complete under all rules. With the basic rules only the app refuses line 19 (qn is a derived rule). Checked by running the checker on both versions.",
+      "The two UDs on x and y are accepted. Each is checked on its own: the UD that closes Show line 4 (∀y, row 16: 5 ud) looks at y in the premises and in the lines above line 4; the UD that closes Show line 3 (∀x, row 17: 4 ud) looks at x in the premises and in the lines above line 3. Neither variable is free in a premise or in such a line (line 2 has no free variable; lines 1 and 3 are show lines that are not yet cancelled, so they do not count), so both pass. The free x of line 4 itself is not looked at by either check, because each scan stops above its own show line. Checked by the same run; the app also accepts the derivation with the EI of premise 3 done first."
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "03:53"
+      },
+      {
+       "v": "mZjXO07Rk7o",
+       "t": "10:46"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s17",
+   "heading": "The Logic 2010 test-level demonstration (Practice Test 1 problem 8, Practice Test 2 problem 9)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The Test Level Derivations video solves two Logic 2010 problems: problem 8, on the OneNote page titled Practice Test 1, and problem 9, on the page titled Practice Test 2. In his opening he says both derivations require understanding how existential instantiation and 'universal derivation' work (the caption's words; what he does on screen is instantiate), in that several slots of a predicate have to be instantiated, and that both also contain a little test of the 'EG puzzle': getting the right thing to instantiate to so that you can get the contradiction you need. In the Logic 2010 window the justifications are lower case, for example pr1 ei/i, pr2 ui/a(i), 3 ui/a(i), 4 ui/b(a(i)), 8 eg.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "00:00"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:43"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:47"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:21"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Problem 8 (Practice Test 1): premises ∃x∀y(D(ya(x)b(y))→∼∃zF(zb(z))) and ∀w∀zD(wwz); conclusion ∼∀wF(a(a)w). You may use the basic rules and the derived rules CDJ, DM, NC, NB, SC, QN and AV. His analysis: look at the main operator of premise 1, which is the existential, so EI it at once to i (line 3). In the d predicate of line 3 the second slot is a(i) and is fixed, while premise 2 can change its first two slots together, so he UIs the w's of premise 2 to a(i) (line 4). Line 3 is a universal over a conditional: its UI will change slot 1 and slot 3 of the d predicate together, and slot 1 of line 4 is fixed at a(i), so he UIs line 3 to a(i) (line 5), and then UIs line 4 to b(a(i)) so that it matches the antecedent of line 5 (line 6). Modus ponens gives ∼∃zF(zb(z)) (line 7). Then the puzzle: line 2 UI'd to b(a(a)) gives F(a(a)b(a(a))) (line 8), and EG gives ∃zF(zb(z)) (line 9), which contradicts line 7.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "00:34"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:09"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:43"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:16"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:47"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:21"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:53"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "04:26"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:00"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:32"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "06:05"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Problem 8 (Practice Test 1) as far as it is on screen (lines 1 to 9), with the closing row the lecturer says aloud. Premises: ∃x∀y(D(ya(x)b(y))→∼∃zF(zb(z))) and ∀w∀zD(wwz). Conclusion: ∼∀wF(a(a)w).",
+     "steps": [
+      "1.  Show ∼∀wF(a(a)w)",
+      "2.  ∀wF(a(a)w)    ass id",
+      "3.  ∀y(D(ya(i)b(y)) → ∼∃zF(zb(z)))    pr1 ei/i",
+      "4.  ∀zD(a(i)a(i)z)    pr2 ui/a(i)",
+      "5.  D(a(i)a(i)b(a(i))) → ∼∃zF(zb(z))    3 ui/a(i)",
+      "6.  D(a(i)a(i)b(a(i)))    4 ui/b(a(i))",
+      "7.  ∼∃zF(zb(z))    5 6 mp",
+      "8.  F(a(a)b(a(a)))    2 ui/b(a(a))",
+      "9.  ∃zF(zb(z))    8 eg",
+      "10.  [no sentence]    7 9 id"
+     ],
+     "answer": "Departures from the board: the closing row is not on any sampled frame (about 06:00 the Logic 2010 window shows row 10 empty, with line 9 justified 8 eg, and about 06:30 the video is already on the next problem). At 06:05 the lecturer says 'there you go 7 9 id'; line 10 is therefore added here as a row with no sentence, 7 9 id, supplied from his speech, closing the show line with lines 7 (∼∃zF(zb(z))) and 9 (∃zF(zb(z))). Lines 1 to 9 are as on the Logic 2010 screen; the program's label 'show conc' on line 1 is not shown. This example is marked inferred because of the added closing row.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "00:34"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:09"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "01:43"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:16"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "02:47"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:21"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "03:53"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "05:32"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "06:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Problem 9 (Practice Test 2): a theorem, no premises. Conclusion ∃x∀zM(za(x)b(z))→∼∀x∃w∀y∼M(a(w)xy). The problem statement notes that line 1 is provided. The same list of derived rules is allowed. The lecturer says to stare at the main connective, which is the conditional. He remarks that you could assume CD and then show the consequent by an assumed ID, 'probably the way most of you will do', but that some would go straight for an assumed ID, get the negation of the conditional, simplify left, simplify right, double negate, and end up 'functionally at the exact same point'. On the screen he does the second.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "06:37"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "07:08"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "07:41"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Problem 9 (Practice Test 2) as shown in the Logic 2010 window. No premises. Conclusion to show: ∃x∀zM(za(x)b(z))→∼∀x∃w∀y∼M(a(w)xy).",
+     "steps": [
+      "1.  Show ∃x∀zM(za(x)b(z)) → ∼∀x∃w∀y∼M(a(w)xy)",
+      "2.  ∼(∃x∀zM(za(x)b(z)) → ∼∀x∃w∀y∼M(a(w)xy))    ass id",
+      "3.  ∃x∀zM(za(x)b(z)) ∧ ∼∼∀x∃w∀y∼M(a(w)xy)    2 nc",
+      "4.  ∃x∀zM(za(x)b(z))    3 sl",
+      "5.  ∀x∃w∀y∼M(a(w)xy)    3 sr dn",
+      "6.  ∀zM(za(i)b(z))    4 ei/i",
+      "7.  ∃w∀y∼M(a(w)a(i)y)    5 ui/a(i)",
+      "8.  ∀y∼M(a(j)a(i)y)    7 ei/j",
+      "9.  ∀zM(za(i)b(z))    6 r",
+      "10.  M(a(j)a(i)b(a(j)))    9 ui/a(j)",
+      "11.  ∼M(a(j)a(i)b(a(j)))    8 ui/b(a(j))",
+      "12.  [no sentence]    10 11 id"
+     ],
+     "answer": "Line 2: assumed ID. Line 3: NC (2 nc). Line 4: simplify left. Line 5: simplify right, then double negation (3 sr dn). He now has two lines: line 4 an existential and line 5 a universal, so he starts with the existential: line 6 is EI to i. Compare lines 5 and 6, which are both universals. In line 5, M(a(w)xy) under ∀x, a UI changes only the second slot, and nothing there is fixed. In line 6, M(z a(i) b(z)), a UI of ∀z changes the first and third slots together, and its second slot is fixed at a(i). So he takes line 5 and UIs x to a(i) to match line 6's fixed second slot (line 7). That gives an existential, which he EIs at once to the new letter j (line 8). Line 9 repeats line 6 so that lines 8 and 9 can be stacked. The second slots already agree, so the puzzle is about the other two: in line 8 the first slot is fixed at a(j), and line 9's first and third slots change together, so line 9 is UI'd to a(j) (line 10: M(a(j)a(i)b(a(j)))), which makes the third slot b(a(j)), and line 8 is UI'd to b(a(j)) (line 11), giving the contradicting negation. Line 12: ID. Departures from the board: (1) line 1 carries the program's label 'show conc' as its justification on screen; it is left out here. (2) The Logic 2010 display writes the closing row with an empty sentence cell; shown as [no sentence]. (3) The lecturer's narration describes the CD route first; the screen is the direct assumed-ID route, which is what is shown. No other line differs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "06:37"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "07:08"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "07:41"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "08:14"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "08:47"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "09:20"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "09:55"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "10:29"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "11:01"
+      },
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "11:33"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8-s18",
+   "heading": "Practising these arguments in the app",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Practice. The lecturer's finished derivations from this unit's videos are on the app's Derivations page as practice problems, in the group 'From the lectures, Unit 8 (many-place predicates and operation terms)': the skill video's page 3 argument, All Rules Derivation, All Rules Harder, Basic Derivation, Basic Derivation 2, and Practice Test 2 problem 9. Practise them there rather than copying the proofs above. The practice problems ship as arguments only, without worked solutions; the page checks the lines you type, and the app saves what you have typed as your draft. This unit file has no drills. Practice Test 1 problem 8 of the Test Level video is not in that group: its closing justification is not on any sampled frame (the lecturer says it aloud at 06:05).",
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    },
+    {
+     "type": "table",
+     "head": [
+      "Rule",
+      "How the app expects the justification (all checked in the examples above)"
+     ],
+     "rows": [
+      [
+       "EI",
+       "pr1 ei, or 4 ei, or with the letter after a slash: pr1 ei/i. Alone on its line."
+      ],
+      [
+       "UI",
+       "3 ui, pr1 ui, 2 ui/b(i) (an operation term after the slash), pr 3 ui ui for two instantiations"
+      ],
+      [
+       "EG",
+       "3 eg, or closing: 12 eg dd"
+      ],
+      [
+       "QN",
+       "2 qn (literal forms only: the double negation is kept, as in line 19 of All Rules Harder)"
+      ],
+      [
+       "AV",
+       "3 av or pr1 av (derived rule)"
+      ],
+      [
+       "UD",
+       "a closing row with no sentence that cites the inner show line, for example 4 ud; the app also accepts a no-sentence row that cites an ordinary line which is exactly the body, or the body with ud at the end of its justification. The formula cited or written on the closing row must be exactly the show line without its ∀, with the same variable."
+      ],
+      [
+       "Assumptions and closings",
+       "aid, acd, ass id; dd, cd, id as in the earlier units"
+      ]
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    },
+    {
+     "type": "text",
+     "text": "Checker results for the Logic 2010 problems shown in the section above. Practice Test 1 problem 8: lines 1 to 9 as displayed are accepted, and with the row 7 9 id added the derivation is complete, with the basic rules only. Without the closing row the app reports 'Every line so far is correct. Still open: show line 1'. Checked by running the checker.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cR6P2O6bFlI",
+       "t": "06:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Practice Test 2 problem 9: with all rules the lines as displayed are accepted and the derivation is complete. With the basic rules only the app refuses line 3 (nc is a derived rule) and the lines that depend on it. Checked by running the checker in both modes.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    },
+    {
+     "type": "text",
+     "text": "Many-place terms are written in one bracket pair with no commas, L(b(i)yb(y)); a one-place predicate takes an operation term with no extra brackets, Fa(xy). EI needs a new variable, never a name or an operation term. UD needs the same variable as the show line, and that variable free in no premise and no line available at the show line. These were checked on small examples in the sections above. The boards write negation as ~; this file writes it as ∼, and that is the only change of symbol in the displayed derivations.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "u8-c1",
+   "front": "What do operations change about derivations?",
+   "back": "Nothing in the rules: operations just pick up individual terms, so they fit into the derivation system. You can UI to an operation term and you can EG from one.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c2",
+   "front": "Does the course teach derivation rules for identity?",
+   "back": "No. Identity has its own set of rules and the system would need them added; the lecturer says the course is not going to learn them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "00:04"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "00:38"
+    }
+   ]
+  },
+  {
+   "id": "u8-c3",
+   "front": "How are the terms of a many-place predicate written on the lecturer's boards?",
+   "back": "Side by side in one pair of brackets, no commas: L(b(i)yb(y)), F(xa(x)y), H(ijj).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "00:01"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "05:29"
+    },
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "07:47"
+    }
+   ]
+  },
+  {
+   "id": "u8-c4",
+   "front": "How is an operation term written, and can operations nest?",
+   "back": "Operation letter and brackets round its entries: a(x), b(i), a(a(i)); a many-place operation lists its entries with no commas, d(ae(f)g). A completed operation is one term, so they nest.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:05"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u8-c5",
+   "front": "How is a one-place predicate with an operation term written, and what is the tell?",
+   "back": "No brackets after the predicate letter: Ga(iy), from his line ∀y(Fy→Ga(iy)). Because G has no brackets it is one-place, and the a is a two-place operation taking i and y.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "inN_KiEZZ10",
+     "t": "01:44"
+    }
+   ]
+  },
+  {
+   "id": "u8-c6",
+   "front": "How does the lecturer's board write a UI to an operation term?",
+   "back": "With the term after a slash: 2 UI/b(i). Logic 2010 writes it in lower case: pr2 ui/a(i), 4 ui/b(a(i)).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:46"
+    },
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "01:43"
+    },
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u8-c7",
+   "front": "What convention decides a scope conflict, such as the x in ∃x(Fx∧∀x(Gx→Hx))?",
+   "back": "The most immediate scope wins: the x in Gx and Hx belongs to the ∀x, not the ∃x.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "01:13"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "01:48"
+    }
+   ]
+  },
+  {
+   "id": "u8-c8",
+   "front": "The slide sets ∃x(Fx∧∀x(Gx→Hx)) beside ∃y(Fy∧∀x(Gx→Hx)) with the sign ≡. What is the point?",
+   "back": "The choice of letter is arbitrary, so one could write the second sentence. We need the convention only to decipher sentences written the first way.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "01:48"
+    }
+   ]
+  },
+  {
+   "id": "u8-c9",
+   "front": "What does the AV slide say (the rule)?",
+   "back": "From ∀αφα infer ∀βφβ, and from ∃αφα infer ∃βφβ, where (as the slide prints it) φβ is a substitution of all instances of α for β within φ. The slide's schemas put β in place of α, for the occurrences of α that the leading quantifier binds: on his scope-conflict slide ∃x(Fx∧∀x(Gx→Hx)) and ∃y(Fy∧∀x(Gx→Hx)) differ only in the outer quantifier and the x in Fx; the inner ∀x(Gx→Hx) stays. (His spoken shorthand is 'all the X's to Y's'.) Checked: the app accepts that change.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-c10",
+   "front": "What is the AV slide's restriction?",
+   "back": "β cannot appear free or bound within φ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-c11",
+   "front": "What does AV show about bound variables?",
+   "back": "That which letter a bound variable has does not matter: he says a ∀x can be changed to y or i, and as long as it is bound it does not impact the derivation. The new letter must still meet the slide's restriction: β cannot appear free or bound within φ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-c12",
+   "front": "Is AV a basic rule?",
+   "back": "No. Alphabetic variants is a derived rule in the course's system, so it cannot be treated as one of the basic rules.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c13",
+   "front": "Name the two uses of AV that the lecturer gives.",
+   "back": "Making explicit what the scope-conflict convention already tells us, and understanding the restrictions on universal derivation (getting round the first one).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "03:31"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:43"
+    }
+   ]
+  },
+  {
+   "id": "u8-c14",
+   "front": "In the app, what must a new letter satisfy for av?",
+   "back": "The quantifier must be the main operator of the line. It must be a different variable that appears neither free nor bound in the formula after the quantifier. Only the occurrences bound by the first quantifier change; an inner quantifier on the same letter keeps its own. Checked with the checker.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    }
+   ]
+  },
+  {
+   "id": "u8-c15",
+   "front": "What is the UD pattern on the slide?",
+   "back": "Show ∀αφα; inside it Show φα, closed by CD, ID or DD; then ∀αφα by UD.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c16",
+   "front": "What is the UD restriction on the slide?",
+   "back": "α cannot appear unbound in any previous available line, or in a premise used in an available line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c17",
+   "front": "What is the key feature of a universal derivation, according to the lecturer?",
+   "back": "The arbitrariness of α: the letter you do the UD to has to be perfectly arbitrary.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "03:31"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c18",
+   "front": "What happens if α already appears unbound in a previous available line?",
+   "back": "You will not be able to close the universal derivation on α.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c19",
+   "front": "May you show an instance with a different letter β and close the UD on ∀αφα?",
+   "back": "Not in this course's system (the Logic 2010 style). You have to instantiate to α itself, and the system says the variables do not match up. The lecturer says in principle there is nothing wrong with the reasoning, but it is a convention.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:38"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-c20",
+   "front": "What does the lecturer say about the convention that UD must use the same letter?",
+   "back": "'I don't fully agree with this', but it is a convention adopted by a lot of texts, so the course sticks with it.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-c21",
+   "front": "In the lecturer's route, how do you do a UD for ∀αφα when α is unavailable?",
+   "back": "Show ∀βφβ by UD with a different letter β that is nice and arbitrary, then change β back to α with AV. The AV step has to give exactly ∀αφα, so it is subject to AV's restriction (see the app card on what must hold for this route).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:43"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c22",
+   "front": "What are the lines of the 'UD with AV' pattern?",
+   "back": "Want ∀αφα; Show ∀βφβ; Show φβ; CD/ID/DD; ∀βφβ UD; ∀αφα AV.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:43"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c23",
+   "front": "What other route can replace AV in that situation?",
+   "back": "He says he could have done the exact same derivation with an assumed ID and quantifier negation instead.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c24",
+   "front": "When was the UD safe in the All Rules Harder derivation?",
+   "back": "In his words, x and y had never appeared free before he did it. He adds that if he had done some work ahead of it he would have 'cheated' on his UD and needed AV or QN; he does not say which work.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "10:12"
+    },
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "10:46"
+    }
+   ]
+  },
+  {
+   "id": "u8-c25",
+   "front": "What is the odd feature of UD's second restriction?",
+   "back": "It speaks of a premise 'used in an available line' rather than of any premise. The lecturer says logicians took a cue from mathematicians.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:49"
+    }
+   ]
+  },
+  {
+   "id": "u8-c26",
+   "front": "How does the lecture read a premise with a free variable, like Fx→Gx?",
+   "back": "As a hidden code that it is universally quantified: as if ∀x(Fx→Gx) had been written. The slide: 'Free variables in premises are actually universally quantified'.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "07:55"
+    }
+   ]
+  },
+  {
+   "id": "u8-c27",
+   "front": "How does the lecturer turn a free-variable premise into a universal?",
+   "back": "Because he reads a free variable in a premise as a hidden universal quantification, he runs a clean UD on it, as in his slide derivation: Show ∀x(Fx→Gx); inside, Show Fx→Gx; repeat the premise; close with UD. (This app refuses that UD: see the app card on free-variable premises.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "08:28"
+    }
+   ]
+  },
+  {
+   "id": "u8-c28",
+   "front": "In his slide derivation, why, says the lecturer, can that UD close although x is free in the premise?",
+   "back": "In his words: the UD restriction says free variables in premises do not affect UD; 'they only affect it if we somehow use the premise in a subsequent line'. His background is the convention that a free variable in a premise is a hidden universal quantification. He does not say which lines count as subsequent; the slide's wording is 'a premise used in an available line'. In his derivation premise 1 is used on line 4, below the Show of line 2 that the UD closes.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "08:28"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:02"
+    }
+   ]
+  },
+  {
+   "id": "u8-c29",
+   "front": "What should you do first with a derivation whose premises have free variables?",
+   "back": "In his advice: because free variables in premises are hidden universals, prove the universal quantification of each such premise (AV can change the letters), then continue as normal. (The app refuses the UD step of that proof: see the app card on free-variable premises.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:02"
+    }
+   ]
+  },
+  {
+   "id": "u8-c30",
+   "front": "In the app, does the lecturer's UD on a premise with a free variable work?",
+   "back": "No. The app refuses a UD on x when x is free in any premise, used or not ('x cannot appear unbound in a premise'). This is stricter than the slide's wording ('a premise used in an available line'), and the slide's own derivation is refused at the UD row. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:49"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "08:28"
+    }
+   ]
+  },
+  {
+   "id": "u8-c31",
+   "front": "What does the 'Arbitrary Variable' slide say about UD and EI?",
+   "back": "UD: α cannot appear unbound in any previous available line, or in a premise used in an available line. EI: α cannot appear in any previous line or premise.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-c32",
+   "front": "Which restriction is stronger, UD's or EI's?",
+   "back": "EI's: α cannot appear in any previous line or premise at all, even if it is bound. UD's is much weaker.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-c33",
+   "front": "What is an arbitrary variable, technically speaking?",
+   "back": "Just something we don't know anything about. Both restrictions are even a little too strong for that basic idea.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:07"
+    }
+   ]
+  },
+  {
+   "id": "u8-c34",
+   "front": "Why, in the lecturer's view, is the EI restriction so strong?",
+   "back": "It is convention that differs between textbooks, and he thinks it is pedagogical: EI is messed up so often that writers put a blanket restriction on it.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:07"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:40"
+    }
+   ]
+  },
+  {
+   "id": "u8-c35",
+   "front": "Do you need to worry about the extra restrictions on arbitrary variables?",
+   "back": "No, says the lecturer: they are on top, for practical or pedagogical reasons, not logical ones.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:40"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "11:12"
+    }
+   ]
+  },
+  {
+   "id": "u8-c36",
+   "front": "In the app, what does EI need?",
+   "back": "A variable (i to z) that appears nowhere earlier, in any premise or in the conclusion; never a name or an operation term. EI stands alone on its line. Checked with the checker.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-c37",
+   "front": "May you UI to an operation term?",
+   "back": "Yes. Put the operation term for every occurrence of the variable that the ∀ binds: UI of ∀x∃yF(xa(x)y) to a(b) gives ∃yF(a(b)a(a(b))y).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:05"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:38"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-c38",
+   "front": "What must UI do with every occurrence of the variable it replaces?",
+   "back": "Put the same term, even a long operation term, in every place where the variable that the ∀ binds stands. He says 'wherever there is an x' of his formula ∀x∃yF(xa(x)y), where one ∀x binds every x. (An occurrence that a nested quantifier on the same letter binds is not replaced: from ∀x(Fx∧∃xGx), UI to a gives Fa∧∃xGx. Checked.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:38"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-c39",
+   "front": "Which UI of ∀x∃yF(xa(x)y) violates the capturing rule?",
+   "back": "UI to y: the y would be caught by the ∃y. The board crosses out ∃yF(ya(y)y).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-c40",
+   "front": "What can EG generalize?",
+   "back": "Occurrences of one and the same singular term (he says 'any singular term, any singular individual', and 'as many instances of that same individual at the same time'), as many of them at once as you like. a(i) and a(a(i)) are different terms, so they cannot both go to one variable. The new variable has two restrictions (Unit 6 EG slide): it may not be bound anywhere in the line being generalized, and if it differs from the term being generalized it may not be free in that line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:42"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:24"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:56"
+    },
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "19:32"
+    },
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "20:05"
+    }
+   ]
+  },
+  {
+   "id": "u8-c41",
+   "front": "Must EG generalize every instance of the term?",
+   "back": "No. You can generalize the first i, leave the second alone and generalize the third.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "03:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c42",
+   "front": "Can EG generalize a whole operation term, such as a(i)?",
+   "back": "Yes. From F(a(i)b(i)a(a(i))) the board gets ∃yF(yb(i)a(y)); the structure is preserved.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "03:50"
+    }
+   ]
+  },
+  {
+   "id": "u8-c43",
+   "front": "What is the common EG error with operation terms?",
+   "back": "Generalizing two different terms to the same variable, for example a(i) in one slot and a(a(i)) in another, giving F x b(i) x (the attempted ∃xF(xb(i)x), reconstructed from his speech). They are not the same term, so it is cheating.",
+   "source": "lecture",
+   "certainty": "inferred",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:24"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-c44",
+   "front": "In the app, why is ∃xF(xb(i)x) refused as an EG of F(a(i)b(i)a(a(i)))?",
+   "back": "Because eg replaces some or all occurrences of one term by the variable, and here two different terms (a(i) and a(a(i))) would be replaced. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:24"
+    }
+   ]
+  },
+  {
+   "id": "u8-c45",
+   "front": "What is the golden rule?",
+   "back": "EI first, UI to match. Nothing changes in multi-place logic: you just have to match more carefully.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "02:16"
+    }
+   ]
+  },
+  {
+   "id": "u8-c46",
+   "front": "What does the lecturer call the most important question when matching slots?",
+   "back": "Which slots are fixed and cannot change. In his words: 'I always match to what is fixed'.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "08:47"
+    },
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "09:00"
+    }
+   ]
+  },
+  {
+   "id": "u8-c47",
+   "front": "How does the stacking method work?",
+   "back": "Write what you want with blanks for the slots that must be the same, write what you have underneath with the changeable parts blank, keeping any operation around them (the third slot is b of something, so he writes b with a blank inside it, not a blank for the whole slot), and compare slot by slot. Fixed slots tell you what the blanks must be.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "06:33"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "07:06"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "07:38"
+    }
+   ]
+  },
+  {
+   "id": "u8-c48",
+   "front": "In the skill example, why must α be b(i) in L(α α b(α))?",
+   "back": "Because the line from premise 1, ∀yL(b(i)yb(y)), has L(b(i) y b(y)) after the ∀y, and its first slot is fixed to b(i). So UI the y to b(i), giving L(b(i)b(i)b(b(i))): the first two whole slots are b(i) and the third whole slot is b(b(i)). Then generalize the three b(i), the third one being inside the third slot.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:13"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:46"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "09:18"
+    }
+   ]
+  },
+  {
+   "id": "u8-c49",
+   "front": "When does the lecturer advise a blind UI?",
+   "back": "Only when the existential is buried under a universal.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "01:46"
+    }
+   ]
+  },
+  {
+   "id": "u8-c50",
+   "front": "What usually follows a blind UI?",
+   "back": "Going back and UIing again to match something you want.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "03:32"
+    }
+   ]
+  },
+  {
+   "id": "u8-c51",
+   "front": "In Basic Derivation, does the lecturer UI a premise when there is no guidance to match?",
+   "back": "In Basic Derivation the lecturer does not: with no guidance to match, 'I can always do it later'. He UIs when something is fixed that he can match to.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "01:05"
+    },
+    {
+     "v": "IPKT1nKipkY",
+     "t": "01:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-c52",
+   "front": "In Basic Derivation, what does the lecturer do when a UI uncovers an existential?",
+   "back": "He EIs at once ('never wait'), with a letter that has not appeared anywhere in the proof.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "01:05"
+    },
+    {
+     "v": "IPKT1nKipkY",
+     "t": "01:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-c53",
+   "front": "How are two nested universals instantiated in one move?",
+   "back": "Both are UI'd on one line, justified Pr 3 UI UI, for example x to i and y to j.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "02:10"
+    },
+    {
+     "v": "IPKT1nKipkY",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u8-c54",
+   "front": "How do you EG a double existential?",
+   "back": "One quantifier at a time: first change one letter to a variable, then change the other.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "03:22"
+    },
+    {
+     "v": "IPKT1nKipkY",
+     "t": "03:54"
+    }
+   ]
+  },
+  {
+   "id": "u8-c55",
+   "front": "May ADJ use the same line twice?",
+   "back": "Yes: the lecturer adjoins line 4 to itself to build Fi∧Fi (4 4 ADJ).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "inN_KiEZZ10",
+     "t": "04:00"
+    }
+   ]
+  },
+  {
+   "id": "u8-c56",
+   "front": "What is the plan for showing ∃x(Fx∧Gx)?",
+   "back": "Get Fα and Gα on their own with the same α, adjoin them, then EG.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "inN_KiEZZ10",
+     "t": "00:38"
+    }
+   ]
+  },
+  {
+   "id": "u8-c57",
+   "front": "Why does the lecturer put in an assumed ID even when he doubts he needs it?",
+   "back": "In Basic Derivation he says: 'It never hurts, and sometimes it will save you on certain proofs where you actually didn't think you needed it.' That is his remark about that proof.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "00:33"
+    }
+   ]
+  },
+  {
+   "id": "u8-c58",
+   "front": "In All Rules Derivation, why is the QN of ∼∃x∃yL(xyy) done only once, not again inside the ∀x?",
+   "back": "QN is automatic on the assumed-ID line, but the inner negated existential has to wait: you have to peel away the universal first.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "00:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-c59",
+   "front": "What are the three parts of the All Rules Derivation proof, in the lecturer's summary?",
+   "back": "Tackling premise 1 (blind UI, EI, UI again to match); building the antecedent of premise 2 so you can modus ponens; and getting the assumed ID and the other L line to contradict.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "09:23"
+    }
+   ]
+  },
+  {
+   "id": "u8-c60",
+   "front": "In Logic 2010 problem 9 (Practice Test 2), what are the two ways to start with the conditional conclusion?",
+   "back": "Assume CD and show the consequent by an assumed ID, or go straight to an assumed ID, then NC, simplify left, simplify right and double negation. He says they reach functionally the same point; the screen shows the second.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "07:08"
+    },
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "07:41"
+    }
+   ]
+  },
+  {
+   "id": "u8-c61",
+   "front": "What do the derived rules in Logic 2010 problems 8 and 9 (Practice Tests 1 and 2) include?",
+   "back": "CDJ, DM, NC, NB, SC, QN and AV, in addition to the basic rules.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "00:00"
+    },
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "06:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-c62",
+   "front": "In the app, which Unit 8 rules need the 'all rules' option?",
+   "back": "av and qn (derived rules in the app), and the sentential derived rules dm and nc seen in the worked examples; with basic rules only, lines using them are refused. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c63",
+   "front": "In the app, how is a universal derivation closed, and what must the closing line be?",
+   "back": "Usually a row with no sentence, justified like 5 ud, citing the inner show line whose sentence is the show line's body with the same variable. The app also accepts a no-sentence row citing an ordinary line that is exactly the body, or the body with ud at the end of its justification. In every form the formula cited or written on the closing row must be exactly the show line without its ∀, with the same variable. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c64",
+   "front": "On the board, what does the lecturer do when line 3 is ∀x∼∃yL(xyy) and he wants the L's to match?",
+   "back": "UI line 3 to x (line 23), QN the result, then UI to k to match the fixed second slot of the other L.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "07:39"
+    },
+    {
+     "v": "xrUthjZyFcU",
+     "t": "08:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c65",
+   "front": "In All Rules Harder, why does line 19 stay as ∀y∼∼G(yy) after QN?",
+   "back": "QN is literal: it gives ∀y∼∼G(yy) from ∼∃y∼G(yy). He instantiates it and says 'not not G i i'.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "06:03"
+    },
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "09:00"
+    }
+   ]
+  },
+  {
+   "id": "u8-c66",
+   "front": "In the app, what must hold for the UD-then-AV route to reach the exact target?",
+   "back": "The new letter β must be free in no premise and in no line available at Show ∀βφβ, and α must appear neither free nor bound in φβ, or the AV step back is refused (∀z(Fz∧∃xGx) cannot go back to ∀x(Fx∧∃xGx)). β must also not be free in φα, and the AV step back must give exactly the target: from ∀yL(yy) AV gives only ∀xL(xx), never the target ∀xL(xy), while ∀zL(zy) does go back to ∀xL(xy). Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:43"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-c67",
+   "front": "In the app, what restrictions are there on the new variable of EG?",
+   "back": "It may not be bound anywhere in the line being generalized, and if it differs from the term being generalized it may not be free in that line (the two restrictions on the Unit 6 EG slide). A term is replaced as a whole, in some, all or none of its occurrences (from Fa∧Ga the app accepts ∃x(Fa∧Ga)). Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "19:32"
+    },
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "20:05"
+    },
+    {
+     "v": "2uF6WwyuT9g",
+     "t": "21:46"
+    }
+   ]
+  },
+  {
+   "id": "u8-c68",
+   "front": "In the app, can an assumed ID block a later UD?",
+   "back": "Yes, if its sentence has a free variable. The assumed sentence stays on an available line, so a UD on that variable inside the same show line is refused (for example ∼Fx under Show Fx blocks a nested UD on x). Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "00:33"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-c69",
+   "front": "In the app, can you prove ∀x(Fx→Gx) by UD from the premise Fx→Gx, as in the lecturer's slide derivation?",
+   "back": "No. The app refuses the closing UD with 'ud restriction: x cannot appear unbound in a premise, but it is free in premise 1'. It is stricter than the slide's wording ('a premise used in an available line'): it refuses UD on a variable that is free in any premise, used or not. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "08:28"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:02"
+    },
+    {
+     "b": "ch3 §7"
+    }
+   ]
+  },
+  {
+   "id": "u8-c70",
+   "front": "In the app, what earlier work can make a UD fail (compare the lecturer's 'cheated' remark)?",
+   "back": "A UD on x is refused if x is free in a premise, or on a line written before the Show that is still available at it. In the All Rules Harder derivation, a line ∃wA(wx)→B(xx) (premise 1 by UI) written before the Show ∀x∀y(…) makes the UD on x refused, while doing the EI of premise 3 first (to the new letter i) leaves both UDs accepted. Checked.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "10:12"
+    },
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "10:46"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "u8-q1",
+   "type": "mc",
+   "prompt": "In the Unit 8 lecture, which rule lets you change the letter of a quantifier's variable, and of every occurrence it binds, for example from ∀x(Fx→Gx) to ∀y(Fy→Gy)?",
+   "options": [
+    "Universal instantiation (UI)",
+    "Alphabetic variance (AV)",
+    "Universal derivation (UD)",
+    "Quantifier negation (QN)"
+   ],
+   "answer": 1,
+   "explain": "The AV slide gives ∀αφα therefore ∀βφβ (and the same for ∃). UI drops the quantifier, UD introduces a universal, and QN moves a negation across a quantifier.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-q2",
+   "type": "tf",
+   "prompt": "Alphabetic variance is a basic rule of the system.",
+   "answer": false,
+   "explain": "The lecturer says AV is a derived rule, so it cannot be treated as one of the basic rules.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-q3",
+   "type": "mc",
+   "prompt": "The slide shows ∃x(Fx∧∀x(Gx→Hx)). By the convention the lecturer states for scope conflict, which quantifier binds the x in Gx and Hx?",
+   "options": [
+    "The ∀x, because the most immediate scope wins",
+    "The ∃x, because the outermost quantifier wins",
+    "Both quantifiers at once",
+    "Neither: the sentence is ill-formed"
+   ],
+   "answer": 0,
+   "explain": "The slide says: when there is scope conflict, the most immediate scope wins. The x in Gx→Hx therefore belongs to the ∀x.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "01:13"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "01:48"
+    }
+   ]
+  },
+  {
+   "id": "u8-q4",
+   "type": "mc",
+   "prompt": "The AV slide's restriction reads: β cannot appear free or bound within φ. Take ∀x(Fx→Gy). To which of these letters may AV change the variable x?",
+   "options": [
+    "x",
+    "y",
+    "z"
+   ],
+   "answer": 2,
+   "explain": "φ is Fx→Gy. The letters x and y both appear in it (y free), so they are excluded by the restriction. z appears nowhere in φ, so ∀z(Fz→Gy) is allowed.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-q5",
+   "type": "tf",
+   "prompt": "From ∀x∃yL(xy), AV may give ∀y∃yL(yy).",
+   "answer": false,
+   "explain": "The restriction says β cannot appear free or bound within φ. Here φ is ∃yL(xy), which contains y (bound), so the change to y is not allowed.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:21"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "02:56"
+    }
+   ]
+  },
+  {
+   "id": "u8-q6",
+   "type": "mc",
+   "prompt": "Premise 1 is ∀xFx and line 1 is Show ∀xFx∧∀xFx. Line 2 is Fx (from premise 1 by UI), so x is free in a line that is available at any later show line, and a UD on Show ∀xFx cannot be closed. The letter y appears nowhere earlier and nowhere in Fx. Which way out does the lecturer's UD-with-AV route give for getting ∀xFx?",
+   "options": [
+    "Show ∀yFy by UD (with Show Fy inside it), then change ∀yFy to ∀xFx by AV",
+    "Show Fy under Show ∀xFx and close the UD on ∀xFx anyway",
+    "Use EI on line 2 to get rid of the free x",
+    "Ignore the restriction, because x is bound in the show line"
+   ],
+   "answer": 0,
+   "explain": "The slide 'UD with AV': show ∀βφβ by UD, then ∀αφα by AV. Here β is y: y is free nowhere earlier, so the UD on ∀y is allowed, and x does not appear in Fy, so AV back to ∀x is allowed. The system does not allow closing a UD on ∀x from a line with another letter, EI needs an existential and line 2 is not one, and the restriction is about an earlier line with x free, not about the show line.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:43"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-q7",
+   "type": "tf",
+   "prompt": "According to the lecturer, in the course's Logic 2010-style system a UD on Show ∀αφα may be closed from a line showing φβ with a different letter β.",
+   "answer": false,
+   "explain": "He says such systems do not allow this: to show ∀α something you have to instantiate to α itself, and the system says the variables do not match up.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:38"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "05:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-q8",
+   "type": "mc",
+   "prompt": "According to the lecture, how is a premise with a free variable, such as Fx→Gx, read?",
+   "options": [
+    "As if it were existentially quantified, ∃x(Fx→Gx)",
+    "As a sentence about one particular name",
+    "As an ill-formed premise that cannot be used",
+    "As if it were universally quantified, ∀x(Fx→Gx)"
+   ],
+   "answer": 3,
+   "explain": "The slide says free variables in premises are actually universally quantified: a hidden code, as if the writer was too lazy to write ∀x.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "07:55"
+    }
+   ]
+  },
+  {
+   "id": "u8-q9",
+   "type": "tf",
+   "prompt": "According to the UD restriction on the lecturer's slide, a premise with α unbound blocks a UD on α only if that premise is used in an available line.",
+   "answer": true,
+   "explain": "The slide reads: α cannot appear unbound in any previous available line, or in a premise used in an available line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:49"
+    }
+   ]
+  },
+  {
+   "id": "u8-q10",
+   "type": "mc",
+   "prompt": "On the lecturer's slide derivation (premises Fx→Gx and Fa; Show ∀x(Fx→Gx), Show Fx→Gx, Fx→Gx from premise 1) he closes with UD although x is free in premise 1. How does he read a premise with a free variable, and what does he say about such premises and the UD restriction? (The question asks only what he says, not what this app accepts.)",
+   "options": [
+    "A free variable in a premise is a hidden universal quantification, so he first proves the universal from the premise; free variables in premises do not affect UD, and in his words 'they only affect it if we somehow use the premise in a subsequent line'",
+    "The premise is first instantiated by EI, so x is no longer free",
+    "UD never looks at premises",
+    "x is renamed y by AV before the UD"
+   ],
+   "answer": 0,
+   "explain": "He reads free variables in a premise as hidden universal quantification (his slide: 'Free variables in premises are actually universally quantified'; 07:55), so he first turns premise 1 into ∀x(Fx→Gx) by a clean UD. He then says the UD restriction means such free variables do not affect UD, and 'they only affect it if we somehow use the premise in a subsequent line' (08:28). He does not say which lines count as subsequent or define 'available'. In his derivation premise 1 is used on line 4, which lies below the Show of line 2 that the UD closes. The textbook's UD rule (ch3 §7) tests only lines above and available from the show line, and a later line, or one in a box, is not available from it (ch1 §5), so line 4 is not such a line. The other options are false: premise 1 has no ∃, so EI is not used on it; the restriction does apply to a premise that is used in a subsequent line; and no AV is used before the UD. How this app treats such a premise is a separate matter: it refuses this UD (see the app notes in the section on free variables in premises).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "07:55"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "08:28"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:02"
+    },
+    {
+     "b": "ch3 §7"
+    },
+    {
+     "b": "ch1 §5"
+    }
+   ]
+  },
+  {
+   "id": "u8-q11",
+   "type": "tf",
+   "prompt": "In this app, a UD on ∀x is refused whenever x is free in any premise, even a premise that is used on no line.",
+   "answer": true,
+   "explain": "The app's check is stricter than the slide: the variable must be free in no premise at all. Checked: 'ud restriction: x cannot appear unbound in a premise'.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "06:49"
+    }
+   ]
+  },
+  {
+   "id": "u8-q12",
+   "type": "mc",
+   "prompt": "Premise 1 is ∀xFx. Line 1 is Show ∀xFx∧∀xFx. Line 2 is Fx (from premise 1 by UI). Line 3 is Show ∀xFx, line 4 is Show Fx, line 5 is Fx (pr1 ui dd), and the student closes line 3 with 4 ud. What blocks the UD?",
+   "options": [
+    "The letter in the inner show line differs from the show line's letter",
+    "x is free in line 2, which is available at show line 3 (the first UD restriction)",
+    "x is free in premise 1",
+    "Line 5 does not repeat premise 1"
+   ],
+   "answer": 1,
+   "explain": "The first restriction: α cannot appear unbound in any previous available line. Line 2 is such a line. The letters match, and in premise 1 the x is bound.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "04:04"
+    }
+   ]
+  },
+  {
+   "id": "u8-q13",
+   "type": "mc",
+   "prompt": "Which of the two restrictions on the 'Arbitrary Variable' slide, UD's or EI's, does the lecturer call much stronger?",
+   "options": [
+    "UD's: α cannot appear unbound in any previous available line",
+    "They are equally strong",
+    "EI's: α cannot appear in any previous line or premise",
+    "Neither is a restriction"
+   ],
+   "answer": 2,
+   "explain": "He says the EI restriction is much, much stronger: α cannot appear in any previous line or premise at all, even if it is bound.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-q14",
+   "type": "tf",
+   "prompt": "The slide's EI restriction rules out a letter that already appears in an earlier line even if it appears there only bound.",
+   "answer": true,
+   "explain": "The lecturer says it can't appear in any previous line or premise at all, even if it's bound.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-q15",
+   "type": "mc",
+   "prompt": "What does the lecturer say an arbitrary variable is, technically speaking?",
+   "options": [
+    "Just something we don't know anything about",
+    "A variable that is bound in every premise",
+    "Any letter from a to h",
+    "A variable that appears in the conclusion"
+   ],
+   "answer": 0,
+   "explain": "He says technically an arbitrary variable is something we do not know anything about, and that both restrictions are a little too strong for that idea.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:07"
+    }
+   ]
+  },
+  {
+   "id": "u8-q16",
+   "type": "tf",
+   "prompt": "The lecturer says the extra-strong restrictions on EI and UD are logically necessary.",
+   "answer": false,
+   "explain": "He says they are conventions of textbooks, put in for practical or pedagogical reasons, not logical ones.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "10:40"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "11:12"
+    }
+   ]
+  },
+  {
+   "id": "u8-q17",
+   "type": "mc",
+   "prompt": "Premise: ∀x∃yF(xa(x)y). Which line is a correct UI of it?",
+   "options": [
+    "∃yF(a(b)a(x)y)",
+    "∃yF(ya(y)y)",
+    "∃yF(a(b)a(a(b))y)",
+    "∃yF(a(b)a(a(b))b)"
+   ],
+   "answer": 2,
+   "explain": "UI puts the same term, here a(b), for every x. ∃yF(a(b)a(x)y) leaves one x, ∃yF(ya(y)y) is the UI to y that the lecturer crosses out, and the option ending in b also changes the y that the ∃y binds.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:05"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:38"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-q18",
+   "type": "mc",
+   "prompt": "From ∀x∃yF(xa(x)y), which UI violates the capturing rule, as the lecturer says?",
+   "options": [
+    "UI to y",
+    "UI to d",
+    "UI to a(b)",
+    "UI to d(ae(f)g)"
+   ],
+   "answer": 0,
+   "explain": "The y would be caught by the ∃y. UI to d, to a(b) and to d(ae(f)g) are all shown as legitimate.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-q19",
+   "type": "tf",
+   "prompt": "A UI to an operation term must put that same term for every occurrence of the variable that the quantifier binds.",
+   "answer": true,
+   "explain": "The lecturer says the exact same thing has to go wherever there is an x: 'it has to go to every single x'.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "01:38"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u8-q20",
+   "type": "mc",
+   "prompt": "Line 2 is ∀yL(b(i)yb(y)). What does the justification 2 UI/b(i) give?",
+   "options": [
+    "L(b(i)b(i)b(y))",
+    "L(b(i)b(i)b(b(i)))",
+    "L(b(i)yb(b(i)))",
+    "L(iii)"
+   ],
+   "answer": 1,
+   "explain": "UI/b(i) puts b(i) for every y: the second slot becomes b(i) and the y inside b becomes b(i), so the third slot is b(b(i)). This is line 3 on the lecturer's board.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:46"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "09:18"
+    }
+   ]
+  },
+  {
+   "id": "u8-q21",
+   "type": "mc",
+   "prompt": "Line 3 is ∀y(D(ya(i)b(y))→∼∃zF(zb(z))). What does 3 UI/a(i) give?",
+   "options": [
+    "D(a(i)ya(i))→∼∃zF(zb(z))",
+    "D(a(i)a(i)b(y))→∼∃zF(zb(z))",
+    "D(ya(i)b(y))→∼∃zF(a(i)b(a(i)))",
+    "D(a(i)a(i)b(a(i)))→∼∃zF(zb(z))"
+   ],
+   "answer": 3,
+   "explain": "The ∀y binds the first slot and the y inside b; both get a(i). The ∃z part is not touched. This is line 5 of the Logic 2010 demonstration.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cR6P2O6bFlI",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u8-q22",
+   "type": "mc",
+   "prompt": "From F(a(i)b(i)a(a(i))), which is a correct existential generalization?",
+   "options": [
+    "∃xF(xb(i)x)",
+    "∃yF(yb(i)a(y))",
+    "∃zF(a(i)zz)",
+    "∃zF(a(i)za(a(z)))"
+   ],
+   "answer": 1,
+   "explain": "∃yF(yb(i)a(y)) generalizes the term a(i), also inside a(a(i)), to y, as on the lecturer's board. The other three put one variable for two different terms (for instance a(i) and a(a(i)), or b(i) and i); he calls the first of these cheating, because those are not the same term.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "03:50"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "04:24"
+    }
+   ]
+  },
+  {
+   "id": "u8-q23",
+   "type": "tf",
+   "prompt": "EG must generalize every occurrence of the chosen term.",
+   "answer": false,
+   "explain": "The lecturer says you do not have to generalize all of them: you can generalize the first i, leave the second alone and generalize the third.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "03:17"
+    }
+   ]
+  },
+  {
+   "id": "u8-q24",
+   "type": "mc",
+   "prompt": "Premise 1 is ∃xGx. The letters already occurring are x (bound, in premise 1), i (on line 2, Fi) and j (on line 3, Hj). By the slide's EI restriction (α cannot appear in any previous line or premise), which instance of premise 1 may EI write?",
+   "options": [
+    "Gi",
+    "Gj",
+    "Gk",
+    "Gx"
+   ],
+   "answer": 2,
+   "explain": "Only k appears in no previous line or premise. The slide forbids i and j (they appear in earlier lines) and x (it appears in premise 1, even though it is bound there).",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "09:35"
+    }
+   ]
+  },
+  {
+   "id": "u8-q25",
+   "type": "mc",
+   "prompt": "The goal is ∃xL(xxb(x)), that is, a line of the form L(α α b(α)): the same term α in the first slot, in the second slot and inside b in the third slot. Line 2 is ∀yL(b(i)yb(y)), and line 3 is to be a UI of line 2 that has this form. Using the lecturer's stacking, in which a slot that cannot change decides what α is, which option gives α and line 3?",
+   "options": [
+    "α is i: line 3 is L(b(i)ib(i)), from UI to i",
+    "α is y: line 3 is L(b(i)yb(y)), from UI to y",
+    "α is b(y): line 3 is L(b(i)b(y)b(b(y))), from UI to b(y)",
+    "α is b(i): line 3 is L(b(i)b(i)b(b(i))), from UI to b(i)"
+   ],
+   "answer": 3,
+   "explain": "The first slot of line 2 is b(i), and a UI cannot change it, so α has no choice but to be b(i). The UI then sends y to b(i): the second slot becomes b(i) and the b(y) of the third slot becomes b(b(i)), giving L(b(i)b(i)b(b(i))). The first two whole slots are b(i), the third whole slot is b(b(i)), and the third occurrence of b(i) is inside it. The other three lines do not have the form L(α α b(α)), so no EG gives ∃xL(xxb(x)) from them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "E1weRMzM08I",
+     "t": "07:38"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:13"
+    },
+    {
+     "v": "E1weRMzM08I",
+     "t": "08:46"
+    }
+   ]
+  },
+  {
+   "id": "u8-q26",
+   "type": "mc",
+   "prompt": "When does the lecturer say he would advise doing a blind UI?",
+   "options": [
+    "When the existential is buried under a universal",
+    "Whenever a premise is a double universal",
+    "As the first step of every derivation",
+    "Never"
+   ],
+   "answer": 0,
+   "explain": "He says it is the only time he would advise a blind UI: a buried existential (then he goes back and UIs again to match).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "01:46"
+    }
+   ]
+  },
+  {
+   "id": "u8-q27",
+   "type": "tf",
+   "prompt": "To get ∃x∃y(Gx∧∼H(xy)) from Gj∧∼H(ji), the lecturer generalizes one quantifier at a time: first the i to y, then the j to x.",
+   "answer": true,
+   "explain": "He says he has to do one EG at a time: line 10 changes i to y, and line 11 changes the j's to x.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "IPKT1nKipkY",
+     "t": "03:22"
+    },
+    {
+     "v": "IPKT1nKipkY",
+     "t": "03:54"
+    }
+   ]
+  },
+  {
+   "id": "u8-q28",
+   "type": "mc",
+   "prompt": "In All Rules Derivation, line 2 is ∼∃x∃yL(xyy) (assumed ID) and line 3 is ∀x∼∃yL(xyy). Which rule justifies line 3?",
+   "options": [
+    "UI",
+    "QN",
+    "EG",
+    "AV"
+   ],
+   "answer": 1,
+   "explain": "Quantifier negation turns ∼∃αφ into ∀α∼φ. The lecturer calls QN an automatic move you can do at once.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "00:00"
+    },
+    {
+     "v": "xrUthjZyFcU",
+     "t": "00:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-q29",
+   "type": "mc",
+   "prompt": "Line 3 is ∀x∼∃yL(xyy) and line 23 is ∼∃yL(xyy). Which rule, applied to line 3, justifies line 23?",
+   "options": [
+    "EI",
+    "QN",
+    "UI",
+    "MP"
+   ],
+   "answer": 2,
+   "explain": "Line 3 has the universal ∀x as its main operator; UI drops it and puts x for the x's it bound (here leaving x as the term), which is 23 = 3 UI on the board.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "07:39"
+    }
+   ]
+  },
+  {
+   "id": "u8-q30",
+   "type": "tf",
+   "prompt": "The lecturer says that on a line such as ∀x∼∃yL(xyy) you can apply QN to the inner ∼∃y directly, without first removing the ∀x.",
+   "answer": false,
+   "explain": "He says you are not allowed to: the negation can be moved in later, but you have to peel away the universal first.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xrUthjZyFcU",
+     "t": "00:37"
+    }
+   ]
+  },
+  {
+   "id": "u8-q31",
+   "type": "tf",
+   "prompt": "The course teaches derivation rules for identity.",
+   "answer": false,
+   "explain": "The lecturer says identity comes with its own rules that would have to be added to the system, and that the course is not going to learn them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "00:04"
+    },
+    {
+     "v": "xKN3MNZhlqY",
+     "t": "00:38"
+    }
+   ]
+  },
+  {
+   "id": "u8-q32",
+   "type": "mc",
+   "prompt": "On the board of All Rules Harder, line 6 is A(xy) and line 10 is ∃wA(wy). Which rule justifies line 10?",
+   "options": [
+    "EI",
+    "UI",
+    "QN",
+    "EG"
+   ],
+   "answer": 3,
+   "explain": "Line 10 is line 6 with the term x generalized to w under a new ∃w; the lecturer writes 6 EG.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "mZjXO07Rk7o",
+     "t": "03:53"
+    }
+   ]
+  }
+ ],
+ "drills": []
+}

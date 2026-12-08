@@ -1,0 +1,5242 @@
+{
+ "unit": 2,
+ "title": "Sentential semantics",
+ "sections": [
+  {
+   "id": "u2-s1",
+   "heading": "Syntax, semantics and the five connectives",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Syntax is the grammar of the symbolic language: the rules about which letters and symbols you may use and where you may put them. Semantics is the meaning of the symbolic language: it deals with questions about truth, such as how to tell when a complex compound sentence is true and what makes it false. Unit 2 teaches syntax first, then semantics.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "00:35"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "01:07"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Sentential logic is the introductory branch of logic that focuses on the logical connectives we use to build larger, more complicated sentences. Complex (compound) sentences are built up out of simple parts, and the connectives join the parts.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "01:38"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Connective",
+      "Symbol",
+      "Spoken name",
+      "Formal name",
+      "Kind"
+     ],
+     "rows": [
+      [
+       "not",
+       "∼",
+       "tilde",
+       "negation",
+       "unary"
+      ],
+      [
+       "and",
+       "∧",
+       "hat",
+       "conjunction",
+       "binary"
+      ],
+      [
+       "or",
+       "∨",
+       "wedge",
+       "disjunction",
+       "binary"
+      ],
+      [
+       "if-then",
+       "→",
+       "arrow",
+       "conditional",
+       "binary"
+      ],
+      [
+       "if and only if",
+       "↔",
+       "double arrow",
+       "biconditional",
+       "binary"
+      ]
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:10"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:43"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "02:48"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:21"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:56"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:44"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:11"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This is a summary table. The slide (sn8Z2fomV3k f_006-f_007) lists the five connectives as Negation, And, Or, If Then and If And Only If with their symbols, and labels negation \"Unary Connective\" and the other four \"Binary Connective\". The spoken names (tilde, hat, wedge, arrow, double arrow) are said aloud at 02:10, and the formal names conjunction, disjunction, conditional and biconditional are given in lecture 3 (OhKZScBoCVM 02:48 to 07:44); they are not on the connectives slide.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:10"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:43"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer says the choice of symbols is arbitrary and can change, but these five are the ones used in this course. A unary connective modifies a single thing (negation is the only one). A binary connective modifies two things (and, or, if-then, if and only if).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:10"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "02:43"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An atomic sentence is a singular statement with no logical connective in it. A molecular sentence (also called compound or complex) is built up from atomic sentences using connectives. Atomic sentences are just plain true-or-false statements.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "03:15"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "05:23"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "\"Grass is green\": atomic (no connective).",
+      "\"I like fried chicken\": atomic.",
+      "\"I'll have fries or salad\": molecular, because \"or\" is a connective joining two things.",
+      "\"Clean your room\": neither atomic nor molecular. It is a command, and a statement is something that carries a truth value.",
+      "\"It's not nice out\": debatable. Atomic if \"it's not nice out\" is itself the base statement; molecular if the base statement is \"it is nice out\" and it is negated. Most people call it molecular because it contains \"not\". The lecturer says it does not matter much here and promises to return to it in the symbolization work.",
+      "\"If it snows, then either John or Sally will take the bus, unless it's a snow day in which case John and Sally will walk\": molecular (it has many connectives). This is the kind of sentence we speak in real life and the kind the course wants you to dissect."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "03:47"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "04:19"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "04:51"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "05:23"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Symbols allowed in sentential logic: the capital letters P through Z for atomic sentences (the lecturer says this choice is arbitrary but we need an agreement), the five connective symbols, and brackets for organization. He notes that round ones are properly called parentheses and square ones brackets, but he says he often calls the round ones brackets, and he almost always uses the round ones. In these notes 'brackets' means round brackets (parentheses).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "05:23"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "05:55"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "06:27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s2",
+   "heading": "Official notation and well-formed formulas",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A symbolic sentence is anything written with the symbols of sentential logic (the letters, the five connectives, brackets). That alone is not enough to carry meaning, just as raw letters and punctuation do not make meaningful English. Something well-formed is something that can carry meaning, that is, can be true or false.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "06:27"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "07:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A well-formed formula (wff, pronounced \"woof\") is a symbolic sentence written in official notation. The lecturer calls it the gold standard way of writing, at least while learning. Official notation is a clean way of generating statements that can have meaning or truth conveyed to them.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "07:33"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:53"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "12:26"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Whenever you have a binary connective, put a pair of brackets around the entire sentence the connective joins.",
+      "Never put brackets around a unary connective (a negation).",
+      "Never put brackets around an atomic sentence on its own.",
+      "So there is one pair of brackets for each binary connective.",
+      "So the number of left (open) brackets equals the number of right (close) brackets."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "08:06"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "08:38"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(P ∨ Q)",
+      "(P → R)",
+      "(X ∧ Y)"
+     ],
+     "caption": "Official notation examples from the slide: \"you can have fries or salad\"; \"if it rains, then the sidewalks are wet\"; \"it's Saturday and we have logic\". Each binary connective has its own pair of brackets.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "08:38"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:11"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"I don't like cats\": the slide gives its symbolization as \"∼T or T\" (see the slide note below). Either way there are no brackets around the negation or the letter, because you never put brackets around a unary connective or around an atomic sentence on its own. A symbolized sentence may be false: the lecturer says you are allowed to symbolize statements that are just false, and remarks that it might not even be Saturday for \"It's Saturday and we have logic\" ((X ∧ Y)); that conjunction may be false and can still be symbolized.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:11"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: the slide's entry \"∼T or T\" for \"I don't like cats\" is not one sentence of the symbolic language, and the \"or\" is not a connective. The lecturer says \"this is either negation T or T\": the English can be symbolized as the negation ∼T (if the base statement is \"I like cats\") or as the atomic T (if \"I don't like cats\" is itself the base statement). This is the same choice as for \"It's not nice out\" in the atomic-or-molecular list (slide: \"A or M\"). Neither version has brackets.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:11"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "04:51"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "((S ∧ T) → (R ∧ Z))"
+     ],
+     "caption": "The lecturer's last official-notation example: \"if bikes and scooters are great, then Aida will buy one of each\". The slide shows no abbreviation scheme. In the next lecture the slide peels its brackets off step by step (see the informal notation section).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "09:44"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "01:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Strict definition of a wff (the lecturer says he will never quiz this exact definition; what matters is the general idea). Let φ and ψ stand for any wff. (1) Any atomic sentence letter P through Z is a wff. (2) If φ is a wff, the negation of φ is a wff. (3) If φ and ψ are wffs, then (φ → ψ), (φ ↔ ψ), (φ ∧ ψ) and (φ ∨ ψ) are wffs, each with brackets. The general idea: a wff uses only the symbols of sentential logic and is built up from atomic sentences (or other molecular sentences) using official notation.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "10:47"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:20"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:53"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: on the slide, clause 2 of the definition reads \"If φ is a sentence, then ∼φ is a WFF\", with \"sentence\" where clauses 1 and 3 say WFF. The lecturer says \"well-formed formula\", and clause 2 is written that way here.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "10:47"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s3",
+   "heading": "Informal notation, the hierarchy and the right-most rule",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Informal notation is a relaxed style: a well-formed symbolic sentence that does not have all the extra brackets of official notation. It is still perfectly meaningful but easier to write. Its key feature is that it is not ambiguous: there is only one way to read it. Almost everything in the course is written in informal notation, and the lecturer says it is how most people write symbolic logic.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "00:36"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "02:50"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "03:21"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "20:18"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "23:03"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "23:36"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Put brackets around only some of the binary connectives (you do not have to remove the maximum number; remove as many as you are comfortable with).",
+      "Still never put brackets around a unary connective or around an atomic sentence.",
+      "Removing brackets must never change the meaning of the sentence.",
+      "Ambiguity is resolved by two conventions: the hierarchy of connectives, and the right-most rule.",
+      "You still need equal numbers of open and close brackets."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "03:54"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "04:26"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "06:37"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "12:06"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "15:23"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Strength",
+      "Connectives",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Strongest",
+       "→ and ↔ (\"the arrows\")",
+       "An arrow dominates over ∧ and ∨"
+      ],
+      [
+       "Middle",
+       "∧ and ∨",
+       "Dominate over ∼"
+      ],
+      [
+       "Weakest",
+       "∼",
+       "Everything else dominates over the negation; it reaches only its immediate operand (the letter, another negation, or the bracketed sentence right next to it)"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "04:59"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "11:34"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "12:39"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide ranks the connectives in three levels: → and ↔ together at the top (strongest), ∧ and ∨ together in the middle, ∼ at the bottom (weakest). Its instruction for connectives on the same level is: \"Use ( ) to disambiguate connectives on the same level\". The hierarchy is used when connectives are at the same level (not separated by brackets). The lecturer's analogy: if English had only the period, semicolon and comma, the period cuts the text up first, then the semicolon, then the comma. The lecture calls → and ↔ together \"the arrows\" and ranks them above ∧ and ∨.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "04:59"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "05:32"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "06:04"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "11:34"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The right-most rule: if a sentence has a string of ands in a row, or a string of ors in a row (all ands or all ors, never a mixture), the right-most connective of the string is the main connective, and you can drop all the brackets inside the string.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "04:26"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:43"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "08:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The right-most rule does NOT apply to arrows or negations (so a pair of arrows needs brackets), and it does NOT help with a mixture of ∧ and ∨ at the same level, which is ambiguous.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "08:16"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:13"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:48"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:51"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ∧ Q ∧ R ∧ S"
+     ],
+     "caption": "A string of ands: the brackets of the official form can all be peeled off, and by the right-most rule the right-most ∧ is the main connective.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:43"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "Q → P ∧ R"
+     ],
+     "caption": "Read as Q → (P ∧ R): the arrow is stronger than the and, so the arrow is the main connective inside.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:10"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:43"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Official notation",
+      "Informal notation"
+     ],
+     "rows": [
+      [
+       "(P ∨ Q)",
+       "P ∨ Q"
+      ],
+      [
+       "(P ∨ (Q → (P ∧ R)))",
+       "P ∨ (Q → P ∧ R)"
+      ],
+      [
+       "(((P ∧ Q) ∧ R) ∧ S)",
+       "P ∧ Q ∧ R ∧ S"
+      ],
+      [
+       "((P → Q) → R)",
+       "(P → Q) → R"
+      ],
+      [
+       "(∼(P ↔ Q) ∧ (S → ∼T))",
+       "∼(P ↔ Q) ∧ (S → ∼T)"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "06:04"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "06:37"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:10"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "07:43"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "08:16"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "08:49"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "((S ∧ T) → (R ∧ Z))",
+      "(S ∧ T) → (R ∧ Z)",
+      "S ∧ T → R ∧ Z"
+     ],
+     "caption": "The slide peels the brackets off the last official example one step at a time: first the outer pair, then (shown as the third line) the pairs inside. For the unbracketed third line the lecturer first poses a question, how to read it and whether it is ambiguous (02:17); the hierarchy taught later (04:59) resolves it: the arrow is stronger than ∧, so S ∧ T → R ∧ Z reads as (S ∧ T) → (R ∧ Z).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "01:42"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "02:17"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "04:59"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Taking brackets off can change the meaning. Removing the brackets from ∼(P ∧ Q) gives ∼P ∧ Q, where the negation (the weakest connective) can no longer reach past P and modifies only P. Likewise, \"R or S and T\" is ambiguous (an ∨ and an ∧ at the same level), and the right-most rule cannot rescue it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "12:39"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:13"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:48"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(∼(P ∧ Q) ↔ (R ∨ (S ∧ T)))",
+      "∼(P ∧ Q) ↔ R ∨ (S ∧ T)",
+      "∼P ∧ Q ↔ R ∨ (S ∧ T)"
+     ],
+     "caption": "The slide's levels example. Line 1 is official, line 2 is a correct informal version, and line 3 (marked with a red X on the slide) has a different meaning because the negation now reaches only P. A fourth line on the slide, ∼(P ∧ Q) ↔ R ∨ S ∧ T, keeps the main connective but is ambiguous: ∨ and ∧ are at the same level and the right-most rule does not apply to a mixture.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "09:57"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "10:30"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "11:34"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "12:06"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "12:39"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:13"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Brackets around an atomic sentence, such as ∼(P): never allowed.",
+      "Brackets around a negation, such as (∼(P ∧ Q)): never allowed.",
+      "A mixture of ∧ and ∨ at the same level, such as X ∧ Y ∨ Z: ambiguous, no right-most rule for a mixture.",
+      "Two arrows in a row without brackets, such as S → T → V: the right-most rule applies only to ands and ors.",
+      "Unequal numbers of open and close brackets (a hard-to-spot mistake). The slide's example is ∼(P → (Q ∨ R → ∼(S ∧ (T ↔ ∼P))), which has one more open bracket than close."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "13:48"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:20"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:51"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "15:23"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Check that the letters are from P through Z, that the brackets balance, and that nothing is bracketed that should not be.",
+      "Count the binary connectives. Official notation needs exactly one pair of brackets for each binary connective (and none around a negation or a letter). If every pair is there and nothing is wrong, the sentence is official.",
+      "If there are fewer pairs than binary connectives and nothing is wrong, it is informal.",
+      "If something is wrong (brackets around a negation, a mixture of ∧ and ∨ at one level, unbalanced brackets), it is not well-formed.",
+      "For an official or informal sentence, mark the main connective."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "00:32"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "01:04"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "03:15"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "03:48"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "04:52"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Classify (P ∧ Q) → R and ((P ∧ Q) → R) as official, informal or not well-formed.",
+     "steps": [
+      "Count binary connectives: two (∧ and →) in each.",
+      "(P ∧ Q) → R has one pair of brackets, fewer than the two an official sentence needs, and nothing is wrong.",
+      "((P ∧ Q) → R) has two pairs, one for each binary connective, and none around a negation or a letter."
+     ],
+     "answer": "(P ∧ Q) → R is informal; ((P ∧ Q) → R) is official.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "01:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s4",
+   "heading": "Levels, main connectives and parsing",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Brackets stop the reach of a connective. A connective inside brackets is at a lower level than one outside them, because the brackets stop it from reaching out. With no brackets, all connectives are at the same level and any of them could be the main connective, so the hierarchy decides. (The lecturer says he is only roughing this out by examples.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "09:57"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "10:30"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "11:02"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "11:34"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide says: every molecular sentence is in one of five forms, ∼φ, (φ → ψ), (φ ↔ ψ), (φ ∧ ψ), (φ ∨ ψ). The main connective is the logical connective in those forms. It is what the sentence \"is\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "15:54"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "16:28"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The main connective is the connective that dominates the sentence and binds everything together. It is fundamentally what the sentence is: when the lecturer asks \"what is this statement?\", he means its main connective. It is the only connective that matters when evaluating properties of statements and arguments: its column gives the sentence's final truth value, although filling it in first needs the values of the weaker connectives and letters inside. A bare sentence letter has no connective; read the letter's own value. You need to know what a main connective is, not recite the technical definition. If you cannot find the main connective, you cannot go on beyond this unit.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "15:54"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "16:28"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "22:31"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "10:28"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:42"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Connectives inside brackets cannot be the main connective when something outside the brackets joins things.",
+      "Among the connectives that are not inside brackets, use the hierarchy: an arrow beats ∧ and ∨, and the negation is weakest.",
+      "If the tie is a string of ∧ only or ∨ only, the right-most one is main.",
+      "In official notation, a binary main connective is the one whose brackets surround the whole sentence. The exception is a negation: in ∼(P ∧ Q) the brackets surround only the ∧, and the negation outside them is main.",
+      "A negation can be the main connective: in ∼(…) the connective inside the brackets cannot reach the negation."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "10:30"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "17:01"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "18:05"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "18:38"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:11"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Find the main connective of P ∨ (Q → P ∧ R).",
+     "steps": [
+      "The candidates are ∨, → and ∧.",
+      "The → and the ∧ are inside brackets, at a lower level, and cannot reach out to bind the P.",
+      "So the main connective is ∨.",
+      "Inside the brackets, → and ∧ are at the same level, so the hierarchy makes → the main connective there."
+     ],
+     "answer": "The main connective is ∨. (The sentence is the first one on the lecturer's \"Find the Main Connective\" slide, with a green arrow over the ∨.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "16:28"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "17:01"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "17:33"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "06:37"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Find the main connective of S → ∼Q ∨ Z.",
+     "steps": [
+      "There are no brackets, so all three connectives are at the same level.",
+      "Apply the hierarchy: the conditional is the strongest connective."
+     ],
+     "answer": "The main connective is →.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "18:38"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Find the main connective of P ∧ R ∧ W.",
+     "steps": [
+      "It is a string of ands, so the right-most rule applies."
+     ],
+     "answer": "The main connective is the right-most ∧.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "18:38"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Find the main connective of ∼(P ↔ ∼T ∨ Z).",
+     "steps": [
+      "The ↔, the second ∼ and the ∨ are all inside the brackets.",
+      "The ↔ cannot reach outside the brackets to the first negation.",
+      "So the negation at the front is the thing that modifies everything."
+     ],
+     "answer": "The main connective is the first ∼. Many people wrongly say ↔, because they assume a negation cannot be the main connective. (The slide shows this sentence without a marked arrow; the answer is spoken at 19:11 to 19:45.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:11"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:45"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Find the main connective of ∼(P ↔ Q) ∧ (S → ∼T).",
+     "steps": [
+      "The ↔ and the → are inside brackets, at a lower level, so they cannot be main.",
+      "That leaves the ∼ and the ∧, at the same level.",
+      "By the hierarchy the negation is weakest."
+     ],
+     "answer": "The main connective is ∧. (The slide puts a green arrow over the ∧.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "17:33"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "18:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Parsing means breaking a sentence down, again and again, until you reach its atomic parts. Find the main connective. If it is binary, split the sentence into its two parts; if it is the negation, there is a single part (what the negation modifies). Then find the main connective of each part (the lecturer calls these the sub main connectives) and split again, until only atomic letters remain.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:45"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "20:18"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "20:51"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "21:24"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "21:58"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Parse (P ∧ Q → S) ↔ ∼(P ∨ W).",
+     "steps": [
+      "Main connective: ↔ (the candidates are ↔ and ∼, and ↔ is stronger). Split into P ∧ Q → S and ∼(P ∨ W).",
+      "Main connective of P ∧ Q → S is →; it splits into P ∧ Q and S. Main connective of ∼(P ∨ W) is ∼; it has a single part, P ∨ W.",
+      "Main connective of P ∧ Q is ∧, splitting into P and Q. Main connective of P ∨ W is ∨, splitting into P and W."
+     ],
+     "answer": "The atomic parts reached are P, Q, S, P, W. (The slide shows this parse tree, with an arrow over the main connective of each node.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "20:18"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "20:51"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "21:24"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "21:58"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s5",
+   "heading": "Truth functionality and the truth tables of the connectives",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Sentential logic is truth functional: the truth value of a large molecular statement boils down to the truth values of its atomic parts, and the connectives turn those into the truth value of the whole, building up from the small parts to the medium parts to the overall sentence. So truth tables can work out the whole truth conditions of any statement. The semantics adopted here is only about when a sentence is true and when it is false.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "00:04"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "00:36"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "01:09"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "You do not need to memorize the tables. In this philosophy course the tables follow what and, or, if-then and if-and-only-if already mean in natural language, so you can think them through.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "01:09"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:17"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "P",
+      "Q",
+      "∼P",
+      "P ∧ Q",
+      "P ∨ Q",
+      "P → Q",
+      "P ↔ Q"
+     ],
+     "rows": [
+      [
+       "T",
+       "T",
+       "F",
+       "T",
+       "T",
+       "T",
+       "T"
+      ],
+      [
+       "T",
+       "F",
+       "F",
+       "F",
+       "T",
+       "F",
+       "F"
+      ],
+      [
+       "F",
+       "T",
+       "T",
+       "F",
+       "T",
+       "T",
+       "F"
+      ],
+      [
+       "F",
+       "F",
+       "T",
+       "F",
+       "F",
+       "T",
+       "T"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "01:43"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "02:48"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:21"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "05:01"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "05:33"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:44"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Negation flips the truth value.",
+      "Conjunction (and): true only when both conjuncts are true, false otherwise.",
+      "Disjunction (or) is inclusive: false only when both disjuncts are false, true in every other case (including both true).",
+      "Conditional (if-then): false in only one case, a true antecedent with a false consequent; true in every other case.",
+      "Biconditional (if and only if): true when both sides have the same truth value, false when they differ."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "01:43"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "02:48"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:21"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "05:33"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Terms: in a conjunction the two sides are the left and right conjuncts; in a disjunction, the disjuncts. A conditional has an antecedent (front) and a consequent (back). Order matters for the conditional (\"if it rains then the sidewalk is wet\" differs from \"if the sidewalk is wet then it's raining\"), but not for and or or. Always remember: the antecedent implies the consequent.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "02:48"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:21"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:56"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "04:28"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "13:14"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Why is a conditional true when its antecedent is false? Think of the sign \"shoplifters will be prosecuted\", meaning \"if you shoplift, then you will be prosecuted\". If the sign works and nobody shoplifts, the claim was not a lie. Only a shoplifter who is not prosecuted (true antecedent, false consequent) makes it false. A conditional promises that one case will not occur; if that case never occurs, the promise has been kept and the conditional is true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "06:05"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "06:36"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:09"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Know your minimal cases. Conjunction has one unique case (true only when both are true). Disjunction has one unique case (false only when both are false). The conditional has one unique case (false only for true antecedent, false consequent). Negation always just flips. The biconditional has no unique case: two ways to be true and two ways to be false. Unique cases make truth tables and shortened tables easier.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:44"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:17"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:49"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Connective",
+      "Ways true",
+      "Ways false"
+     ],
+     "rows": [
+      [
+       "∼",
+       "1",
+       "1"
+      ],
+      [
+       "∧",
+       "1",
+       "3"
+      ],
+      [
+       "∨",
+       "3",
+       "1"
+      ],
+      [
+       "→",
+       "3",
+       "1"
+      ],
+      [
+       "↔",
+       "2",
+       "2"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "07:44"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A truth value assignment (TVA) is an assignment of truth values to the atomic statements of the sentence you are looking at. It is one row of a truth table, uniquely defined by the combination of trues and falses for the atomic letters. A truth table is the table of all possible TVAs. With n distinct atomic letters there are 2^n possible TVAs (the slide says \"n is the number of unique atomics\"): 2 letters give 4 rows, 3 letters give 8, 4 letters give 16, and so on (a metatheorem in logic). A letter that appears several times counts once.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:49"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "09:23"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "09:55"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s6",
+   "heading": "Building a full truth table",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Count the distinct atomic letters, n (a letter that appears several times counts once). There are 2^n rows.",
+      "Make a column for each atomic letter, then a column for each logical connective and each atomic letter in the statement.",
+      "Fill in the TVAs (all combinations for the atomic letters) with the splitting technique below.",
+      "Identify the main connective of the statement and mark it (for a bare sentence letter, use the letter's own column).",
+      "Carry the truth values of the atomic letters through to every occurrence of those letters in the sentence.",
+      "Evaluate from the weakest connectives (lowest level) up, building the small parts first. The main connective is always last."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "09:55"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "11:01"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "11:35"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:08"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:42"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "15:28"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "00:33"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "01:06"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Splitting technique (do not memorize the rows): the first atomic letter is true in the top half of the rows and false in the bottom half (in the lecturer's three-letter example, 8 rows: T T T T F F F F).",
+      "The second letter splits each half again (in the three-letter example: T T F F T T F F).",
+      "The third letter splits again (in the three-letter example: T F T F T F T F).",
+      "With two letters this gives the four rows TT, TF, FT, FF (TVA 2 is P true, Q false)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "03:14"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "03:46"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "00:33"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "09:23"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: the sequences T T F F and T F T F belong to the three-letter example. In general each successive letter halves the length of the runs: with four distinct letters (16 rows) the runs are 8, 4, 2 and 1, so the second letter runs in fours (T T T T F F F F, repeated) and only the last letter alternates T F.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "03:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "To evaluate a connective, look at the column of the main connective of each of its immediate parts (or the letter's own column, if the part is just a sentence letter), not at the atomic letters inside a compound part. The truth value of any compound part of the sentence is always shown by its main connective's column; a bare letter's value is in its own column. Example: in ∼(P → Q), the negation modifies P → Q, so you flip the → column, not the P column. For the main connective, the left and right parts are represented by their own main connectives (or by their letter columns, if they are letters).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "14:22"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "14:55"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "15:28"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "16:01"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "02:46"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "03:51"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Handy shortcuts: a conditional with a false antecedent is true; a disjunction with a true side is true (it is false only when both sides are false); a conjunction is true only when both sides are true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "dnxRazaOegM",
+       "t": "02:46"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "03:51"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "02:48"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "03:21"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Build the full truth table for ∼(P → Q) ∨ (Q ↔ P) and state its semantic property.",
+     "steps": [
+      "Two letters, so 4 rows: TT, TF, FT, FF for P, Q.",
+      "The main connective is ∨: the ∨ and the ∼ are at the same level, and ∨ is higher in the hierarchy.",
+      "Evaluate the weakest connectives first: the → column (T F T T) and the ↔ column (T F F T).",
+      "The negation modifies P → Q, so flip the → column: F T F F.",
+      "Finally the ∨ looks at the main connectives of its sides, the ∼ column (F T F F) and the ↔ column (T F F T). A disjunction is false only when both sides are false: that happens on row 3 only."
+     ],
+     "answer": "The statement is false on TVA 3 (P false, Q true) and true on every other TVA. It is contingent. (This is the lecture 3 slide; the lecture 4 slide shows the same table. The slides mark the main-connective ∨ column, with a red arrow at row 3 on lecture 3's last table, but print no verdict word; the lecturer says \"contingent\" aloud.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "10:28"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "11:35"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:08"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "13:16"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "14:22"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "16:33"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "02:10"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "P",
+      "Q",
+      "P → Q",
+      "∼(P → Q)",
+      "Q ↔ P",
+      "∼(P → Q) ∨ (Q ↔ P)"
+     ],
+     "rows": [
+      [
+       "T",
+       "T",
+       "T",
+       "F",
+       "T",
+       "T"
+      ],
+      [
+       "T",
+       "F",
+       "F",
+       "T",
+       "F",
+       "T"
+      ],
+      [
+       "F",
+       "T",
+       "T",
+       "F",
+       "F",
+       "F"
+      ],
+      [
+       "F",
+       "F",
+       "T",
+       "F",
+       "T",
+       "T"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "12:42"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "16:33"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s7",
+   "heading": "Semantic properties",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Properties are carved up by what they apply to. Statements can be tautologies, contradictions or contingent. Sets of statements can be consistent, inconsistent or logically equivalent. Arguments can be valid or invalid. It is important to keep these apart.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "13:31"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "14:04"
+      },
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "01:07"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "08:02"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "08:35"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "09:42"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Applies to",
+      "Property",
+      "Truth-table definition"
+     ],
+     "rows": [
+      [
+       "a statement φ",
+       "tautology",
+       "φ is true on every TVA"
+      ],
+      [
+       "a statement φ",
+       "contradiction",
+       "φ is false on every TVA"
+      ],
+      [
+       "a statement φ",
+       "contingent",
+       "at least one TVA where φ is true and at least one where φ is false (neither a tautology nor a contradiction)"
+      ],
+      [
+       "a set of statements",
+       "consistent",
+       "at least one TVA where all the statements in the set are true"
+      ],
+      [
+       "a set of statements",
+       "inconsistent",
+       "no TVA where all the statements in the set are true"
+      ],
+      [
+       "a set of statements",
+       "logically equivalent",
+       "under every TVA, all the statements have the same truth value"
+      ],
+      [
+       "an argument",
+       "valid",
+       "on each TVA where all the premises are true, the conclusion is true too (no TVA with all premises true and the conclusion false)"
+      ],
+      [
+       "an argument",
+       "invalid",
+       "at least one TVA where all the premises are true and the conclusion is false (invalid means not valid)"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "00:35"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "01:07"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "01:38"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "05:53"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "06:25"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "08:35"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "09:08"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "09:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: in the wrap-up lecture's summary table (Z_MKlP4_Z0E) the \"Valid\" cell reads \"Every TVA with all premises true has conclusion false\". That is a slip: lecture 4's version of the same table says \"conclusion true\", which is the definition of valid (and the table above), and the \"Invalid\" cell beside it correctly says a TVA with all premises true and the conclusion false. A valid argument has no TVA with true premises and a false conclusion.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "01:07"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "09:42"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "13:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A set of statements is a collection, written with set brackets and commas, for example { φ, ψ }. The properties belong to the set, not to the individual statements. To find them, do a full truth table on every statement in the set and look at each statement's main connective column (the letter's own column for a bare letter).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "04:50"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "05:21"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "05:53"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "06:25"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Reading a full table. For a statement, look only under its main connective (under the letter's own column if the statement is a bare letter): all T means tautology, all F means contradiction, at least one T and one F means contingent. For a set, look for a row where all the main connective columns (letter columns for bare letters) are true (consistent if there is one, inconsistent if not); logically equivalent if every row gives all the statements the same value. For an argument, mark the rows where all the premises are true and look at the conclusion in those rows only.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "02:10"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "04:18"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "07:30"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "08:02"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "11:20"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "11:52"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Lecture 4 slide: find the semantic property of P ∧ Q → (R ∨ Q) ∨ P with a full truth table.",
+     "steps": [
+      "Three letters, so 8 rows. The main connective is the → (the ∧ and the ∨ are lower in the hierarchy).",
+      "Fill P, Q, R by the splitting technique, then each connective and each letter in the sentence.",
+      "Look only under the main connective, the → column. It is T on all 8 rows."
+     ],
+     "answer": "The statement is a tautology: true under every TVA. (The slide marks the → column and shows T on all 8 rows; the lecturer says \"tautology\" aloud at 04:50, and no verdict word is printed.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "02:42"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "03:14"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "04:18"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "04:50"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Lecture 4 slide: is the set { P ∧ Z ↔ R, ∼(Z ∧ R) → P } consistent?",
+     "steps": [
+      "Letters P, R, Z give 8 rows. The main connective of sentence 1 is ↔; of sentence 2 it is →.",
+      "Sentence 1 is true on TVAs 1, 4, 7 and 8; sentence 2 is true on TVAs 1 to 5 (rows listed in the order P R Z: TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF).",
+      "Look for a row where both main-connective columns are true: TVA 1 (T T T) and TVA 4 (T F F)."
+     ],
+     "answer": "The set is consistent: on TVA 1 and TVA 4 both sentences are true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "06:25"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "06:57"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "07:30"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "08:02"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Lecture 4 slide: is the argument R → ∼P ∴ ∼(P ↔ R) ∨ Q valid or invalid?",
+     "steps": [
+      "Letters P, Q, R give 8 rows. The premise's main connective is →; the conclusion's is ∨.",
+      "The premise is true on every row except TVA 1 and TVA 3.",
+      "On those true-premise rows, check the conclusion: it is true on TVAs 2, 4, 5, 6 and 7 but false on TVA 8 (P, Q, R all false)."
+     ],
+     "answer": "Invalid: on TVA 8 the premise is true and the conclusion is false. One such row is enough, because validity is a global property. (On the slide the arrow at row 8 is red; the verdict word is spoken at 11:52 to 12:25 and is not printed.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "10:14"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "10:48"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "11:20"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "11:52"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "12:25"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In a table, ∴ (three dots) means \"therefore\" and marks the conclusion. Everything before it is a premise. An argument has one conclusion, always a single statement.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "10:14"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Validity is a global property of the argument. You cannot be valid sometimes and invalid at other times: even one row with true premises and a false conclusion makes the argument invalid. The only way to be valid is for that row never to appear.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "12:25"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer's silly example: \"I love all logic but I don't love deductive reasoning, therefore the moon is made of green cheese\". He says that symbolized it \"looks like P and negation P, therefore Z\"; the slide shows P ∧ ∼P ∴ Z and writes no abbreviation scheme. Z has nothing to do with P. It is valid, because there is no row at all where the premise is true, so the invalidating case (true premises, false conclusion) never occurs.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "12:58"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "13:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: P ∧ ∼P is the lecturer's abstraction of the contradiction, not a literal symbolization of two independent English claims. The premise affirms that I love all logic, which takes in deductive reasoning, and denies that I love deductive reasoning. These conflict because deductive reasoning is part of logic (Unit 1, X4sflV8wQeo 13:35); the lecturer abstracts this as \"circle and not circle\" (20:38). If the two English claims were entered as independent letters, the premise would be P ∧ ∼Q and P ∧ ∼Q ∴ Z would be invalid (P true, Q false, Z false); the argument is valid only because of the conflict between the claims.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "13:35"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Do not mix the categories up. Only statements can be contingent, contradictions or tautologies; saying an argument is contingent is like saying the time is green. Invalid applies only to arguments, never to statements: people say \"that statement is invalid\" meaning false, which is wrong.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "13:31"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "14:04"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tautology: \"it's a tautology because under every single TVA the statement is true\".",
+      "Consistent: \"consistent because on TVA 2 all sentences are true\" (name one TVA; you need not check the rest).",
+      "Valid: \"whenever the premises are true the conclusion is also true\".",
+      "Invalid: \"invalid because on TVA 5 both premises are true and the conclusion is false\" (name one TVA)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "04:50"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "11:01"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "11:34"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "07:12"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "07:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s8",
+   "heading": "Shortened truth tables",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Full truth tables always work and are mechanical, but they explode in size: 2^n rows for n distinct atomic letters. You do not need a full table for every property. Tautology, contradiction, inconsistent, logically equivalent and valid each say something about every TVA, so a single TVA cannot show them: of the two table procedures compared here, the lecturer says these need the full table, not a shortened one. Consistent, contingent and invalid need only one or two rows (contingent needs one true row and one false row).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "00:03"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "00:35"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "01:08"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "01:40"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "02:14"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A shortened truth table is a shortcut to generate a single TVA. It can also show the negations of the full-table properties: a statement is not a tautology (one TVA where it is false); not a contradiction (one TVA where it is true); not inconsistent, which is the same as consistent; not valid, which is the same as invalid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "02:45"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "03:17"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "To show",
+      "Assignment or assignments needed"
+     ],
+     "rows": [
+      [
+       "not a tautology",
+       "the statement is false (its main connective if compound; the letter itself if it is a bare letter)"
+      ],
+      [
+       "not a contradiction",
+       "the statement is true (its main connective if compound; the letter itself if it is a bare letter)"
+      ],
+      [
+       "contingent",
+       "two shortened tables, so two TVAs: one where the statement is true, one where it is false"
+      ],
+      [
+       "not logically equivalent",
+       "a TVA where the sentences have different truth values"
+      ],
+      [
+       "logically equivalent",
+       "cannot be shown with a shortened table (one TVA)"
+      ],
+      [
+       "consistent (also: not inconsistent)",
+       "all the sentences in the set are true"
+      ],
+      [
+       "invalid",
+       "all the premises true and the conclusion false"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "10:55"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "11:27"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "12:02"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "03:17"
+      },
+      {
+       "v": "sn8Z2fomV3k",
+       "t": "11:20"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Identify the main connective of every compound statement (every sentence, premise and conclusion); a bare sentence letter is set directly.",
+      "Set each statement to the truth value the property requires (see the table above): its main connective if compound, the letter itself if it is a bare letter.",
+      "Work backwards compared with a full table: from the main connectives down to the atomic letters. For each compound part, use the main connective of that part; for a bare letter, use the letter itself.",
+      "Start with connectives that have a unique case (the fewest possibilities); do not work on a non-unique case unless you have no other choice.",
+      "Whenever you solve a letter, carry its value everywhere that letter appears and use it to solve more. If you get stuck, move to another sentence.",
+      "If nothing unique is left, guess at the very last possible moment.",
+      "The final answer is the single TVA (the atomic letters with their values). It is all you need to provide for the answer, but the work is essential."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "04:21"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "04:53"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "05:25"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "05:58"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "08:10"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "13:07"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "05:27"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Known",
+      "What you learn",
+      "Unique case?"
+     ],
+     "rows": [
+      [
+       "∧ true",
+       "both conjuncts true",
+       "yes"
+      ],
+      [
+       "∧ false",
+       "at least one conjunct false (three ways); if one conjunct is known true, the other is false",
+       "no"
+      ],
+      [
+       "∨ false",
+       "both disjuncts false",
+       "yes"
+      ],
+      [
+       "∨ true",
+       "three ways; if one disjunct is known false, the other is true",
+       "no"
+      ],
+      [
+       "→ false",
+       "antecedent true and consequent false",
+       "yes"
+      ],
+      [
+       "→ true",
+       "three ways; if the consequent is known false, the antecedent must be false; if the antecedent is known true, the consequent must be true; a false antecedent makes it true whatever the consequent is",
+       "no"
+      ],
+      [
+       "∼ true / ∼ false",
+       "what it modifies has the opposite value (its main connective if that is compound, the letter itself if it is a bare letter)",
+       "yes (negation flips)"
+      ],
+      [
+       "↔ true",
+       "both sides the same; once one side is known, the other side is the same",
+       "no"
+      ],
+      [
+       "↔ false",
+       "the sides differ; once one side is known, the other side is the opposite",
+       "no"
+      ]
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "06:30"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "07:37"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "08:10"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "08:42"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "09:48"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "13:07"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "13:40"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "14:12"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "14:46"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "15:18"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "15:52"
+      },
+      {
+       "v": "OhKZScBoCVM",
+       "t": "01:43"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "03:15"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "04:22"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "06:03"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This table is a summary written for this app, not a slide. Its \"Unique case?\" column follows the lecture 3 slide \"Know Your Minimal Cases\" (ways true and ways false), and its \"What you learn\" column collects what the lecturer deduces in the worked shortened tables (yXonziydeqY and the example videos) together with what follows from the connectives' truth tables.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "OhKZScBoCVM",
+       "t": "08:17"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "13:07"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Guessing. When nothing is unique, pick a value (use a different colour to mark a guess) and see how it runs through. If it works, it works. If it leads to a contradiction (a letter forced to be both true and false), undo it and guess the opposite. With biconditionals you are often stuck, so just pick a way and go. Do not guess before you must.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "08:10"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "03:53"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "04:59"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "04:23"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "05:31"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "06:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Tips from the examples. The hard part is the initial breakdown: realize which connective is the main connective, write the required value over it, and push the truth value out to the parts. A shortened table is about equally difficult however many letters there are.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "03:15"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Show that (W ↔ ∼(Q ∨ P)) ∧ ∼(W → Q) is not a contradiction.",
+     "steps": [
+      "Aim: one TVA where the whole sentence is true. The main connective is ∧; set it true.",
+      "A true ∧ makes both conjuncts true. The left conjunct is a ↔ (true: not unique, skip). The right conjunct is a ∼ (true).",
+      "True ∼ makes W → Q false. A false → has a true antecedent and a false consequent: W true, Q false. Carry W = T and Q = F.",
+      "Left conjunct: ↔ true with W true means the other side, ∼(Q ∨ P), is true, so Q ∨ P is false. A false ∨ has both disjuncts false: Q = F (already) and P = F."
+     ],
+     "answer": "P false, Q false, W true makes the sentence true, so it is not a contradiction. (The slide's answer table reads P Q W = F F T.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "05:25"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "06:30"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "07:04"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "08:10"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "09:48"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "10:21"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Show that the argument with premises ∼(P ↔ ∼Q) and S ∨ (∼W → R ∧ P) and conclusion ∼R → P ∨ S is invalid.",
+     "steps": [
+      "Aim: premises true and conclusion false. The main connectives are ∼, ∨ and → respectively.",
+      "Conclusion: a false → is unique: ∼R true, so R = F; and P ∨ S false, so P = F and S = F. Carry these.",
+      "Premise 1: ∼ true makes P ↔ ∼Q false. With P false, ∼Q must be true (the sides differ), so Q = F.",
+      "Premise 2: ∨ true with S false makes the → true. Its consequent R ∧ P is false (R and P are false), so the antecedent ∼W must be false, so W = T."
+     ],
+     "answer": "P, Q, R, S false and W true gives true premises and a false conclusion on one TVA, so the argument is invalid. (This is the lecture 5 slide's answer table: P Q R S W = F F F F T.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "12:02"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "12:36"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "14:12"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "14:46"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "15:18"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "15:52"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "16:27"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: the wrap-up lecture (Z_MKlP4_Z0E) shows the same argument with an answer table P Q R S W = F T F F T, that is, Q true. That table does not show invalidity. With P false and Q true, ∼Q is false, P ↔ ∼Q is true (both sides false), so premise 1, ∼(P ↔ ∼Q), is false; the premises are not all true. The wrap-up slide's own annotation of premise 1 (↔ false, second ∼ false, Q true) is also inconsistent with those values. Lecture 5 has Q false, and that is the correct TVA: P, Q, R, S false and W true makes both premises true and the conclusion false.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "00:34"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "14:12"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "15:18"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "16:27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s9",
+   "heading": "Common mistakes and study tips",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Never say an argument is contingent, and never say a statement is invalid.",
+      "A negation can be the main connective. Do not pick a connective that is inside brackets.",
+      "Check that open and close brackets balance; a missing or extra bracket is a classic hidden error.",
+      "One row with true premises and a false conclusion is enough to make an argument invalid; do not conclude valid from some rows.",
+      "Count rows carefully when comparing columns of a table.",
+      "Know your minimal (unique) cases, and know what you are trying to show before you start.",
+      "Identifying main connectives and sub main connectives is the most important skill of the unit; questions are mostly written in informal notation.",
+      "Software helps, but you really do need to practise full truth tables on pen and paper."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "19:11"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "15:23"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "22:31"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "12:25"
+      },
+      {
+       "v": "bG_Xdxgkq9k",
+       "t": "14:04"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "16:59"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "17:32"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "05:24"
+      },
+      {
+       "v": "JYD8rNmbsrE",
+       "t": "05:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Coming next, according to the wrap-up: a formal system of syntactic manipulation of the symbols, and translating ordinary English statements into symbolic logic in informal or official notation. Everything that can carry meaning must be well-formed, in either informal or official notation.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "00:34"
+      },
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "01:38"
+      },
+      {
+       "v": "Z_MKlP4_Z0E",
+       "t": "02:10"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecture 5 closing slide lists what to know: your connectives, how to identify main (sub) connectives, your informal notation, and your semantic properties.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "yXonziydeqY",
+       "t": "16:59"
+      },
+      {
+       "v": "yXonziydeqY",
+       "t": "17:32"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-s10",
+   "heading": "Worked examples from the example videos",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The example videos work problems on typed boards. Each example below gives the problem as it is written on the board and the answer the board or the lecturer reaches.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "dnxRazaOegM",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Full truth table (example video: Full Truth Tables, Scharer 4.4 EG3). Is this argument valid? (P ∧ ∼Q) ∨ R.  ∼R ∨ Q.  ∴ ∼P → Q",
+     "steps": [
+      "Three letters, so 2^3 = 8 rows (TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF). Copy the letters across.",
+      "Main connectives: the ∨ of premise 1, the ∨ of premise 2 (the negation only modifies what is next to it) and the → of the conclusion.",
+      "Evaluate from the weakest connectives upward. Main-connective columns, in row order: premise 1 is T F T T T F T F; premise 2 is T T F T T T F T; the conclusion is T T T T T T F F.",
+      "Both premises are true only on rows 1, 4 and 5. The conclusion is true on each of those rows."
+     ],
+     "answer": "Valid: whenever the premises are true, the conclusion is also true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "dnxRazaOegM",
+       "t": "00:01"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "00:33"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "01:06"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "01:39"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "04:55"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "05:29"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "06:04"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "06:37"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "07:12"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Full truth table (same video, Scharer 4.4 E3d). Is this set consistent or inconsistent? P ↔ (Q ∨ R).  R → (∼Q ∨ P).  Q ↔ ∼R.",
+     "steps": [
+      "The main connectives are the ↔ of sentence 1, the → of sentence 2 and the ↔ of sentence 3 (the negation has the lowest rank in the hierarchy).",
+      "On row 1 (T T T) sentences 1 and 2 are true but sentence 3 is false.",
+      "On row 2 (T T F) all three sentences are true. One row is enough for consistency."
+     ],
+     "answer": "Consistent, because on TVA 2 all sentences are true. (The board's wording.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "dnxRazaOegM",
+       "t": "07:12"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "07:46"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "08:18"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "10:28"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "11:01"
+      },
+      {
+       "v": "dnxRazaOegM",
+       "t": "11:34"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Full truth table (example video: Full Truth Table 2). Give a full truth table for P → R ∨ Q.  ∼Q ↔ P.  ∴ R ∧ P. What property does the argument have, and why?",
+     "steps": [
+      "Main connectives: the → of premise 1 (so evaluate the ∨ first), the ↔ of premise 2 (so evaluate the ∼ first) and the ∧ of the conclusion. The full stops in the board's table only help to separate the premises and the conclusion.",
+      "Three letters, so 8 rows. Main-connective columns for the rows in the order TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF: premise 1 (→) is T T T F T T T T; premise 2 (↔) is F F T T T T F F; the conclusion (∧) is T F T F F F F F.",
+      "Row by row (P Q R: premise 1, premise 2, conclusion): TTT: T F T; TTF: T F F; TFT: T T T; TFF: F T F; FTT: T T F; FTF: T T F; FFT: T F F; FFF: T F F. (The board's own table also shows every sub-column; only the main-connective columns are listed here.)",
+      "Rows where both premises are true: TVAs 3, 5 and 6. The conclusion is true on TVA 3 but false on TVAs 5 and 6."
+     ],
+     "answer": "Invalid: on TVA 5 (or 6) both premises are true and the conclusion is false. (The board's wording.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "00:00"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "01:39"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "02:11"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "04:21"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "04:54"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "05:24"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "05:57"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "06:29"
+      },
+      {
+       "v": "zCHy9Gp7vdQ",
+       "t": "07:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Notation example video: for each sentence the board asks whether it is official, informal or not well-formed, and to draw an arrow above the main connective (or over the mistake).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Sentence (as on the board)",
+      "Board answer",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Notation 1 a: (P ∨ Q) ∧ ((R → S) ↔ (Z ∨ W))",
+       "Informal",
+       "Five binary connectives but only four pairs of brackets, and nothing is wrong. The main connective is the ∧: the ↔ is limited by its own brackets."
+      ],
+      [
+       "Notation 1 b: (P → S) ∨ ∼W → T ∨ Z",
+       "Informal",
+       "Not enough brackets for official notation. The → dominates by the hierarchy, so it is the main connective (the one between W and T)."
+      ],
+      [
+       "Notation 1 c: (∼(P ↔ (Q ∧ ∼(S ∧ P))))",
+       "Not well-formed",
+       "The big outer pair of brackets is around a negation, and brackets may never go around a unary connective. (The board has no arrow on the mistake; the lecturer says later that the mistake is those outer brackets.)"
+      ],
+      [
+       "Notation 2 a: ∼((T ∧ W) → ∼S)",
+       "Official",
+       "Two binary connectives and two pairs of brackets. The main connective is the first ∼: the → is limited by its brackets."
+      ],
+      [
+       "Notation 2 b: (P → (W ∨ S ∧ R))",
+       "Not well-formed",
+       "An ∨ and an ∧ at the same level, which is ambiguous, and the right-most rule does not apply to a mixture. The board puts arrows over the ∨ and the ∧."
+      ],
+      [
+       "Notation 2 c: ((P ∨ Q → R) ∧ S ∧ P)",
+       "Informal",
+       "Not enough brackets for official notation. Inside, the → dominates P ∨ Q → R. The outer string (…) ∧ S ∧ P is all ∧, so the right-most rule makes the right-most ∧ (between S and P) the main connective."
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "00:01"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "00:32"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "01:04"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "02:10"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "02:43"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "03:15"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "03:48"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "04:20"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "04:52"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "05:25"
+      },
+      {
+       "v": "WKuSEzkAi5w",
+       "t": "05:59"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Shortened truth table (example video: Shortened Truth Table, S 4.5 E1t). Show that this argument is not valid: ∼((P ↔ T) → (S → W)).  ∼(T ↔ ∼Q).  ∴ (P ∨ Q) → (R ∧ S)",
+     "steps": [
+      "Six letters (P, Q, R, S, T, W), but a shortened table is about as hard however many letters there are. Main connectives: the first ∼ of each premise and the → of the conclusion. Set the premises true and the conclusion false.",
+      "Premise 1: a true ∼ makes (P ↔ T) → (S → W) false, so P ↔ T is true and S → W is false, so S is true and W is false.",
+      "Conclusion: a false → makes P ∨ Q true and R ∧ S false; with S true, R must be false.",
+      "Premise 2: a true ∼ makes T ↔ ∼Q false, so the two sides have opposite values. Nothing is forced yet, so the lecturer guesses (in a different colour): P and T both true. Then ∼Q is false, so Q is true. P ∨ Q is true as needed."
+     ],
+     "answer": "The TVA P T, Q T, R F, S T, T T, W F makes both premises true and the conclusion false, so the argument is not valid. (The board's answer row.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "XWmzOojVvcs",
+       "t": "00:01"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "00:33"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "01:04"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "01:36"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "02:10"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "02:43"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "03:15"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "03:53"
+      },
+      {
+       "v": "XWmzOojVvcs",
+       "t": "04:27"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Shortened truth table (example video: Shortened Truth Table 1). Show that (P ↔ S ∧ Q) ∧ (∼W → R) → (S → ((P ↔ R) ∨ W)) is not a tautology.",
+     "steps": [
+      "Not a tautology means one TVA where the sentence is false, so set the main connective false. The main connective is the → between (∼W → R) and (S → ...); the hard part is this initial breakdown.",
+      "A false → has a true antecedent and a false consequent. The antecedent is a ∧, so both its conjuncts are true. The consequent is itself a →, so S is true and (P ↔ R) ∨ W is false.",
+      "A false ∨ has both sides false: W is false and P ↔ R is false (so P and R have opposite values).",
+      "With W false, ∼W is true; then ∼W → R is true only if R is true, so R is true. Then P is false. Since P ↔ S ∧ Q is true and P is false, S ∧ Q is false, and with S true, Q is false."
+     ],
+     "answer": "The TVA P F, Q F, R T, S T, W F makes the sentence false, so it is not a tautology. (The board's answer row.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "00:00"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "00:33"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "01:05"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "01:38"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "02:10"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "02:42"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "03:15"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "03:47"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "04:22"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "04:54"
+      },
+      {
+       "v": "hxv8FoAvByQ",
+       "t": "05:27"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Shortened truth table (example video: Shortened Truth Table 2). Show that the set { P ↔ ∼Q ∨ R,  R → ∼(S ∨ W) ∧ ∼P,  ∼(S ∨ (Q → W)) } is consistent.",
+     "steps": [
+      "The main connectives are the ↔ of sentence 1, the → of sentence 2 and the first ∼ of sentence 3. Set all three true.",
+      "A true ↔ and a true → each have several cases, so start with the unique case: sentence 3, a true ∼, makes S ∨ (Q → W) false. Then S is false and Q → W is false, so Q is true and W is false.",
+      "Sentence 2: with S and W false, S ∨ W is false, so ∼(S ∨ W) is true. Sentence 1: with Q true, ∼Q is false. Nothing more is forced, so guess R.",
+      "Guess R true (shown on the board and then undone): then the consequent of sentence 2 must be true, which forces P false, and sentence 1 then forces R false. R cannot be both, so the guess fails.",
+      "Guess R false: sentence 2 is true because its antecedent is false. In sentence 1 both sides of ∨ are false, so ∼Q ∨ R is false and P must be false for the ↔ to be true."
+     ],
+     "answer": "The TVA P F, Q T, R F, S F, W F makes all three sentences true, so the set is consistent. (The board's answer row.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "djMM2lpg1q0",
+       "t": "00:00"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "00:31"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "01:05"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "01:41"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "02:13"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "02:46"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "03:20"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "03:51"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "04:23"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "04:55"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "05:31"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "06:03"
+      },
+      {
+       "v": "djMM2lpg1q0",
+       "t": "06:35"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "u2-c1",
+   "front": "What is syntax?",
+   "back": "The grammar of the symbolic language: the rules about which letters and symbols you may use and where you may put them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "00:35"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u2-c2",
+   "front": "What is semantics?",
+   "back": "The meaning of the symbolic language. It deals with truth: what makes a complex sentence true or false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "00:35"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u2-c3",
+   "front": "What is sentential logic?",
+   "back": "The introductory branch of logic that studies the logical connectives used to build complex sentences out of simple parts.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u2-c4",
+   "front": "Give the symbols for not, and, or, if-then, if and only if.",
+   "back": "∼, ∧, ∨, →, ↔",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u2-c5",
+   "front": "What are the spoken names of ∼, ∧, ∨, →, ↔?",
+   "back": "Tilde, hat, wedge, arrow, double arrow.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "02:10"
+    }
+   ]
+  },
+  {
+   "id": "u2-c6",
+   "front": "What is a unary connective? Which connective is unary?",
+   "back": "One that modifies a single thing. Negation is the only unary connective.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "02:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-c7",
+   "front": "What is a binary connective? Which are binary?",
+   "back": "One that modifies two things: and, or, if-then, if and only if.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "02:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-c8",
+   "front": "What is an atomic sentence?",
+   "back": "A singular statement with no logical connective in it.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "03:15"
+    }
+   ]
+  },
+  {
+   "id": "u2-c9",
+   "front": "What is a molecular sentence? Give its synonyms.",
+   "back": "A sentence built up from atomic sentences using connectives. Synonyms: compound, complex.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "03:15"
+    }
+   ]
+  },
+  {
+   "id": "u2-c10",
+   "front": "Is \"Clean your room\" atomic or molecular?",
+   "back": "Neither. It is a command, and a statement is something that carries a truth value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "04:19"
+    }
+   ]
+  },
+  {
+   "id": "u2-c11",
+   "front": "Which letters stand for atomic sentences in this course?",
+   "back": "P through Z.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "05:23"
+    }
+   ]
+  },
+  {
+   "id": "u2-c12",
+   "front": "What is a symbolic sentence? Is that enough to carry meaning?",
+   "back": "Anything written with the symbols of sentential logic (letters, connectives, brackets). Not enough to carry meaning: it must also be well-formed.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "06:27"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "07:00"
+    }
+   ]
+  },
+  {
+   "id": "u2-c13",
+   "front": "What does well-formed mean?",
+   "back": "Able to carry meaning, that is, able to be true or false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "07:00"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "07:33"
+    }
+   ]
+  },
+  {
+   "id": "u2-c14",
+   "front": "What is a wff and how is it said aloud?",
+   "back": "A well-formed formula: a symbolic sentence in official notation. Pronounced \"woof\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "07:33"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "11:53"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "12:26"
+    }
+   ]
+  },
+  {
+   "id": "u2-c15",
+   "front": "State the three rules of official notation.",
+   "back": "(1) Brackets around the entire sentence joined by each binary connective. (2) Never brackets around a unary connective. (3) Never brackets around an atomic sentence on its own.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:06"
+    }
+   ]
+  },
+  {
+   "id": "u2-c16",
+   "front": "Official notation: how many pairs of brackets, and how must they balance?",
+   "back": "One pair for each binary connective; as many open brackets as close brackets.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:06"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:38"
+    }
+   ]
+  },
+  {
+   "id": "u2-c17",
+   "front": "Strict definition of a wff (three clauses).",
+   "back": "(1) Any sentence letter P through Z is a wff. (2) If φ is a wff, so is the negation of φ. (3) If φ and ψ are wffs, so are (φ → ψ), (φ ↔ ψ), (φ ∧ ψ), (φ ∨ ψ), each with brackets.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "10:47"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "11:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-c18",
+   "front": "Which formulas count as well-formed in this course?",
+   "back": "Those in official notation (wffs) or in informal notation (well-formed symbolic sentences). Anything meaningful must be one or the other.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "23:03"
+    },
+    {
+     "v": "Z_MKlP4_Z0E",
+     "t": "00:34"
+    }
+   ]
+  },
+  {
+   "id": "u2-c19",
+   "front": "What is informal notation?",
+   "back": "A well-formed symbolic sentence with only some of the brackets of official notation. Its key feature is that it is not ambiguous.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "00:36"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "02:50"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-c20",
+   "front": "What are the rules of informal notation?",
+   "back": "Brackets around only some binary connectives; still none around a negation or a lone letter; ambiguity settled by the hierarchy of connectives and the right-most rule.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "03:54"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u2-c21",
+   "front": "Rank the connectives in the hierarchy, strongest to weakest.",
+   "back": "Arrows (→, ↔) strongest; then ∧ and ∨; negation ∼ weakest.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "11:34"
+    }
+   ]
+  },
+  {
+   "id": "u2-c22",
+   "front": "What can the immediate operand of a negation be, and how far does the negation reach?",
+   "back": "Only its immediate operand: the sentence letter right next to it, another negation, or a bracketed sentence right next to it, as in ∼(P ∧ Q). Without brackets it reaches no further: ∼P ∧ Q negates only P. It is the weakest connective.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "12:39"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "11:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-c23",
+   "front": "State the right-most rule.",
+   "back": "In a string of all ands, or all ors, the right-most connective is the main connective, and the brackets inside the string can be dropped.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:26"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "07:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-c24",
+   "front": "To what does the right-most rule NOT apply?",
+   "back": "Arrows, negations, or a mixture of ∧ and ∨ at the same level.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "08:16"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "13:48"
+    }
+   ]
+  },
+  {
+   "id": "u2-c25",
+   "front": "Is S → T → V well-formed?",
+   "back": "No. The right-most rule applies only to strings of ands or ors, so two arrows in a row need brackets.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:51"
+    }
+   ]
+  },
+  {
+   "id": "u2-c26",
+   "front": "Is X ∧ Y ∨ Z well-formed?",
+   "back": "No. A mixture of ∧ and ∨ at the same level is ambiguous, and the right-most rule does not help.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "13:48"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-c27",
+   "front": "Name three errors that make a sentence not well-formed.",
+   "back": "Brackets around an atomic sentence or a negation; a mixture of ∧ and ∨ (or two arrows) at one level; unequal numbers of open and close brackets.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "13:48"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:20"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:51"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "15:23"
+    }
+   ]
+  },
+  {
+   "id": "u2-c28",
+   "front": "Why is ∼(P ∧ Q) different from ∼P ∧ Q?",
+   "back": "Without the brackets, the negation (weakest) reaches only P, so the meaning changes. Removing brackets must never change the meaning.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "12:06"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "12:39"
+    }
+   ]
+  },
+  {
+   "id": "u2-c29",
+   "front": "What do brackets do to a connective's level?",
+   "back": "They stop its reach. A connective inside brackets is at a lower level than one outside, and cannot reach out.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "10:30"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "11:02"
+    }
+   ]
+  },
+  {
+   "id": "u2-c30",
+   "front": "What is the main connective?",
+   "back": "The connective that dominates the sentence and binds everything together. It is what the sentence is, and the only connective we care about when evaluating properties of statements and arguments. Its column gives the sentence's final truth value, but to fill it in you first need the values of the weaker connectives and letters inside. (A bare sentence letter has no connective: read the letter's own value.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "15:54"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "16:28"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "12:42"
+    }
+   ]
+  },
+  {
+   "id": "u2-c31",
+   "front": "What does the lecturer mean by \"what is this statement?\"",
+   "back": "Its main connective.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "10:28"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "15:28"
+    }
+   ]
+  },
+  {
+   "id": "u2-c32",
+   "front": "How do you find the main connective when there are no brackets?",
+   "back": "Use the hierarchy: an arrow beats ∧ and ∨, and negation is weakest. For a string of all ∧ or all ∨, take the right-most.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "18:38"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "18:05"
+    }
+   ]
+  },
+  {
+   "id": "u2-c33",
+   "front": "Can a negation be the main connective?",
+   "back": "Yes. In ∼(…), a connective inside the brackets cannot reach out to the negation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "19:11"
+    }
+   ]
+  },
+  {
+   "id": "u2-c34",
+   "front": "What is parsing?",
+   "back": "Breaking a sentence down, finding the main connective at each stage and splitting it into its parts (two for a binary connective, one for a negation), until only atomic letters remain.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "19:45"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "20:18"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "21:24"
+    }
+   ]
+  },
+  {
+   "id": "u2-c35",
+   "front": "What are sub main connectives?",
+   "back": "The main connectives of each part that the main connective joins together.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "20:51"
+    }
+   ]
+  },
+  {
+   "id": "u2-c36",
+   "front": "What does truth functional mean?",
+   "back": "The truth value of the whole sentence depends only on the truth values of its atomic parts; the connectives turn the atomic values into the value of the whole.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "00:36"
+    }
+   ]
+  },
+  {
+   "id": "u2-c37",
+   "front": "Truth table of negation?",
+   "back": "It flips the truth value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "01:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-c38",
+   "front": "Truth table of conjunction (and)?",
+   "back": "True only when both conjuncts are true; false otherwise.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "02:48"
+    }
+   ]
+  },
+  {
+   "id": "u2-c39",
+   "front": "Truth table of disjunction (or)?",
+   "back": "Inclusive. False only when both disjuncts are false; true in every other case, including both true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-c40",
+   "front": "Truth table of the conditional (if-then)?",
+   "back": "False only when the antecedent is true and the consequent is false; true in all other cases.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u2-c41",
+   "front": "Truth table of the biconditional (if and only if)?",
+   "back": "True when both sides have the same truth value; false when they differ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u2-c42",
+   "front": "What are the antecedent and the consequent?",
+   "back": "In a conditional, the antecedent is the front part and the consequent the back part. Order matters for the conditional.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:56"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "04:28"
+    }
+   ]
+  },
+  {
+   "id": "u2-c43",
+   "front": "What are conjuncts and disjuncts?",
+   "back": "The two sides of a conjunction (left and right conjunct) and of a disjunction (left and right disjunct).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "02:48"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-c44",
+   "front": "Why is a conditional true when its antecedent is false?",
+   "back": "It only promises that one case will not occur (true antecedent, false consequent). If the antecedent is false, as when nobody shoplifts under the sign \"shoplifters will be prosecuted\", the promise is not broken.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "06:36"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "07:09"
+    }
+   ]
+  },
+  {
+   "id": "u2-c45",
+   "front": "Which connectives have a unique case, and which do not?",
+   "back": "∧ (only true when both true), ∨ (only false when both false), → (only false for T then F), and ∼ do. ↔ has none: two ways to be true, two to be false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "07:44"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "08:17"
+    }
+   ]
+  },
+  {
+   "id": "u2-c46",
+   "front": "What is a TVA?",
+   "back": "A truth value assignment: an assignment of truth values to the atomic statements. It is one row of a truth table.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "08:49"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "09:23"
+    }
+   ]
+  },
+  {
+   "id": "u2-c47",
+   "front": "What is a truth table?",
+   "back": "A table of all possible TVAs, every combination of truth values of the atomic letters.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "09:23"
+    }
+   ]
+  },
+  {
+   "id": "u2-c48",
+   "front": "How many rows does a full truth table have?",
+   "back": "2^n, where n is the number of distinct (unique) atomic letters, so a letter that appears several times counts once (2 letters: 4 rows; 3: 8; 4: 16).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "09:55"
+    }
+   ]
+  },
+  {
+   "id": "u2-c49",
+   "front": "What are the columns of a full truth table?",
+   "back": "One for each atomic letter, then one for each connective and each atomic letter occurrence in the statement.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "11:01"
+    }
+   ]
+  },
+  {
+   "id": "u2-c50",
+   "front": "Splitting technique for three letters.",
+   "back": "First letter: T T T T F F F F. Second: T T F F T T F F. Third: T F T F T F T F.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "03:14"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "03:46"
+    }
+   ]
+  },
+  {
+   "id": "u2-c51",
+   "front": "Order of evaluation in a full truth table?",
+   "back": "Carry the atomic values through, then evaluate from the weakest (lowest-level) connectives upward. The main connective comes last.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "12:08"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "12:42"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "15:28"
+    }
+   ]
+  },
+  {
+   "id": "u2-c52",
+   "front": "Which column gives the truth value of a part of the sentence?",
+   "back": "The column of that part's main connective (or the letter's own column, if the part is just a sentence letter).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "14:55"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "15:28"
+    },
+    {
+     "v": "dnxRazaOegM",
+     "t": "03:51"
+    }
+   ]
+  },
+  {
+   "id": "u2-c53",
+   "front": "Tautology?",
+   "back": "A statement true on every TVA.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "00:35"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u2-c54",
+   "front": "Contradiction?",
+   "back": "A statement false on every TVA.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u2-c55",
+   "front": "Contingent?",
+   "back": "A statement that is true on at least one TVA and false on at least one TVA.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u2-c56",
+   "front": "What is a set of statements, and how is it written?",
+   "back": "A collection of statements, written with set brackets and commas, such as { φ, ψ }. Properties belong to the set, not its members.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "04:50"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "05:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-c57",
+   "front": "Consistent set?",
+   "back": "At least one TVA makes all the statements in the set true at the same time.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "05:53"
+    }
+   ]
+  },
+  {
+   "id": "u2-c58",
+   "front": "Inconsistent set?",
+   "back": "No TVA makes all the statements in the set true at the same time.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "06:25"
+    }
+   ]
+  },
+  {
+   "id": "u2-c59",
+   "front": "Logically equivalent statements?",
+   "back": "Under every TVA, all the statements have the same truth value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "08:35"
+    }
+   ]
+  },
+  {
+   "id": "u2-c60",
+   "front": "Valid argument (truth-table definition)?",
+   "back": "On every TVA where all the premises are true, the conclusion is true too; no TVA has true premises and a false conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "09:08"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "09:42"
+    }
+   ]
+  },
+  {
+   "id": "u2-c61",
+   "front": "Invalid argument (truth-table definition)?",
+   "back": "At least one TVA where all the premises are true and the conclusion is false. Invalid means not valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "09:42"
+    }
+   ]
+  },
+  {
+   "id": "u2-c62",
+   "front": "Can an argument be valid on some rows and invalid on others?",
+   "back": "No. Validity is global: one row with true premises and a false conclusion makes it invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "12:25"
+    }
+   ]
+  },
+  {
+   "id": "u2-c63",
+   "front": "Why is P ∧ ∼P ∴ Z valid?",
+   "back": "There is no row where the premise is true, so the invalidating case (true premises, false conclusion) never occurs.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "12:58"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "13:31"
+    }
+   ]
+  },
+  {
+   "id": "u2-c64",
+   "front": "What does ∴ mean?",
+   "back": "\"Therefore\": it marks the conclusion; what comes before it are the premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "10:14"
+    }
+   ]
+  },
+  {
+   "id": "u2-c65",
+   "front": "Which properties apply to statements, sets and arguments?",
+   "back": "Statements: tautology, contradiction, contingent. Sets: consistent, inconsistent, logically equivalent. Arguments: valid, invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "13:31"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "08:02"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "08:35"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "09:42"
+    }
+   ]
+  },
+  {
+   "id": "u2-c66",
+   "front": "Can an argument be contingent? Can a statement be invalid?",
+   "back": "No to both. Contingent applies only to statements; invalid applies only to arguments.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "13:31"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "14:04"
+    }
+   ]
+  },
+  {
+   "id": "u2-c67",
+   "front": "How do you read a statement's property from a full table?",
+   "back": "Look under its main connective only (under the letter's own column if the statement is a bare letter): all T is a tautology, all F a contradiction, both T and F contingent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "02:10"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "04:18"
+    }
+   ]
+  },
+  {
+   "id": "u2-c68",
+   "front": "How do you test a set for consistency with a full table?",
+   "back": "Find a row where the main connective columns of all the statements (the letter's own column for a bare letter) are true. If there is one, it is consistent (name that TVA); if not, inconsistent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "07:30"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "08:02"
+    },
+    {
+     "v": "dnxRazaOegM",
+     "t": "11:01"
+    }
+   ]
+  },
+  {
+   "id": "u2-c69",
+   "front": "How do you test an argument for validity with a full table?",
+   "back": "Mark the rows where all premises are true, then check the conclusion in those rows. If it is true in all of them, valid; a false one means invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "11:20"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "11:52"
+    },
+    {
+     "v": "dnxRazaOegM",
+     "t": "06:37"
+    }
+   ]
+  },
+  {
+   "id": "u2-c70",
+   "front": "Which properties cannot be shown by a single TVA, so that the lecturer says they need the full truth table?",
+   "back": "Tautology, contradiction, inconsistent, logically equivalent, valid: each says something about every TVA, so a single TVA, which is all a shortened table gives, cannot establish it. The lecturer says these need the full truth table, as against a shortened one. A single TVA can show only their negations (not a tautology, not a contradiction, consistent, not equivalent, invalid).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "01:40"
+    }
+   ]
+  },
+  {
+   "id": "u2-c71",
+   "front": "Which properties need only one or two rows?",
+   "back": "Consistent, contingent (one true row and one false row), invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "02:14"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-c72",
+   "front": "What is a shortened truth table?",
+   "back": "A shortcut for generating a single TVA that shows a property.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "02:45"
+    }
+   ]
+  },
+  {
+   "id": "u2-c73",
+   "front": "Shortened table to show not a tautology?",
+   "back": "Make the statement false: its main connective if it is compound, or the letter itself if it is a bare letter.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "10:55"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "03:17"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "11:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-c74",
+   "front": "Shortened table to show not a contradiction?",
+   "back": "Make the statement true: its main connective if it is compound, or the letter itself if it is a bare letter.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "10:55"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "03:17"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "11:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-c75",
+   "front": "Shortened table to show contingent?",
+   "back": "Make two shortened tables: one TVA where the statement is true and one where it is false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-c76",
+   "front": "With a shortened truth table (one TVA), can you show two sentences are not logically equivalent? Can you show they are equivalent?",
+   "back": "Not equivalent: yes, find a TVA where the sentences have different truth values. Equivalent: no, the lecturer says it cannot be shown in a shortened truth table (equivalence needs every TVA to agree).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-c77",
+   "front": "Shortened table to show consistent?",
+   "back": "Make all the sentences in the set true on one TVA. (Not inconsistent means the same thing.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-c78",
+   "front": "Shortened table to show invalid?",
+   "back": "Make all the premises true and the conclusion false on one TVA.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "12:02"
+    }
+   ]
+  },
+  {
+   "id": "u2-c79",
+   "front": "Which way does a shortened table work, and what is its first step?",
+   "back": "Backwards compared with a full table: from the main connectives down to the atomic letters. First, find the main connective of every compound statement and set it to the required value (set a bare sentence letter directly).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "04:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-c80",
+   "front": "Which connectives should you work on first in a shortened table?",
+   "back": "Those with a unique case (fewest possibilities). Carry each solved letter's value everywhere it appears.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "04:53"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "10:55"
+    }
+   ]
+  },
+  {
+   "id": "u2-c81",
+   "front": "In a shortened table, what follows from a true ∧? A false ∨? A false →?",
+   "back": "True ∧: both conjuncts true. False ∨: both disjuncts false. False →: antecedent true and consequent false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "06:30"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "10:21"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "08:42"
+    }
+   ]
+  },
+  {
+   "id": "u2-c82",
+   "front": "In a shortened table, what follows from a true ∼?",
+   "back": "What it modifies must be false: its main connective if that is compound, or the letter itself if it is a bare letter.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "08:10"
+    }
+   ]
+  },
+  {
+   "id": "u2-c83",
+   "front": "Shortened table: a true → has a known false consequent. What follows?",
+   "back": "The antecedent must be false (otherwise you get true then false, which makes the conditional false).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "15:52"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "16:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-c84",
+   "front": "Shortened table: a true ∨ with one disjunct known false?",
+   "back": "The other disjunct must be true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "15:18"
+    }
+   ]
+  },
+  {
+   "id": "u2-c85",
+   "front": "Shortened table: a false ∧ with one conjunct known true?",
+   "back": "The other conjunct must be false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "XWmzOojVvcs",
+     "t": "03:15"
+    }
+   ]
+  },
+  {
+   "id": "u2-c86",
+   "front": "Shortened table: true ↔ and false ↔ with one side known?",
+   "back": "True ↔: the other side has the same value. False ↔: the other side has the opposite value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "09:48"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "14:46"
+    }
+   ]
+  },
+  {
+   "id": "u2-c87",
+   "front": "When should you guess in a shortened table, and what if the guess fails?",
+   "back": "Only at the last possible moment, when no unique case is left. If a letter is forced to be both T and F, undo the guess and try the opposite.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "08:10"
+    },
+    {
+     "v": "djMM2lpg1q0",
+     "t": "05:31"
+    },
+    {
+     "v": "djMM2lpg1q0",
+     "t": "06:35"
+    }
+   ]
+  },
+  {
+   "id": "u2-c88",
+   "front": "What does the answer to a shortened truth table look like?",
+   "back": "One TVA: the atomic letters with their truth values (for example P Q W = F F T).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "05:25"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "05:58"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "10:21"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "u2-q1",
+   "type": "mc",
+   "prompt": "Which connective is the only unary connective?",
+   "options": [
+    "∼ (negation)",
+    "∧ (and)",
+    "∨ (or)",
+    "→ (if-then)"
+   ],
+   "answer": 0,
+   "explain": "Negation modifies a single thing; the others join two things.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "02:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-q2",
+   "type": "tf",
+   "prompt": "\"Clean your room\" is an atomic sentence.",
+   "answer": false,
+   "explain": "It is neither atomic nor molecular: it is a command, and a statement is something that carries a truth value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "04:19"
+    }
+   ]
+  },
+  {
+   "id": "u2-q3",
+   "type": "mc",
+   "prompt": "Which of these is written in official notation?",
+   "options": [
+    "P ∧ Q",
+    "(P ∧ Q)",
+    "(∼P)",
+    "∼(P)"
+   ],
+   "answer": 1,
+   "explain": "Official notation puts one pair of brackets around each binary connective and none around a negation or a lone letter.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:06"
+    }
+   ]
+  },
+  {
+   "id": "u2-q4",
+   "type": "mc",
+   "prompt": "A sentence in official notation has three binary connectives and one negation. How many pairs of brackets does it contain?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "One pair for each binary connective, none for the negation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:06"
+    }
+   ]
+  },
+  {
+   "id": "u2-q5",
+   "type": "mc",
+   "prompt": "What is the key feature of a well-formed symbolic sentence in informal notation?",
+   "options": [
+    "It has exactly one pair of brackets for each binary connective",
+    "It is not ambiguous: there is only one way to read it",
+    "It contains no negation",
+    "It contains at most two letters"
+   ],
+   "answer": 1,
+   "explain": "Informal notation drops some brackets, but the sentence must still have only one reading.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "02:50"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-q6",
+   "type": "mc",
+   "prompt": "Which connective is the weakest in the hierarchy of connectives?",
+   "options": [
+    "∼",
+    "∧",
+    "∨",
+    "→"
+   ],
+   "answer": 0,
+   "explain": "Arrows are strongest, then ∧ and ∨; everything dominates over the negation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    }
+   ]
+  },
+  {
+   "id": "u2-q7",
+   "type": "mc",
+   "prompt": "In informal notation, how is P → Q ∧ P read?",
+   "options": [
+    "P → (Q ∧ P)",
+    "(P → Q) ∧ P",
+    "It is ambiguous, so it is not well-formed",
+    "As P → Q followed separately by P"
+   ],
+   "answer": 0,
+   "explain": "The arrow is stronger than the ∧, so the arrow is the main connective and the ∧ sentence is its consequent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "07:10"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "07:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-q8",
+   "type": "mc",
+   "prompt": "In P ∨ Q ∨ P, which connective is the main connective?",
+   "options": [
+    "The right-most ∨, splitting the sentence into P ∨ Q and P",
+    "The left-most ∨, splitting the sentence into P and Q ∨ P",
+    "Neither: the sentence is not well-formed",
+    "Both ∨ equally"
+   ],
+   "answer": 0,
+   "explain": "A string of all ors is read by the right-most rule: the right-most connective is main.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:26"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "07:43"
+    }
+   ]
+  },
+  {
+   "id": "u2-q9",
+   "type": "tf",
+   "prompt": "By the right-most rule, S → T → V is well-formed and its main connective is the right-most arrow.",
+   "answer": false,
+   "explain": "The right-most rule applies only to strings of ands or strings of ors, not to arrows. Two arrows in a row need brackets.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "08:16"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:51"
+    }
+   ]
+  },
+  {
+   "id": "u2-q10",
+   "type": "mc",
+   "prompt": "Which of these is NOT well-formed?",
+   "options": [
+    "P ∧ Q ∨ P",
+    "P ∧ Q ∧ P",
+    "P → Q ∨ P",
+    "∼P ∧ Q"
+   ],
+   "answer": 0,
+   "explain": "∧ and ∨ are mixed at the same level and the right-most rule does not apply to a mixture. P ∧ Q ∧ P is all ∧, so the right-most rule applies. P → Q ∨ P is well-formed because an arrow dominates ∨, so the arrow is main. ∼P ∧ Q is well-formed because the negation is the weakest connective and reaches only P, so the ∧ is main.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "08:16"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "13:48"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:20"
+    }
+   ]
+  },
+  {
+   "id": "u2-q11",
+   "type": "mc",
+   "prompt": "What is wrong with (∼(P ∧ Q))?",
+   "options": [
+    "There are brackets around a negation",
+    "The brackets around P ∧ Q are missing",
+    "It uses a letter outside P through Z",
+    "Nothing: it is in official notation"
+   ],
+   "answer": 0,
+   "explain": "Brackets around a unary connective are never allowed, in either official or informal notation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "14:20"
+    },
+    {
+     "v": "sn8Z2fomV3k",
+     "t": "08:06"
+    }
+   ]
+  },
+  {
+   "id": "u2-q12",
+   "type": "mc",
+   "prompt": "What happens if you remove the brackets from ∼(P ∧ Q) to get ∼P ∧ Q?",
+   "options": [
+    "Nothing changes: the sentence means the same",
+    "The negation now reaches only P, so the meaning changes",
+    "The sentence becomes not well-formed",
+    "The ∧ becomes the weakest connective"
+   ],
+   "answer": 1,
+   "explain": "The negation is the weakest connective, so without brackets it modifies only P. Removing brackets must never change the meaning.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "12:06"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "12:39"
+    }
+   ]
+  },
+  {
+   "id": "u2-q13",
+   "type": "mc",
+   "prompt": "What is the main connective of ∼(P ↔ ∼Q ∨ P)?",
+   "options": [
+    "The first ∼ (the one at the front)",
+    "↔",
+    "∨",
+    "The ∼ in front of Q"
+   ],
+   "answer": 0,
+   "explain": "The ↔ and everything else are inside the brackets and cannot reach out to the negation, so the negation is main.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "10:30"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "19:11"
+    }
+   ]
+  },
+  {
+   "id": "u2-q14",
+   "type": "mc",
+   "prompt": "What is the main connective of P → ∼Q ∨ P?",
+   "options": [
+    "→",
+    "∨",
+    "∼",
+    "None: the sentence is ambiguous"
+   ],
+   "answer": 0,
+   "explain": "With no brackets, the arrow is the strongest connective in the hierarchy, so it is main.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "04:59"
+    },
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "18:38"
+    }
+   ]
+  },
+  {
+   "id": "u2-q15",
+   "type": "tf",
+   "prompt": "A negation can be the main connective of a sentence.",
+   "answer": true,
+   "explain": "For example in ∼(…), connectives inside the brackets cannot reach the negation. Many people wrongly think a negation cannot be main.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "2iTh4IL1ahk",
+     "t": "19:11"
+    }
+   ]
+  },
+  {
+   "id": "u2-q16",
+   "type": "mc",
+   "prompt": "When is a conditional P → Q false?",
+   "options": [
+    "Only when P is true and Q is false",
+    "Whenever P is false",
+    "Whenever Q is false",
+    "Whenever P and Q have different truth values"
+   ],
+   "answer": 0,
+   "explain": "A conditional is false in exactly one case: true antecedent, false consequent. With P false it is true, and P false with Q true gives true although the values differ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u2-q17",
+   "type": "mc",
+   "prompt": "Which connective has no unique case in its truth table?",
+   "options": [
+    "∧",
+    "∨",
+    "→",
+    "↔"
+   ],
+   "answer": 3,
+   "explain": "The biconditional has two ways to be true (both T, both F) and two ways to be false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "07:44"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "08:17"
+    }
+   ]
+  },
+  {
+   "id": "u2-q18",
+   "type": "tf",
+   "prompt": "Disjunction is inclusive: P ∨ Q is false when P and Q are both true.",
+   "answer": false,
+   "explain": "Or is inclusive, so it is true when both disjuncts are true. It is false only when both are false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:21"
+    }
+   ]
+  },
+  {
+   "id": "u2-q19",
+   "type": "mc",
+   "prompt": "How many rows does the full truth table of a statement with three distinct atomic letters have?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "There are 2^n rows for n distinct atomic letters, and 2^3 = 8. A letter that appears several times counts once (the slide says \"unique atomics\").",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "09:55"
+    }
+   ]
+  },
+  {
+   "id": "u2-q20",
+   "type": "tf",
+   "prompt": "On the TVA where P is false and Q is true, ∼(P → Q) is true.",
+   "answer": false,
+   "explain": "A false antecedent makes P → Q true, so its negation is false.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "01:43"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u2-q21",
+   "type": "mc",
+   "prompt": "When P and Q are both false, which of these is true?",
+   "options": [
+    "P ∧ Q",
+    "P ∨ Q",
+    "P ↔ Q",
+    "∼P ∧ Q"
+   ],
+   "answer": 2,
+   "explain": "Both sides of P ↔ Q have the same value. P ∧ Q and P ∨ Q are false, and ∼P ∧ Q is false because Q is false.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "OhKZScBoCVM",
+     "t": "02:48"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:21"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u2-q22",
+   "type": "mc",
+   "prompt": "What semantic property does P ∨ ∼P have?",
+   "options": [
+    "Tautology",
+    "Contradiction",
+    "Contingent",
+    "Invalid"
+   ],
+   "answer": 0,
+   "explain": "If P is true, P ∨ ∼P is true; if P is false, ∼P is true and so is the disjunction. It is true on every TVA. (Invalid never applies to a statement.)",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "00:35"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "03:21"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "14:04"
+    }
+   ]
+  },
+  {
+   "id": "u2-q23",
+   "type": "mc",
+   "prompt": "What semantic property does P → ∼P have?",
+   "options": [
+    "Tautology",
+    "Contradiction",
+    "Contingent",
+    "Invalid"
+   ],
+   "answer": 2,
+   "explain": "When P is true it is a true antecedent with a false consequent, so false. When P is false it is true. It is true on one TVA and false on the other, so it is contingent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "01:38"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "05:33"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "14:04"
+    }
+   ]
+  },
+  {
+   "id": "u2-q24",
+   "type": "tf",
+   "prompt": "The set { P, ∼P } is inconsistent.",
+   "answer": true,
+   "explain": "No TVA makes P and ∼P true at the same time.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "06:25"
+    }
+   ]
+  },
+  {
+   "id": "u2-q25",
+   "type": "tf",
+   "prompt": "The set { P ∨ Q, ∼P } is consistent.",
+   "answer": true,
+   "explain": "On the TVA where P is false and Q is true, both sentences are true.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "05:53"
+    }
+   ]
+  },
+  {
+   "id": "u2-q26",
+   "type": "tf",
+   "prompt": "P → Q and Q → P are logically equivalent.",
+   "answer": false,
+   "explain": "On the TVA where P is true and Q is false, P → Q is false but Q → P is true. Equivalent sentences have the same truth value under every TVA.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "08:35"
+    },
+    {
+     "v": "OhKZScBoCVM",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u2-q27",
+   "type": "mc",
+   "prompt": "In the full truth table of an argument, the premises are all true on six rows. The conclusion is true on five of those rows and false on one. What is the verdict?",
+   "options": [
+    "Valid",
+    "Invalid",
+    "Contingent",
+    "Valid, because the conclusion is true in most of those rows"
+   ],
+   "answer": 1,
+   "explain": "One row with true premises and a false conclusion is enough: validity is a global property.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "12:25"
+    }
+   ]
+  },
+  {
+   "id": "u2-q28",
+   "type": "tf",
+   "prompt": "The argument P ∧ ∼P ∴ Z is valid.",
+   "answer": true,
+   "explain": "There is no TVA on which the premise P ∧ ∼P is true, so there is never a case of true premises with a false conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "12:58"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "13:31"
+    }
+   ]
+  },
+  {
+   "id": "u2-q29",
+   "type": "mc",
+   "prompt": "Which of these statements uses the semantic properties correctly?",
+   "options": [
+    "This argument is invalid.",
+    "This statement is invalid.",
+    "This argument is a tautology.",
+    "This argument is contingent."
+   ],
+   "answer": 0,
+   "explain": "Invalid applies only to arguments; tautology and contingent apply only to statements.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "13:31"
+    },
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "14:04"
+    }
+   ]
+  },
+  {
+   "id": "u2-q30",
+   "type": "mc",
+   "prompt": "To show with a shortened truth table that a statement is NOT a tautology, what must you do?",
+   "options": [
+    "Find one TVA on which the statement is false",
+    "Make its main connective true on one TVA",
+    "Make every atomic letter true",
+    "Build all of its rows"
+   ],
+   "answer": 0,
+   "explain": "A tautology is true on every TVA, so one TVA on which the statement is false shows it is not a tautology. For a compound statement that means making its main connective false; for a bare sentence letter, making the letter itself false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "03:17"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "10:55"
+    }
+   ]
+  },
+  {
+   "id": "u2-q31",
+   "type": "mc",
+   "prompt": "Which of these can a single witness TVA (one assignment, as in a shortened truth table) NOT show?",
+   "options": [
+    "That two sentences are logically equivalent",
+    "That two sentences are not logically equivalent",
+    "That a set is consistent",
+    "That an argument is invalid"
+   ],
+   "answer": 0,
+   "explain": "Logical equivalence says the sentences agree on every TVA, and the lecturer says it cannot be shown in a shortened truth table. A single TVA where the sentences differ does show that they are not equivalent, and a single TVA is enough to show consistency or invalidity. (App note: this is about what one witness TVA can show, not a claim that no other method can establish equivalence.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "01:40"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-q32",
+   "type": "mc",
+   "prompt": "What must a TVA do to show that an argument is invalid?",
+   "options": [
+    "Make all the premises true and the conclusion false",
+    "Make all the premises false and the conclusion true",
+    "Make all the premises and the conclusion true",
+    "Make the premises and the conclusion all false"
+   ],
+   "answer": 0,
+   "explain": "Invalid means at least one TVA with all premises true and the conclusion false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "bG_Xdxgkq9k",
+     "t": "09:42"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "11:27"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "12:02"
+    }
+   ]
+  },
+  {
+   "id": "u2-q33",
+   "type": "mc",
+   "prompt": "In a shortened truth table, which of these gives you a unique case to start from?",
+   "options": [
+    "A true ∧",
+    "A true ∨",
+    "A true →",
+    "A false ↔"
+   ],
+   "answer": 0,
+   "explain": "A true ∧ forces both conjuncts true. A true ∨ and a true → each have three ways, and a false ↔ has two.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "06:30"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "13:40"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "15:18"
+    }
+   ]
+  },
+  {
+   "id": "u2-q34",
+   "type": "mc",
+   "prompt": "In a shortened truth table you have a true conditional whose consequent is known to be false. What must the antecedent be?",
+   "options": [
+    "False",
+    "True",
+    "Either one",
+    "The same as the main connective of the whole sentence"
+   ],
+   "answer": 0,
+   "explain": "A true antecedent with a false consequent would make the conditional false, so that case must be avoided.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "15:52"
+    },
+    {
+     "v": "yXonziydeqY",
+     "t": "16:27"
+    }
+   ]
+  },
+  {
+   "id": "u2-q35",
+   "type": "tf",
+   "prompt": "In a shortened truth table you should make a guess as early as possible to save time.",
+   "answer": false,
+   "explain": "You should guess only at the very last possible moment, when no unique case is left. If the guess leads to a contradiction, undo it and try the opposite.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "yXonziydeqY",
+     "t": "08:10"
+    },
+    {
+     "v": "djMM2lpg1q0",
+     "t": "05:31"
+    }
+   ]
+  }
+ ],
+ "drills": []
+}

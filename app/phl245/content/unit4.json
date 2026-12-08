@@ -1,0 +1,5905 @@
+{
+ "unit": 4,
+ "title": "Derivations in sentential logic",
+ "sections": [
+  {
+   "id": "u4-s1",
+   "heading": "What a derivation is",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A derivation is a formal, mechanical skill for showing that an argument is valid. It uses a very formal structure and a fixed set of rules. The lecturer introduces it because a full truth table becomes impractical once there are many atomic letters and many premises; a derivation is a nice, easy way to determine validity.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "00:04"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "00:36"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Fundamentally a derivation is made of three things: the rules we are allowed to use, the derivation types we are allowed to use (direct, conditional and indirect), and the basic structure of a derivation.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "00:36"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A rule is an argument form: a special type of valid argument that we consider very natural or very common, so rules are not controversial. The lecturer never proves a rule valid. In stating a rule, the Greek letters (phi, psi, chi) stand for any atomic or molecular formula, so a rule works for any substitution.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "01:08"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "01:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What a derivation shows: we assume the premises are true, which is why we may use them whenever we want, and we show that from the truth of the premises the conclusion follows. That is the same as showing that the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "26:17"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "18:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The three derivation types match three kinds of everyday reasoning. A direct derivation reaches the conclusion immediately. A conditional derivation is hypothetical reasoning: assume the antecedent and see what follows (Descartes: if I am massively deceived I still exist). An indirect derivation is reductio ad absurdum: assume the opposite of what you want to show and derive a contradiction (the problem of evil is built this way).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "26:50"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "27:25"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "27:59"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "35:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "36:24"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "36:58"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s2",
+   "heading": "The layout: lines, show lines and justifications",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A derivation has three columns. On the left are the line numbers, which are only there to help you refer to lines. In the middle are the symbolic sentences; the only other thing that can ever stand in the middle column is the word show. On the right are the justifications. Boxes and indentation are also part of a derivation, and show lines are crossed off when they succeed.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "09:59"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "10:32"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "11:05"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "11:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Every derivation starts with a show line that states the goal, the conclusion you want. A show line is not something you already have. The premises are numbered 1, 2, 3 and so on; they are assumed true, and you do not write that they are true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "13:17"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "01:06"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Every line except a show line needs a justification. You cannot have a derivation where some justifications are blank. A justification is one of these: restating a premise, using a rule (the short name of the rule plus the lines it uses), or closing with a derivation code. Assumption lines (assume CD, assume ID) and the closings CD and ID come with the later derivation types.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "11:38"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "12:10"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "12:43"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "21:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "28:36"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "38:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For a single mp or mt step, the order of the two cited lines does not matter. For modus tollens you may cite the conditional first or the negated consequent first, as long as both are cited. (In a chained justification such as 2 dn 4 mt, the order of the steps does matter.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "40:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A premise can be written out on a line of its own (for example pr3) or cited directly inside the justification of the next step. The lecturer first restates premises, then says he will never restate them again and will refer to the premise directly in the justification, dropping even the little R.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "13:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "22:22"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "23:29"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "24:02"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "What you write",
+      "Short form in these notes",
+      "Where the lecturer says or shows it"
+     ],
+     "rows": [
+      [
+       "modus ponens",
+       "mp",
+       "L1 12:10"
+      ],
+      [
+       "modus tollens",
+       "mt",
+       "L1 12:10"
+      ],
+      [
+       "double negation",
+       "dn",
+       "he says 'double negate'; the board writes DN"
+      ],
+      [
+       "repetition (repeat)",
+       "r",
+       "L1 04:55, VA 08:19"
+      ],
+      [
+       "simplification",
+       "s (also sl for the left conjunct, sr for the right)",
+       "slide in L2: 'S or SL/SR'; UV 02:41"
+      ],
+      [
+       "adjunction",
+       "adj",
+       "L2 01:42"
+      ],
+      [
+       "addition",
+       "add",
+       "L2 02:50"
+      ],
+      [
+       "modus tollendo ponens",
+       "mtp",
+       "L2 02:18"
+      ],
+      [
+       "biconditional to conditional",
+       "bc",
+       "slide in L2: BC"
+      ],
+      [
+       "conditionals to biconditional",
+       "cb",
+       "slide in L2: CB"
+      ],
+      [
+       "assume the antecedent / assume the opposite",
+       "ass cd (board: ACD) / ass id (board: AID)",
+       "QB 01:38; T2 02:50"
+      ],
+      [
+       "closings",
+       "dd, cd, id",
+       "L1 16:39, 29:44, 38:05"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "12:10"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "01:09"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "03:54"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:41"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "01:38"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "02:50"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The notes in this app write justifications in lower case (2 pr1 mp). The lecturer writes them in capitals by hand (2 P1 MP). He says that, solving by hand or on a test, he does not mind whether you write S or SL for simplification or how you abbreviate the premise. In Logic 2010 the demo writes a premise citation as Pr1 or pr1; the lecturer warns that a citation with a space in it is rejected.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:41"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "04:55"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "05:29"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Lines that the lecturer writes with no sentence in the middle column (only a closing code such as 10 dd or 5 6 id) appear in the worked examples below as [no sentence].",
+     "source": "app",
+     "certainty": "clear",
+     "cite": []
+    }
+   ]
+  },
+  {
+   "id": "u4-s3",
+   "heading": "Available lines, boxes and when a derivation is complete",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "An available line is one you are allowed to cite. You can always use the premises, at any point. You can also use any unboxed line that is not a show line. A show line is not something you already have; using it would beg the question and make the argument circular.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "20:46"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "21:18"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Once a show line has been successfully crossed off, and it is not inside a box, it is an ordinary available unboxed line. After a show line is closed, the sentence on it can be cited.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "21:18"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "17:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Lines inside a closed box are not available to the outer derivation. They were used to prove one show line under a different set of assumptions.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:55"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "26:33"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Example from the lecturer, for a stretch of a derivation starting at line 10: suppose the show lines are 10, 12 and 14 and the assumptions are 11, 13 and 15. Of lines 10 to 15, only 11, 13 and 15 are available. Lines 10, 12 and 14 carry an uncrossed show. The premises, if there are any, are always available as well.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "02:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Always work in the show line that is presently open, the most recent one. The other open show lines are not available, but unboxed lines that are not show lines are.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "31:54"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "10:25"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When a show line succeeds you cross off the show and box the lines that led to it, from the line immediately below the show line through its closing line, inclusive. In the lecturer's example, lines 2 to 9 were used to prove the show on line 1 and are boxed (line 9 is the one closed by dd), and the show line itself is crossed off. A box need not be drawn fully four-sided.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "11:05"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:39"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "17:16"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "09:09"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A derivation is complete when every show line is successfully crossed off, and every line that is not a show line is boxed and properly justified (the completeness slide exempts show lines from the justification requirement).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "21:18"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "21:51"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s4",
+   "heading": "The ten basic rules",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "These are the 'ten basic rules of derivations in sentential logic'. The first four (mp, mt, dn, r) cover the conditional and negation; the other six cover conjunction, disjunction and the biconditional. The patterns below are read from the lecturer's rule slides and his spoken explanation (phi and psi stand for any formula).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "05:28"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "00:05"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "17:37"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Rule",
+      "Short",
+      "Pattern (lines you need => line you get)",
+      "Lecturer's wording"
+     ],
+     "rows": [
+      [
+       "Modus ponens",
+       "mp",
+       "φ→ψ ; φ => ψ",
+       "if I have the conditional and the antecedent, I conclude the consequent"
+      ],
+      [
+       "Modus tollens",
+       "mt",
+       "φ→ψ ; ∼ψ => ∼φ",
+       "the negation of the consequent gives the negation of the antecedent"
+      ],
+      [
+       "Double negation",
+       "dn",
+       "∼∼φ => φ ; φ => ∼∼φ",
+       "two negation signs in front are equivalent to having none, and vice versa"
+      ],
+      [
+       "Repetition",
+       "r",
+       "φ => φ",
+       "if you ever know something, you can say that you know that thing"
+      ],
+      [
+       "Simplification",
+       "s",
+       "φ∧ψ => φ ; φ∧ψ => ψ",
+       "either one or the other side, it does not matter"
+      ],
+      [
+       "Adjunction",
+       "adj",
+       "φ ; ψ => φ∧ψ (or ψ∧φ)",
+       "build a conjunction from both parts"
+      ],
+      [
+       "Modus tollendo ponens",
+       "mtp",
+       "φ∨ψ ; ∼φ => ψ ; φ∨ψ ; ∼ψ => φ",
+       "if not one, then the other"
+      ],
+      [
+       "Addition",
+       "add",
+       "φ => φ∨ψ ; φ => ψ∨φ (any ψ)",
+       "you only need one part; the order does not matter"
+      ],
+      [
+       "Biconditional to conditional",
+       "bc",
+       "φ↔ψ => φ→ψ ; φ↔ψ => ψ→φ",
+       "either direction of the conditional"
+      ],
+      [
+       "Conditionals to biconditional",
+       "cb",
+       "φ→ψ ; ψ→φ => φ↔ψ (or ψ↔φ)",
+       "flip the sides around and it is no problem"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "02:13"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "02:45"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "04:23"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "04:55"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "01:09"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "01:42"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "02:18"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "02:50"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "03:54"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Elimination rules remove the main connective of a sentence so you can get at its parts. Introduction rules build bigger sentences from parts. Elimination rules are almost always automatic moves. Introduction rules matter because they reveal the structure of a proof.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "00:05"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "00:37"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "05:32"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Connective",
+      "Elimination",
+      "Introduction"
+     ],
+     "rows": [
+      [
+       "∧",
+       "s (simplification)",
+       "adj (adjunction)"
+      ],
+      [
+       "∨",
+       "mtp",
+       "add (addition)"
+      ],
+      [
+       "↔",
+       "bc",
+       "cb"
+      ],
+      [
+       "→",
+       "mp and mt",
+       "no rule: to get a conditional you write show φ→ψ and do a conditional derivation"
+      ],
+      [
+       "∼",
+       "dn removes a leading pair ∼∼, even in front of a molecular sentence. There is no basic rule that opens a single negation of a conjunction, disjunction, conditional or biconditional.",
+       "The lecturer: a single negation is introduced by an assume ID (an assumption step). Rule outputs can also begin with a negation: dn gives ∼∼φ and mt gives ∼φ."
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "01:09"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "02:18"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "03:54"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "04:59"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "19:50"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "02:45"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "04:23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s5",
+   "heading": "Rules are literal: valid and invalid instances",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Rules have to be interpreted as literally as possible. A good application of a rule is a valid instance. A rule applies to a whole line, according to that line's main connective, and you cannot deviate from the rule's form.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "05:28"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "18:10"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Premises",
+      "Conclusion drawn",
+      "Verdict (lecturer)"
+     ],
+     "rows": [
+      [
+       "(P∨∼R)→(Q∧∼(P→S)) ; P∨∼R",
+       "Q∧∼(P→S)",
+       "Valid mp: a conditional and its antecedent, however complicated they are."
+      ],
+      [
+       "Q∧(P→S) ; P",
+       "S",
+       "Not a valid single mp step, although it looks like mp: mp and mt only operate on conditionals, and the main connective here is ∧. (Note, applying the s and mp rules, not said in this passage: s on the premise gives P→S, then mp with P gives S, so S can still be derived in two valid steps.)"
+      ],
+      [
+       "∼(S∨P)→∼R ; R",
+       "S∨P",
+       "Not valid mt. mt needs the negation of the consequent; the consequent is ∼R, so you need ∼∼R."
+      ],
+      [
+       "∼(S∨P)→∼R ; ∼∼R",
+       "∼∼(S∨P) (not S∨P)",
+       "mt gives the negation of the antecedent, which is literally ∼∼(S∨P)."
+      ],
+      [
+       "∼P→∼(S→Z) ; ∼∼(S→Z)",
+       "∼∼P",
+       "Valid mt."
+      ],
+      [
+       "∼∼(∼P∨∼X)",
+       "∼P∨∼X",
+       "Valid dn: the double negation of a complicated sentence can simply be peeled away."
+      ],
+      [
+       "P↔∼∼Q",
+       "P↔Q",
+       "Not valid dn. The negations must be in front: dn works only if the sentence starts with two negations."
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "06:00"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "06:34"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "07:07"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "07:43"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "08:15"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "08:48"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "09:24"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "09:59"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "01:09"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "mt gives exactly the negation of the antecedent. From ∼S→R and ∼R you get ∼∼S, not S; you then use dn to get S.",
+      "To use mtp on ∼P∨S with P you cannot use P directly. P is not literally the negation of ∼P; first make ∼∼P with dn, then apply mtp to get S.",
+      "dn only works on the front of a line: P↔∼∼Q does not give P↔Q (the lecturer's example).",
+      "mp and mt work only on a line whose main connective is →. If the main connective is something else (for example ∧), first take the line apart (with s)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "15:32"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:06"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "04:17"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "04:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "09:24"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "06:34"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Two fallacies are not rules. Denying the antecedent (from φ→ψ and ∼φ conclude ∼ψ) and affirming the consequent (from φ→ψ and ψ conclude φ) are invalid. Example: if it is raining the sidewalk is wet; the sidewalk is wet; that does not mean it is raining, since someone might have washed the sidewalk.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "03:19"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "03:52"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "04:23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s6",
+   "heading": "Breaking down a show line",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Show line breakdown is the most important skill. Whenever you write a show line, immediately look at it and find its main connective (pair up the brackets). Then: if the main connective is a conditional, assume the antecedent (assume CD) and write a new show line for the consequent, however large the antecedent and the consequent are. If it is anything other than a conditional, assume ID. Then repeat the process on any new show line.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "00:34"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "01:05"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "01:41"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "42:33"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Show line breakdown ends at the assume ID. If you did not get to an assume ID you did not finish the breakdown.",
+      "You may write the assume ID 'just in case'; you may never need it.",
+      "Do not go hunting for conditionals. In Z∧∼(S∨T→Q) the main connective is the conjunction, so you go straight to assume ID, even though a conditional appears later in the sentence.",
+      "After a breakdown, the assumptions are available lines; the show lines are not. The breakdown gives you things to work with.",
+      "Spotting the main connective is the most important part. If a derivation will not work, odds are the main connective was not identified correctly (or the show line was copied wrongly)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Qbwm-p78q54",
+       "t": "02:10"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "02:44"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "06:01"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "06:35"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "02:48"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "01:37"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "01:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "If the show line is already a negation, the assume ID may peel the negation off instead of adding one: for show ∼φ, adding one negation gives ∼∼φ, and peeling one off gives φ, so you may assume φ.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "39:10"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "04:56"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Breakdown example from the lecturer. For show P∧Q→(∼R∨S→T): the main connective is the first →, so assume CD P∧Q; then show ∼R∨S→T, whose main connective is its →, so assume CD ∼R∨S; then show T, which is not a conditional, so assume ID ∼T. Result: lines 11, 13 and 15 are assumptions (available), lines 10, 12 and 14 are show lines (not available).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "00:34"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "01:05"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "01:41"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "02:15"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "02:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In the lecturer's own words, the pattern: look at your most recent show line; if it is a conditional start a conditional derivation, if it is anything other than a conditional start an indirect derivation. This works because mixed derivations are allowed.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "42:33"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "43:06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s7",
+   "heading": "Direct derivation (dd)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Direct derivation: use it when you can derive exactly the sentence on the show line. Write the show line, make your automatic moves, and when the sentence of the show line appears as a line, close with dd citing that line. That crosses off the show and boxes the lines from just below the show line through the closing line.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:39"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "17:16"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "26:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Abbreviation: you do not need a new line to say dd. Put dd at the end of the line where you got the sentence you wanted (for example 8 add dd). The long form is a separate closing line (10 dd).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "22:56"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "25:45"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "08:36"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:22"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Closing is always with respect to the show line that is presently open. A direct derivation tells you that, from the truth of the premises, the conclusion follows immediately.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "26:17"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "31:54"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s8",
+   "heading": "Conditional derivation (ass cd ... cd)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Conditional derivation is used when the sentence you want is a conditional φ→ψ. You prove a conditional by assuming that the antecedent is true and then showing that, under that assumption, the consequent follows. This is hypothetical reasoning.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "26:50"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "27:25"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "01:05"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Line",
+      "What you write",
+      "Justification"
+     ],
+     "rows": [
+      [
+       "1",
+       "Show φ→ψ",
+       "(none)"
+      ],
+      [
+       "2",
+       "φ",
+       "ass cd (assume CD): you get the antecedent for free"
+      ],
+      [
+       "3",
+       "Show ψ",
+       "(none): the new show line for the consequent"
+      ],
+      [
+       "4 ...",
+       "further lines: the sub-derivation for ψ",
+       "line numbers and rules"
+      ],
+      [
+       "6",
+       "ψ",
+       "line numbers, rule, dd: closes show ψ"
+      ],
+      [
+       "7",
+       "[no sentence]",
+       "3 cd: closes show φ→ψ, citing the consequent line"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "28:36"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "29:11"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "29:44"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "07:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When you close a conditional derivation you cite the consequent line that you proved (3 cd: the line of show ψ). After the consequent is shown, you can jettison the assumption and have φ→ψ.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Qbwm-p78q54",
+       "t": "07:32"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "29:44"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "35:15"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "The show ψ line is optional. If your automatic moves end up giving ψ, you can close with cd on the line where ψ appeared (for example '5 cd' where line 5 is ψ), without writing a show ψ line, and without the extra dd.",
+      "You may do some automatic moves before assuming CD (for example mp of two premises); the lecturer writes 'ACD' after such lines in CD Example 2.",
+      "If ψ is already available, write it again with repeat and close with cd on the same line (the board line '5 r cd', '9 r cd'); no show ψ is needed."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "33:36"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "34:10"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "34:41"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "32:26"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "33:01"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "06:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The textbook (ch2 §9) puts the assumption on the line immediately following its show line.",
+     "source": "textbook",
+     "certainty": "clear",
+     "cite": [
+      {
+       "b": "ch2 §9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s9",
+   "heading": "Indirect derivation (ass id ... id)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Indirect derivation is reductio ad absurdum: assume the very opposite of what you want to show, and show that this assumption leads to a contradiction. Then the assumption must be false and the show line true. The assumption line is justified by ass id.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "35:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "36:24"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "37:31"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Line",
+      "What you write",
+      "Justification"
+     ],
+     "rows": [
+      [
+       "1",
+       "Show φ",
+       "(none)"
+      ],
+      [
+       "2",
+       "∼φ",
+       "ass id (assume ID)"
+      ],
+      [
+       "3 ...",
+       "further lines",
+       "line numbers and rules"
+      ],
+      [
+       "5",
+       "ψ",
+       "line numbers, rule"
+      ],
+      [
+       "6",
+       "∼ψ",
+       "line numbers, rule"
+      ],
+      [
+       "7",
+       "[no sentence]",
+       "5 6 id: the two contradictory lines, closing show φ"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "37:31"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "38:05"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "A contradiction is two lines of the form φ and ∼φ, where φ may be any sentence, however complicated. Which one is the negation of the other does not matter.",
+      "The contradiction does not have to involve the assume ID line. Lots of people think it does, but rarely is it with that line. You just need to find a contradiction anywhere; the two lines must both fall inside the box of the show you are closing (repeat brings in a line from outside).",
+      "You may write id on the same line as the last rule (for example 8 add 4 id); the line then supplies its own sentence for the contradiction.",
+      "For the assumption you may add a negation or peel one away: for show ∼P you can assume P. The lecturer notes this as a shortcut."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "40:49"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "41:23"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "02:15"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "06:38"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:22"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "39:10"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:18"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:51"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer mentions (and says he will cover in class) that ID is shorthand for using modus tollendo ponens on a contradiction, and that indirect derivations were questioned by intuitionists but are now accepted.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "36:00"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "36:33"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s10",
+   "heading": "Closing lines must fall under the current show; repeat",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Rule: when you close with dd, cd or id, the lines you cite must fall underneath your current show, inside the box you are about to build. A line from outside (an earlier line of an outer part of the proof) has to be brought in first with repeat.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:51"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:01"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:34"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Example: line 8 is above the show on line 9. You cannot write 8 id for a contradiction with line 17 under show 9. First write the repeat (8 r), then close with id. The lecturer's explanation: line 8 does not fall under my current show, which starts at line 9.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:34"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "06:06"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Repeat is needed only when a line you created in the derivation, outside your current sub-derivation, is used for a closing condition: the closing lines must fall under the current show.",
+      "It is not needed for premises: premises are always available, so repeat is not used for them. When a premise supplies one of the closing formulas, the lecturer's board writes it on its own line under the current show with its premise code (for example P3 on line 6 and P1 on line 9 in the contradiction-generator example).",
+      "It is not needed for a line that you merely use in a rule (for example 12 5 cb dd uses line 5 in the rule; the dd refers only to the result), because the rule's result line is already inside the box.",
+      "Repeat is also not needed when both contradictory lines are already available under the current show, in the same sub-sub-derivation."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:19"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:50"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "12:41"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "09:01"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:01"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "04:28"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "04:59"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Compact forms: the repeats can be written inside the closing code on one line. The lecturer writes 13 repeat, 9 repeat, id on one line with no sentence (Logic 2010 makes a blank line); or the shortest form, '∼P' with justification 9 r 13 id. On the board these appear as 9 r 13 id and 2 r 11 id.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:19"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:50"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "09:22"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "11:06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s11",
+   "heading": "Mixed derivations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The lecturer: you can start a derivation however you want and finish it in a totally different way, because the system allows mixed derivations. This means you can attack a derivation in a general way (by the show line breakdown) and wait to see what comes of it. The closing you choose still needs its own closing condition to be met, and an exercise may restrict the options: in the Logic 2010 demo, one problem has ASS ID disabled.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "41:58"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "43:06"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "00:32"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Open with ass cd and close with id. Example: show P→Q, ass cd P, then bring in ∼P from outside with repeat and close the show P→Q with id against P: a contradiction will show anything.",
+      "Start with ass id and finish with dd if the sentence you wanted turns up. Example: for show P∧Q, if you build P∧Q by adjunction you can close with dd; you could instead have closed with id against the assumed ∼(P∧Q). Do whichever you see first.",
+      "Show P∨Q: after add you can close with dd, or with id against the ass id line. Both are correct.",
+      "If you ask how to know ahead of time whether to do dd, cd or id: the lecturer says it does not matter, because a derivation can start one way and finish another once the closing condition of the closing you pick is met (and the exercise permits it)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cAKT6inHKUg",
+       "t": "02:09"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "02:43"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "09:22"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "31:03"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:22"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "41:58"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "43:06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s12",
+   "heading": "Automatic moves and proof structure",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Automatic moves (skill 2) are moves you make without thinking, mostly elimination rules. For each premise and each line, identify the main connective and ask which elimination rule goes with it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "01:37"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "33:48"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "00:37"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Main connective of the line",
+      "Automatic move"
+     ],
+     "rows": [
+      [
+       "∧ (conjunction)",
+       "simplify (s): take both parts, each separately"
+      ],
+      [
+       "∨ (disjunction)",
+       "mtp, if you have the negation of one side, literally. It is the basic rule for taking a disjunction apart (the lecturer: with the basic rules, the one rule you can use with a disjunction)."
+      ],
+      [
+       "→ (conditional)",
+       "mp if you have the antecedent; mt if you have the negation of the consequent"
+      ],
+      [
+       "↔ (biconditional)",
+       "bc to a conditional; if you are not sure which direction, split it both ways"
+      ],
+      [
+       "∼∼ at the front",
+       "dn"
+      ],
+      [
+       "∼ over a molecular sentence",
+       "no basic rule opens a single negation of a conjunction, disjunction, conditional or biconditional (see contradiction generators); with the derived rules, nc, nb or dm"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:08"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "03:14"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "03:45"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "08:17"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "13:11"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "19:50"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Put a check mark over a premise once you have done everything you can to it.",
+      "Automatic moves that are independent of each other, each already licensed by the lines you have, can be done in either order (the lecturer: 'as long as you proceed logically'); there are infinitely many ways to solve a derivation.",
+      "Whenever you get a new line, look elsewhere in the proof to see if it combines with something.",
+      "To use mt you need exactly the negation of the consequent; you may have to double negate first."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "03:14"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "05:23"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "04:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "15:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Proof structure (skill 3) uses the introduction rules as a plan. Look at the main connective of what you want and ask what you would need to build it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "05:32"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "00:00"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "05:01"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "What you want",
+      "What to show",
+      "Then use"
+     ],
+     "rows": [
+      [
+       "φ∧ψ",
+       "show φ and show ψ, separately (either order)",
+       "adj"
+      ],
+      [
+       "φ∨ψ",
+       "show only one side (look for the side that fits your premises: in the lecturer's example Z is rejected because it appears nowhere in the premises)",
+       "add"
+      ],
+      [
+       "φ↔ψ",
+       "show φ→ψ and show ψ→φ (each is a conditional, so show + ass cd)",
+       "cb"
+      ],
+      [
+       "φ→ψ",
+       "no basic introduction rule: write show φ→ψ and do a conditional derivation",
+       "cd"
+      ],
+      [
+       "anything else, including ∼ and atomic sentences",
+       "assume ID",
+       "id"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "05:32"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "06:05"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "06:39"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "07:13"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "04:59"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "01:05"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "01:39"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "03:54"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:21"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "To show Z∨(P→W) when Z appears nowhere in the premises, do not show Z: it is a red herring. Show P→W and add Z.",
+      "If one of the two conditionals needed for ↔ is already a line, you only need to show the other.",
+      "Pick the cheaper route: ask what do I have more of (for a disjunction, which side's letters do you have?).",
+      "If you want something and do not know how to get it, write show (the golden rule: if you want something, show it).",
+      "A handy habit: write 'want' beside the proof with the parts needed and the rule to use afterwards (adj, add, cb)."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:53"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "06:04"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "04:28"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "20:36"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "03:17"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "00:32"
+      },
+      {
+       "v": "mW8BkxDLIhI",
+       "t": "02:15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s13",
+   "heading": "Contradiction generators (basic rules)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A contradiction generator is a line whose main connective is a negation and which negates a molecular sentence. ∼P is not one, because P is atomic; ∼(P∧Q) is. You cannot open such a line with the basic rules (the lecturer: none of the ten basic rules eliminates such a negation; dn only removes a pair), but it is useful: it tells you what you want. If you can show the un-negated inside, you get a contradiction and can close an indirect derivation.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ru-q3WycDro",
+       "t": "00:33"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "01:07"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "19:50"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "20:23"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼(P∧Q)",
+      "∼(X∨Y)",
+      "∼(P→Q∨R)"
+     ],
+     "caption": "Examples of contradiction generators from the lecturer (the last as typed on his slide): the un-negated inside you want is P∧Q, X∨Y, or P→(Q∨R) respectively.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ru-q3WycDro",
+       "t": "01:07"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "06:04"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "19:50"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Two contradictory formulas that are available under the current show suffice to close an indirect derivation, even if they are unrelated to the ID assumption. 'Rarely is it with this line.'",
+      "Use proof structure to build the inside. To get P∧Q: show P and show Q (use what you have; otherwise show Q with an assume ID), adjoin them, then close with id against the generator. For ∼(X∨Y): show X (or Y), add, then close.",
+      "A generator can be a premise or a line in the middle of a proof. Big alarm bells should go off: flag it with a star.",
+      "Use generators as often as you can to close sub-derivations.",
+      "Placement: the un-negated line and the generator must both fall under the show line you are closing, inside its box. Use repeat to bring in a line from outside the box.",
+      "Pick the generator whose parts you already have (one 'that has the p's and q's in it'); do not gamble on one whose letters appear nowhere.",
+      "Contradiction generators are especially important in derivations that allow only the basic rules. With the derived rules (nc, nb, dm) you do not need to look for them nearly as much, and with all rules it is still helpful to spot them but you do not need to."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ru-q3WycDro",
+       "t": "02:15"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "03:21"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "03:55"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "04:28"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "05:31"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "06:04"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "07:12"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "02:44"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "04:59"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "03:22"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:34"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:51"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:40"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "00:00"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "00:02"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Sketch of the lecturer's full example. Premises ∼(P∧Q), ∼Q→T, ∼T; show ∼P. Show line breakdown gives ass id P. Premise 1 is a generator, so you want P∧Q. P is line 2; to get Q show Q, assume ∼Q, mp with ∼Q→T (premise 2) gives T, and T against ∼T closes show Q; the board writes premise 3, ∼T, on its own line (line 6) next to T to stack the contradiction. Adjoin 2 and 3 to get P∧Q, and close with premise 1, which the board writes on its own line (line 9, P1), and line 8 by id.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ru-q3WycDro",
+       "t": "01:07"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "01:41"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "03:21"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "03:55"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "04:28"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "04:59"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s14",
+   "heading": "Show something nice (when you are stuck)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Skill 5 is used when you are stuck: no automatic moves, no help from proof structure, no contradiction generators. The advice: if you are stuck, always ask what would be really useful and then show it. It is the hardest skill to master and takes practice.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "20:56"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "34:20"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "34:55"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "00:00"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "06:34"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Look for a line with a conditional you have not eliminated, or a disjunction you have not eliminated.",
+      "Conditional φ→ψ: show φ, so you can use mp; or get the negation of ψ, so you can use mt.",
+      "Disjunction φ∨ψ: show the negation of one side, so you can use mtp.",
+      "Do not show a double negation; it is awkward. Example: for the premise (P→Q)→∼(Z∧W), mt needs ∼∼(Z∧W). Do not write show ∼∼(Z∧W). Show Z and show W (proof structure), adjoin them, then double negate. Likewise, for the disjunction (P∧Q)∨∼(X→Z), mtp needs ∼∼(X→Z): show X→Z (with a conditional derivation) and double negate afterwards. If a side is already ∼X, show X and add the two negations afterwards.",
+      "Which one to pick does not really matter. Pick whichever you think is easiest to get.",
+      "A line with a conditional in it that you have not broken down is a big clue."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "01:38"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "02:12"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "02:46"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "03:16"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "03:48"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "04:19"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "04:53"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "05:25"
+      },
+      {
+       "v": "8h2bL2RKcqI",
+       "t": "06:01"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "21:27"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "05:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The useful things to get: antecedents of conditionals (for mp), negations of consequents (for mt), negations of one side of a disjunction (for mtp), and the un-negated form of a negation (a contradiction generator).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "20:56"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "21:27"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "10:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "He says you need to think a little ahead rather than show random things. In this example he chose to show the antecedent, but he could have shown the negation of the consequent, or gone for an mtp of premise 2 or of line 8; he says the proof will solve with any of these. Try it a bunch of different ways until you are comfortable with the move.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "10:40"
+      },
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "09:32"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s15",
+   "heading": "The five skills and the strategy recipe",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "1. Show line breakdown: conditional, assume CD and show the consequent; anything else, assume ID.",
+      "2. Automatic moves: apply the elimination rules (simplify, mp, mt, mtp, bc, dn) automatically.",
+      "3. Proof structure: use the introduction rules (adj, add, cb) to decide what to show.",
+      "4. Contradiction generators: a negation of a molecular sentence; show its un-negated form.",
+      "5. Show something nice (useful): stuck, show something that lets you use an elimination rule."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "33:15"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "33:48"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "34:20"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The first two skills you really need to master before moving on to harder derivations. The last three are interchangeable in order.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Recipe for a basic-rules derivation, from the lecturer's closing summary of a theorem: break down the show line (step one), do all the automatic moves (step two), then if you are stuck look for proof structure, and when that is not enough, for contradiction generators; keep going through the checklist to get unstuck over and over again.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "93iVmELn4yY",
+       "t": "08:19"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "08:51"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "00:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Recipe when all rules are available: you can go straight to an assume ID (brute force) even on a conditional. Then apply nc, nb or dm to a negation where the formula matches, and continue with the basic rules and useful show lines as needed; in the lecturer's example everything 'essentially just breaks down into a bunch of atomics'. If you get stuck, show an antecedent, the negation of a consequent, or the negation of one side of a disjunction. Keep a little list of what you have and look for a contradiction. The old skills are still helpful.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:40"
+      },
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "00:35"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "00:34"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "10:38"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "01:05"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "09:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer compares two starts on particular examples: the old show line breakdown (ass cd, show the consequent, ass id) and going straight to an assume ID with all rules available. In these examples the two starts give the same useful formulas, with different show and assumption lines; the old way has one extra show line to close. His personal preference is the brute force way.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "01:44"
+      },
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "02:19"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "01:08"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "02:16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s16",
+   "heading": "Theorems (zero-premise derivations)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A tautology is something true no matter what, so it should be provable from any set of premises, including none. A theorem is a tautology that we show valid by a zero-premise proof: from nothing we show that the theorem follows. A theorem derivation has no premises, so no automatic moves at the start; you gain available lines by doing the show line breakdown and the structure breakdown.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "18:42"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "19:17"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "00:05"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "32:41"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A theorem that is useful can be used in any derivation, like a new rule. There are infinitely many theorems; the lecturer names five special ones as derived rules (see the derived rules section).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "00:05"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "00:38"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "If the theorem is a biconditional, show one direction and then the other (each a conditional) and join them with cb. One direction is usually much easier than the other.",
+      "If you are stuck on one direction of a theorem, you can leave lines free and work on the other direction; it may give you insight.",
+      "Contradiction generators and proof structure get you unstuck in a complicated derivation.",
+      "Identify the main connective properly: if you thought it was ∧ or something else, the proof would look entirely different and probably not work."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "22:33"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "23:06"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "23:38"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "32:41"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "33:15"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "08:21"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "00:33"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Lecturer's example: Theorem 63, P∧Q ↔ ∼(∼P∨∼Q). It is a worked example later in this unit. He says the theorem has a special name that will be learned later.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "21:27"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "22:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s17",
+   "heading": "The five derived rules: nc, nb, dm, sc, cdj",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Derived rules are five named theorems added to the system as expanded rules that function as shortcuts. They turn an otherwise long and complicated derivation into a quite simple and direct one. The lecturer divides them into negation-of rules (nc, nb, dm), which are the ones he focuses on, and situational rules (sc, cdj), which help every once in a while.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "00:38"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "01:10"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "00:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "When can you use them? Only in an all-rules derivation. A basic-rules derivation uses the ten basic rules and none of the derived rules (contradiction generators are especially important in derivations in which you may not use the derived rules; with all rules they are often avoidable but still helpful to spot; the lecturer's basic-rules examples say so in the problem, for example 'use only the basic rules'). An all-rules derivation allows the ten basic rules plus the derived rules.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ru-q3WycDro",
+       "t": "00:00"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "01:06"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "00:02"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "00:00"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:40"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Negation of conditional (nc): from ∼(φ→ψ) you get φ∧∼ψ: affirm the antecedent and deny the consequent. Why: a conditional is false only when the antecedent is true and the consequent false. The lecturer's slide also shows the other direction (φ∧∼ψ gives ∼(φ→ψ)); he says that direction is not nearly as helpful. nc does not need to be memorized: you already know when a conditional is false.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "02:15"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "02:48"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "03:20"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "07:51"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Negation of biconditional (nb): from ∼(φ↔ψ) you get φ↔∼ψ. The negation moves to the right side. Why: a biconditional says the sides have the same truth value, so its negation says they have opposite values (exclusive or). The lecturer says it is totally arbitrary that the negation goes on the right; it is dictated by convention and 'we cannot make exceptions' (∼φ↔ψ is not what nb gives). The slide also shows the reverse direction.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "03:20"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "03:52"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "De Morgan's law (dm). The easy way to remember it: first distribute the negation, then flip the main connective. ∼(φ∨ψ) gives ∼φ∧∼ψ, and ∼(φ∧ψ) gives ∼φ∨∼ψ. These are the two forms he teaches; he says dm has many different forms, that you can learn them later, and that his advice is to stick with distribute and flip. The slide on screen at that point listed more than two forms.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "04:26"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "04:58"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "05:32"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:07"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The textbook also allows more dm forms (eight in all): the reverse of each of these two, and φ∧ψ ⇔ ∼(∼φ∨∼ψ) and φ∨ψ ⇔ ∼(∼φ∧∼ψ) in both directions.",
+     "source": "textbook",
+     "certainty": "clear",
+     "cite": [
+      {
+       "b": "ch2 §8"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "dm is literal. From ∼(∼W∨T) it gives ∼∼W∧∼T and nothing shorter. You may not write W∧∼T and call it dm. To get that you would use dm, then simplify, double negate, simplify, and adjoin.",
+      "Rules are literal; you cannot shortcut by adding and dropping negations. You can get rid of double negations later, whenever you want.",
+      "nc gives φ∧∼ψ: from ∼(X→∼W) it gives X∧∼∼W, and you then simplify and double negate to get W. The lecturer corrected this on the board."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "01:38"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "02:13"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:07"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "08:57"
+      },
+      {
+       "v": "GwdkzuCLgjo",
+       "t": "09:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Separation of cases (sc), a situational rule with two forms. The lecturer introduces it as the first rule that uses three premises. Form 1 has three: from φ∨ψ, φ→χ and ψ→χ conclude χ, so its justification cites three lines. Form 2 has no disjunction and cites two conditionals: from φ→χ and ∼φ→χ conclude χ; the disjunction φ∨∼φ is implicit, because there are only two possibilities about φ. Idea: two options that both lead to the same place (Rome).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "11:41"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "12:14"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "12:46"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "13:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Conditional as disjunction (cdj), a situational rule: it moves between a conditional and a disjunction, back and forth, depending on where the negation sign is. 'If not one then the other' is equivalent to 'or' (the same idea as symbolizing unless). The lecturer's slide lists four forms: φ→ψ to ∼φ∨ψ; ∼φ∨ψ to φ→ψ; φ∨ψ to ∼φ→ψ; ∼φ→ψ to φ∨ψ.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "13:20"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "13:53"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "14:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The textbook (ch2 §8) lists the same four cdj cases and says the rule is often useful when you are trying to derive a disjunction: derive the matching conditional (usually by a conditional derivation), then convert it.",
+     "source": "textbook",
+     "certainty": "clear",
+     "cite": [
+      {
+       "b": "ch2 §8"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A use of cdj: to show a conditional φ→ψ you may show the disjunction ∼φ∨ψ instead (assume ID, use dm, and so on) and then convert it with cdj; a line '2 cdj dd' finishes the show φ→ψ. Is this more useful than a conditional derivation? The lecturer is not sure; he says you typically will not see him do it and uses cdj sparingly because it can spin you in odd directions.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "13:53"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "14:26"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "15:01"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "15:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer considers three of the five really important: the negation-of rules nc, nb and dm. He says the derived rules should be committed to memory. With three broad types of rule (eliminations, introductions, negation-of rules), what you do is almost always determined by the main connective: for a conjunction you eliminate it; for a negation you use the proper negation-of rule.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "24:33"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "25:05"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "25:40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s18",
+   "heading": "Several steps on one line (shortcuts)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Shortcuts are optional. The lecturer recommends them only once you are comfortable with the rules and how a derivation works. You may drop unnecessary annotations such as 'show conclusion', not restate premises, not use a separate line for dd, and do several moves at once.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "22:22"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "22:56"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "As written",
+      "How to read it"
+     ],
+     "rows": [
+      [
+       "pr3",
+       "premise 3 written out on a line of its own"
+      ],
+      [
+       "2 pr1 mp",
+       "mp from line 2 and premise 1"
+      ],
+      [
+       "pr1 s",
+       "simplification of premise 1 (s with l or r, sl and sr, says which side; the lecturer says Logic 2010 then knows which part you are taking)"
+      ],
+      [
+       "3 s dn",
+       "simplify line 3, then double negate the result"
+      ],
+      [
+       "5 pr2 mt dn",
+       "mt from line 5 and premise 2, then dn on the result"
+      ],
+      [
+       "7 dn 9 mtp",
+       "double negate line 7, then mtp that result with line 9"
+      ],
+      [
+       "2 dn 4 mt",
+       "double negate line 2, then mt that result with line 4"
+      ],
+      [
+       "6 s 9 mp",
+       "simplify line 6, then mp that result with line 9"
+      ],
+      [
+       "13 10 adj cd",
+       "adjoin lines 13 and 10, and the same line closes by cd"
+      ],
+      [
+       "8 add dd",
+       "add to line 8, and the same line closes the show by dd"
+      ],
+      [
+       "9 r cd",
+       "repeat line 9, and the same line closes by cd (the repeated line is the consequent)"
+      ],
+      [
+       "9 r 13 id",
+       "repeat line 9, then close by id with line 13"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "24:35"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "25:11"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "34:10"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:41"
+      },
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "05:06"
+      },
+      {
+       "v": "k0fK1nfJ3Sk",
+       "t": "06:13"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "09:22"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "06:44"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "07:46"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "09:27"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "10:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer's own description of one of these: he took line two and premise three, applied modus tollens, which gives ∼∼(P→∼Q), and also double negated in the same line, which shortens the proof by one line. Another: line 4 and premise 2 by modus tollens, then a double negation, all on one line (4 pr2 mt dn).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "24:35"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "25:11"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The textbook (ch2 §6) gives a decoding procedure for such lines: start at the left and move right. A line or premise number gives you the sentence on it; a rule that takes one sentence (dn, s, add, bc) is applied to the sentence so far; a rule that takes two sentences (mp, mt, adj, cb) combines the sentence so far with the next line cited. If the final result is the sentence on the line, the line is right.",
+     "source": "textbook",
+     "certainty": "clear",
+     "cite": [
+      {
+       "b": "ch2 §6"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Closing on the same line: write dd, cd or id at the end of the last rule (8 add dd; 8 add 4 id).",
+      "The dd, cd or id may also stand alone on a following line with no sentence (10 dd; 7 cd; 5 6 id).",
+      "The repeats may be written on the same line as the closing: 9 r cd; 13 r 9 r id."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "22:56"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "25:45"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:22"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:19"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "06:44"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s19",
+   "heading": "Worked examples: direct, conditional and indirect derivations",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The derivations in this section are transcriptions of the lecturer's boards with normalized notation: the justifications are written in lower case, and where the board layout had to be read (for example a closing line with no number) the notes say so. The app's derivation checker accepts each of them as complete and correct. Boxes and crossed-off show lines are not drawn here: in a finished derivation every show line is crossed off and the lines under it are boxed.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:39"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "17:16"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Direct derivation with the premises written out on their own lines (the lecturer's first full example, board 'S 3.3 E2a'). Premises: pr1 P→Q; pr2 R→∼Q; pr3 ∼S→R; pr4 P. Conclusion to show: S.",
+     "steps": [
+      "1.  Show S",
+      "2.  P→Q    pr1",
+      "3.  P    pr4",
+      "4.  Q    2 3 mp",
+      "5.  R→∼Q    pr2",
+      "6.  ∼∼Q    4 dn",
+      "7.  ∼R    5 6 mt",
+      "8.  ∼S→R    pr3",
+      "9.  ∼∼S    7 8 mt",
+      "10.  S    9 dn",
+      "11.  [no sentence]    10 dd"
+     ],
+     "answer": "The premises are restated individually as they are needed (pr1 and pr4 on lines 2 and 3, pr2 on line 5, pr3 on line 8). mp on 2 and 3 gives Q; dn adds two negations to Q so that mt can use ∼Q's double negation with R→∼Q to give ∼R; mt of ∼R with ∼S→R gives ∼∼S (not S); dn gives S. Line 11 closes with '10 dd', citing line 10, which is exactly the show line's sentence. Lesson: mt gives the negation of the antecedent, so you get ∼∼S and need dn to reach S.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "13:17"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "13:51"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "14:25"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "15:00"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "15:32"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:06"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "16:39"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Conditional derivation, with an automatic move before the assumption (the lecturer's 'CD Example 2'). Premises: pr1 W→(X→∼Y); pr2 Z→Y; pr3 Z. Conclusion to show: W→∼X.",
+     "steps": [
+      "1.  Show W→∼X",
+      "2.  Y    pr2 pr3 mp",
+      "3.  W    acd",
+      "4.  X→∼Y    3 pr1 mp",
+      "5.  ∼X    2 dn 4 mt",
+      "6.  [no sentence]    5 cd"
+     ],
+     "answer": "The show line W→∼X is a conditional, so after the automatic move on line 2 (pr2 pr3 mp gives Y) he assumes the antecedent W (acd). He does not write a show ∼X line: the automatic moves 4 and 5 end by giving exactly ∼X (line 5 is dn on 2, then mt with 4: 2 dn 4 mt). Line 6 closes with '5 cd': the line that gives the consequent. He notes this is a shortcut: he could have written show ∼X, then ∼X, then dd, then cd a line later.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "32:26"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "33:01"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "33:36"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "34:10"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "34:41"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "35:15"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Indirect derivation (the lecturer's 'ID Example 1'). Premises: pr1 P→∼Q; pr2 R→Q; pr3 ∼R→∼P. Conclusion to show: ∼P.",
+     "steps": [
+      "1.  Show ∼P",
+      "2.  P    aid",
+      "3.  ∼Q    2 pr1 mp",
+      "4.  ∼R    pr2 3 mt",
+      "5.  ∼P    4 pr3 mp",
+      "6.  [no sentence]    2 5 id"
+     ],
+     "answer": "All three premises are conditionals, and with a plain show ∼P there is nothing to do: the show line is not available and there is no antecedent or negated consequent. So he assumes ID. The show line is ∼P, so he peels away the negation and assumes P (aid). Then: mp with pr1 gives ∼Q; mt of pr2 with ∼Q gives ∼R; mp of pr3 with ∼R gives ∼P. Line 2 (P) and line 5 (∼P) are contradictory, so line 6 says '2 5 id'. The order of the cited lines does not matter.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "38:38"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "39:10"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "39:42"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "40:16"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "40:49"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "41:23"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Direct derivation that shows the automatic moves (the lecturer's 'Basic 10 DD'). Premises: pr1 P∧∼R; pr2 ∼P∨S; pr3 Q→R; pr4 S∧∼Q→W. Conclusion to show: W∨∼T.",
+     "steps": [
+      "1.  Show W∨∼T",
+      "2.  P    pr1 s",
+      "3.  ∼R    pr1 sr",
+      "4.  ∼∼P    2 dn",
+      "5.  S    4 pr2 mtp",
+      "6.  ∼Q    3 pr3 mt",
+      "7.  S∧∼Q    5 6 adj",
+      "8.  W    7 pr4 mp",
+      "9.  W∨∼T    8 add dd"
+     ],
+     "answer": "Premise 1 is a conjunction, so simplify twice (pr1 s gives P, pr1 sr gives ∼R). Premise 2 is a disjunction ∼P∨S, so he needs the negation of one side literally: P is not literally the negation of ∼P, so dn first (line 4, ∼∼P) and then mtp gives S. Premise 3 is a conditional and line 3 is the negation of its consequent, so mt gives ∼Q. adj builds S∧∼Q, the antecedent of premise 4, and mp gives W. The goal W∨∼T is a disjunction, so with W in hand he adds ∼T (T appears nowhere else) and writes dd on the same line: '8 add dd'. A line 10 reading '9 dd' was written and then struck out by the lecturer because dd on the same line is more efficient.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "00:32"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:08"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "02:41"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "03:14"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "04:17"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "04:51"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "05:55"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "06:26"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "06:59"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "07:31"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "08:03"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "08:36"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "09:09"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s20",
+   "heading": "Worked examples: mixed derivations, repeat and theorems",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "Conditional derivation containing an indirect assumption, closed in a mixed way (the lecturer's 'Basic 10 CD'). Premises: pr1 (R∧∼S). Conclusion to show: (∼S→∼R∨P)→P∨Q.",
+     "steps": [
+      "1.  Show (∼S→∼R∨P)→P∨Q",
+      "2.  ∼S→∼R∨P    acd",
+      "3.  Show P∨Q",
+      "4.  ∼(P∨Q)    aid",
+      "5.  R    pr1 s",
+      "6.  ∼S    pr1 s",
+      "7.  ∼R∨P    2 6 mp",
+      "8.  P    5 dn 7 mtp",
+      "9.  P∨Q    8 add dd",
+      "10.  [no sentence]    3 cd"
+     ],
+     "answer": "The show line is a conditional, so line 2 assumes its antecedent (acd). Line 3 shows the consequent P∨Q, which is not a conditional, so the breakdown ends with the assume ID on line 4. Premise 1 is a conjunction: simplify twice (R and ∼S). mp with ∼S gives ∼R∨P; dn of R and mtp gives P; add gives P∨Q. He closes with '8 add dd'; the alternative he points out is '8 add 4 id' because P∨Q contradicts line 4. After the close, lines 4 to 9 are boxed and cannot be used. Line 10 is '3 cd': the consequent line you proved, which closes the first show line.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Qbwm-p78q54",
+       "t": "00:33"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "01:05"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "01:38"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "02:10"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "02:44"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "03:48"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "04:19"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "04:50"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:22"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "05:55"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "06:28"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "07:00"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "07:32"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "The first derivation with all ten basic rules available (the lecturer's 'EG4'). Premises: pr1 (P∧∼R)→T; pr2 (S↔T)∧∼(P∧S); pr3 ∼P∨∼R. Conclusion to show: Z∨(P→W).",
+     "steps": [
+      "1.  Show Z∨(P→W)",
+      "2.  S↔T    pr2 s",
+      "3.  ∼(P∧S)    pr2 s",
+      "4.  Show P→W",
+      "5.  P    acd",
+      "6.  Show W",
+      "7.  ∼W    aid",
+      "8.  ∼∼P    5 dn",
+      "9.  ∼R    8 pr3 mtp",
+      "10.  P∧∼R    5 9 adj",
+      "11.  T    10 pr1 mp",
+      "12.  T→S    2 bc",
+      "13.  S    11 12 mp",
+      "14.  P∧S    5 13 adj",
+      "15.  ∼(P∧S)    3 r",
+      "16.  [no sentence]    14 15 id",
+      "17.  [no sentence]    6 cd",
+      "18.  Z∨(P→W)    4 add dd"
+     ],
+     "answer": "Automatic moves first: pr2 is a conjunction, so simplify it twice (lines 2 and 3). Then proof structure: to show a disjunction you only need one side; Z appears nowhere in the premises (a red herring), so show P→W (line 4). It is a conditional: ass cd P (line 5), show W (line 6), then not W is the assume ID (line 7), a mixed derivation with three open show lines (2, 3 and 5 are available). dn of 5 gives ∼∼P; mtp with pr3 gives ∼R; adj gives P∧∼R; mp with pr1 gives T; bc on line 2 gives T→S; mp gives S; adj gives P∧S. To close with id the contradictory line ∼(P∧S) must be inside the current show, so it is brought in with '3 r' (line 15). Line 16 '14 15 id' closes show W, line 17 '6 cd' closes show P→W, and line 18 '4 add dd' closes the original show, using line 4 because its show was crossed off and it is available.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "07:45"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "08:17"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "08:49"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:21"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:53"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "10:25"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "10:59"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "11:33"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "12:05"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "12:37"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "13:11"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "13:44"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:18"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "14:51"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "15:23"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "15:57"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "16:28"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "17:04"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Why and when to use repeat; mixed derivation with a contradiction generator (the lecturer's 'Harder Basic Rules 2'). Premises: pr1 (∼Q→P)∧(P→R). Conclusion to show: ∼(P↔∼Q)→W∨R.",
+     "steps": [
+      "1.  Show ∼(P↔∼Q)→W∨R",
+      "2.  ∼(P↔∼Q)    acd",
+      "3.  Show W∨R",
+      "4.  ∼(W∨R)    aid",
+      "5.  ∼Q→P    pr1 s",
+      "6.  P→R    pr1 s",
+      "7.  Show R",
+      "8.  ∼R    aid",
+      "9.  ∼P    8 6 mt",
+      "10.  Q    9 5 mt dn",
+      "11.  Show P↔∼Q",
+      "12.  Show P→∼Q",
+      "13.  P    acd",
+      "14.  ∼P    9 r 13 id",
+      "15.  P↔∼Q    12 5 cb dd",
+      "16.  [no sentence]    2 r 11 id",
+      "17.  W∨R    7 add dd",
+      "18.  [no sentence]    3 cd"
+     ],
+     "answer": "Line 2 assumes the antecedent (a contradiction generator, since it is the negation of a biconditional); line 3 shows W∨R and line 4 is the assume ID (also a generator). Simplify pr1 twice. Stuck, so proof structure: W appears nowhere, R does, so show R (line 7) and assume ∼R. mt with line 6 gives ∼P; mt with line 5 and dn gives Q. Stuck again, so use generator line 2: you want P↔∼Q. You already have ∼Q→P (line 5), so only P→∼Q needs showing (line 12). ass cd P (line 13); then the shortest way: write ∼P by '9 r' and close with id against P: '9 r 13 id'. The line 9 is outside the box, so it has to be repeated. cb of 12 and 5 gives P↔∼Q, and dd closes show 11. Line 2 must be repeated before the id against it ('2 r 11 id'), which closes show R. Add gives W∨R ('7 add dd'). '3 cd' closes the first show. Note that line 5 was not repeated: it was used in a rule (cb), not as a closing line.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "vAZRacu3RIA",
+       "t": "00:32"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "01:08"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "01:40"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "02:13"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "02:44"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "03:17"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "03:52"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "04:26"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "04:59"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "05:33"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "06:04"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "06:39"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "07:13"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:19"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "09:22"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "09:55"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "10:32"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "11:06"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "11:38"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "12:41"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Theorem 63, a zero-premise derivation of a biconditional (the lecturer's 'T63'). Read line 26 as '2 11 cb dd'; on the board the dd stands on a row just below it. There are no premises. Conclusion to show: P∧Q↔∼(∼P∨∼Q).",
+     "steps": [
+      "1.  Show P∧Q↔∼(∼P∨∼Q)",
+      "2.  Show P∧Q→∼(∼P∨∼Q)",
+      "3.  P∧Q    acd",
+      "4.  Show ∼(∼P∨∼Q)",
+      "5.  ∼P∨∼Q    aid",
+      "6.  P    3 s",
+      "7.  Q    3 s",
+      "8.  ∼Q    6 dn 5 mtp",
+      "9.  [no sentence]    7 8 id",
+      "10.  [no sentence]    4 cd",
+      "11.  Show ∼(∼P∨∼Q)→P∧Q",
+      "12.  ∼(∼P∨∼Q)    acd",
+      "13.  Show P∧Q",
+      "14.  ∼(P∧Q)    aid",
+      "15.  Show P",
+      "16.  ∼P    aid",
+      "17.  ∼P∨∼Q    16 add",
+      "18.  [no sentence]    17 12 r id",
+      "19.  Show Q",
+      "20.  ∼Q    aid",
+      "21.  ∼P∨∼Q    20 add",
+      "22.  [no sentence]    21 12 r id",
+      "23.  P∧Q    15 19 adj",
+      "24.  [no sentence]    23 dd",
+      "25.  [no sentence]    13 cd",
+      "26.  P∧Q↔∼(∼P∨∼Q)    2 11 cb dd"
+     ],
+     "answer": "There are no premises. The main connective is ↔, so show each conditional (lines 2 and 11) and join them with cb. Direction 1 (lines 2 to 10) is easy: ass cd P∧Q, show ∼(∼P∨∼Q), assume ∼P∨∼Q, simplify, dn, mtp, id. Direction 2 (lines 11 to 25) is harder: after ass cd and a show P∧Q with an assume ID, nothing can be done because negation is the main connective of lines 12 and 14. Proof structure says to show P and Q separately; line 12 is a contradiction generator, so for each, assume ∼P (or ∼Q), add to get ∼P∨∼Q, and close with id against line 12, which is outside the box and so is repeated (17 12 r id; 21 12 r id). Then adj and dd. The lecturer notes he could instead have closed against line 14 with id: use whichever you see first.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "BlngZYYyD08",
+       "t": "22:33"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "23:06"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "23:38"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "24:15"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "24:49"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "25:23"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "25:56"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "26:33"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "27:07"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "27:41"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "28:14"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "28:48"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "29:23"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "29:55"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "30:29"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "31:03"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "31:35"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "32:08"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "32:41"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A note on a board slip. In the lecturer's board for the theorem ∼(P→Q)↔P∧∼Q ('Theorem Basic 1') two assumption lines do not match the rules. Line 3, ∼(P→Q), has no justification written, although he says aloud 'assume CD'. Line 13, Q under 'Show ∼Q', is labelled ACD on the board, and in the speech it is 'Q as my assume CD'. The justification the rules require for line 13 is ass id, because the show line is not a conditional (an assume ID may peel the negation off ∼Q). This board is therefore not used as a worked example here. What he says about it is still useful: a contradiction will show anything, so a mixed ending with id is fine, and the negation of the conditional is a contradiction generator.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "cAKT6inHKUg",
+       "t": "01:05"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "02:09"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "02:43"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "03:53"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "39:10"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "43:06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s21",
+   "heading": "Worked examples: all rules (derived rules allowed)",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "All rules, brute force (the lecturer's '3.13 E2b'). Premises: pr1 W→∼(S∧T); pr2 ∼S→∼Z; pr3 ∼T→∼Z. Conclusion to show: (∼W∨∼Z).",
+     "steps": [
+      "1.  Show ∼W∨∼Z",
+      "2.  ∼(∼W∨∼Z)    aid",
+      "3.  ∼∼W∧∼∼Z    2 dm",
+      "4.  W    3 s dn",
+      "5.  ∼∼Z    3 s",
+      "6.  ∼(S∧T)    4 pr1 mp",
+      "7.  S    5 pr2 mt dn",
+      "8.  T    5 pr3 mt dn",
+      "9.  ∼S∨∼T    6 dm",
+      "10.  ∼T    7 dn 9 mtp",
+      "11.  [no sentence]    8 10 id"
+     ],
+     "answer": "The show line is a disjunction. Instead of proof structure he assumes ID at once (line 2), a negation of a disjunction, and applies dm (distribute the negation and flip): ∼∼W∧∼∼Z. Simplify (with dn on W). mp of line 4 with pr1 gives ∼(S∧T). From ∼∼Z, mt with pr2 and pr3 (and dn) gives S and T. He notes he could simply adjoin S and T to contradict ∼(S∧T), but he wants to show that you do not need to look for contradiction generators: dm on ∼(S∧T) gives ∼S∨∼T; dn on S and mtp give ∼T; T and ∼T close the show: '8 10 id'. Only dm was used from the derived rules.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:40"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "07:12"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "07:46"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "08:19"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "08:53"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "09:27"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "10:00"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "10:35"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "All rules; an old test question (untitled board). Some letters on the board are written ambiguously; the readings used match the lecturer's spoken steps. Premises: pr1 (X→∼R)→∼(Z→W); pr2 ∼(P∨W)∨Q; pr3 ∼W→∼(Z∧Q). Conclusion to show: ∼P∨(Q↔R).",
+     "steps": [
+      "1.  Show ∼P∨(Q↔R)",
+      "2.  ∼(∼P∨(Q↔R))    aid",
+      "3.  ∼∼P∧∼(Q↔R)    2 dm",
+      "4.  P    3 s dn",
+      "5.  ∼(Q↔R)    3 s",
+      "6.  Q↔∼R    5 nb",
+      "7.  P∨W    4 add",
+      "8.  Q    7 dn pr2 mtp",
+      "9.  ∼R    6 bc 8 mp",
+      "10.  Show X→∼R",
+      "11.  X    acd",
+      "12.  ∼R    9 r cd",
+      "13.  ∼(Z→W)    10 pr1 mp",
+      "14.  Z∧∼W    13 nc",
+      "15.  ∼(Z∧Q)    14 s pr3 mp",
+      "16.  ∼Z∨∼Q    15 dm",
+      "17.  ∼∼Z    14 s dn",
+      "18.  ∼Q    16 17 mtp",
+      "19.  [no sentence]    8 18 id"
+     ],
+     "answer": "Brute force again: assume ID (the negation of the show line), dm gives ∼∼P∧∼(Q↔R); simplify and dn give P; simplify gives ∼(Q↔R); nb gives Q↔∼R. P is the smartest atomic: add gives P∨W, and dn with mtp against pr2 gives Q; bc and mp give ∼R. Now stuck: premise 1 has the antecedent X→∼R. 'When I want something and do not know how to get it, I insert a new show line': show X→∼R (ass cd X; '9 r cd' repeats ∼R and closes). mp with pr1 gives ∼(Z→W); nc gives Z∧∼W; simplify and mp with pr3 gives ∼(Z∧Q); dm gives ∼Z∨∼Q; dn on Z and mtp give ∼Q, which contradicts Q on line 8: '8 18 id'. Key move: show the antecedent of premise 1.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "16:11"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "16:44"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "17:17"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "17:52"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "18:25"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "19:00"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "19:32"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "20:05"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "20:36"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "21:10"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "21:45"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "22:18"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "22:51"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "23:27"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "24:01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s22",
+   "heading": "Logic 2010: the derivation screen (as shown in the demo video)",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "This section describes the software Logic 2010 as shown in the lecturer's demo video. It is a description of a program, not extra rules of logic.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Open Logic 2010, click Derivation, then Select to choose a question and double-click it. The questions in the video have titles such as Deriv 1.0003; the problem is written with the premises separated by full stops and the conclusion after the sign ∴.",
+      "Press Enter to create the first line. Logic 2010 numbers the lines for you. Each line has a box for the sentence and a box for the annotation (justification).",
+      "Logic 2010 can fill in lines for you when you enter the proper code in the annotation box and press Enter. The code for the conclusion is spoken as 'conc' (spelled c-o-n-c): it creates the show line of the conclusion and indents it. The right-click list and the keypad offer Show Conc (show conclusion) and Show Cons (show consequent, for the consequent of a conditional). On screen the annotation of such a show line appears as \"show conc\" or \"Show Conc\", and \"show cons\" or \"Show Cons\". For a show line of your own, enter show and press Enter (see the next list).",
+      "The window may show a message such as 'Give a Direct Derivation. ASS ID has been disabled for this problem.' for a problem that restricts the method."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "00:01"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "00:32"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "01:04"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "07:13"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "03:48"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "04:22"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "07:47"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "You write the codes and the program does the inference. You enter the cited lines and the rule (the lecturer says '3 2 modus ponens'; the screen shows 3 2 MP) and the program writes the resulting sentence. The lecturer says it does the proper inference automatically, so it makes no mistakes, but you must enter everything properly.",
+      "If a rule cannot be applied, the program says so. In the demo the lecturer tries modus tollens on lines that do not fit: the message column shows 'no form of MT is applicable' and the question-mark button opens an error box describing the rule form and the formulas you cited. To fix it, delete the annotation and do the right step (double negate first).",
+      "Right-click the annotation box to see the codes the program recognizes for the question. The lecturer reads out: premise, conditional derivation, indirect derivation, direct derivation, assume CD, assume ID, repeat, modus ponens, modus tollens, double negate, and some other codes; show conclusion and show consequent also appear as options. The pop-up keypad on screen is a set of shortcut buttons, including Show Ant, Show Unneg and Show NegCons, which the lecturer does not explain in this video.",
+      "Premise citations: on screen they are written Pr1 or pr1 (for example 5 pr1 mt). The lecturer warns that a premise citation with a space in it does not work: the program says it contains something weird. Use no space.",
+      "Assume CD generates the antecedent for you. A right-click gives 'show consequent', which generates the show line of the consequent.",
+      "Assume ID, when the show line already begins with a negation (for example Show ∼Q in the demo), offers a choice: add a negation or peel one away; the lecturer peels it away. Double negate asks whether to peel away both negations or add two more.",
+      "To show a sentence of your own, enter show and press Enter. The program generates the show line, and you then enter the sentence you want to show by hand (a right-click brings up the options).",
+      "Close with codes such as '6 dd', '7 cd' or '11 12 id'. If you try to close with a line that is not in the box (dd on a line outside the current show) the program refuses; first repeat the line (the screen shows 4 r), then close. After a close, the program crosses off the show and boxes the sub-derivation.",
+      "In the demo, to update a line he had already entered (adding dd), the lecturer presses Shift+Enter; Enter alone did nothing. A quirk: updating this way can black out the sentence on the last line. The lecturer says not to worry about it; on a test you can do it either way.",
+      "Check correct derivation (the Check button) tests the work. The program shows Correct Derivation in the message column when it is done. Extra blank lines at the end do not matter; Alt+Delete or a right-click Delete removes them.",
+      "Other features mentioned: an option to hide sub-derivations (the lecturer does not like it), the program highlights your most recent show line, and the Help button and little question marks give notes and advice."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "01:36"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "02:09"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "02:42"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "03:15"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "03:48"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "04:22"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "04:55"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "05:29"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "06:07"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "07:47"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "08:52"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "10:35"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "11:08"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "11:42"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "The first problem in the demo as it appears on screen, Deriv 1.0003 (codes written here in lower case). The program's own wording in the annotation column for the first line is \"show conc\". Premises: pr1 P; pr2 R → ∼Q; pr3 P → Q. Conclusion to show: ∼R.",
+     "steps": [
+      "1.  Show ∼R",
+      "2.  P    pr1",
+      "3.  P → Q    pr3",
+      "4.  Q    3 2 mp",
+      "5.  ∼∼Q    4 dn",
+      "6.  ∼R    5 pr2 mt",
+      "7.  [no sentence]    6 dd"
+     ],
+     "answer": "Premises are restated on lines 2 and 3 (Pr1 and Pr3). '3 2 mp' gives Q. Citing Q with premise 2 by modus tollens fails, because mt needs the negation of the consequent of R→∼Q; so line 5 double negates Q and line 6 '5 pr2 mt' gives ∼R. Line 7 '6 dd' is a separate closing line: the lecturer enters it with Enter, its sentence cell is empty on screen, and it crosses off the show line and boxes the lines.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "00:32"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "01:04"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "01:36"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "02:09"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "02:42"
+      },
+      {
+       "v": "HDmCo9bbWpA",
+       "t": "06:07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4-s23",
+   "heading": "Strategies and common mistakes the lecturer states",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "The best way to understand derivations is by doing lots of examples. Do not feel overwhelmed if there are many rules; they fall into place as the structure of a derivation tells you what to do.",
+      "Be literal. mt needs the negation of the consequent (not just 'something negative'); mtp needs the negation of one side literally (not P for ∼P); dn needs the sentence to begin with ∼∼; dm gives ∼∼W∧∼T, not W∧∼T; nb puts the negation on the right side only.",
+      "mt gives the negation of the antecedent: with ∼S→R and ∼R you get ∼∼S, not S.",
+      "Identify the main connective correctly every time (and check you did not make a copy error when you copied the show line). If a derivation will not work, odds are the main connective was wrong.",
+      "Finish the show line breakdown: it ends with the assume ID when the show line is not a conditional. Do not go hunting for conditionals inside a conjunction.",
+      "Work in the most recent open show line. You cannot cite a show line that has not been crossed off, and you cannot cite lines in a closed box.",
+      "Closing lines (dd, cd, id) must fall inside the box under the current show; use repeat for an outside, non-premise line. You do not repeat premises, and you do not repeat a line you only use inside a rule.",
+      "A contradiction does not have to include the assume ID line; any contradiction closes the show line.",
+      "Do not show a double negation. Show the un-negated sentence and add the two negations afterwards.",
+      "In the lecturer's example with a disjunction to show (Z∨(P→W)), Z is a red herring: it does not appear anywhere in the premises, so he shows P→W instead.",
+      "If you split a biconditional the wrong way it is not worth erasing the line: it is probably slower than just finishing.",
+      "In theorems, one direction is usually much easier; if stuck on one, try the other.",
+      "In basic-rules derivations the derived rules are not allowed; in all-rules derivations you can brute-force with the negation-of rules."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "01:08"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "25:40"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "05:28"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "15:32"
+      },
+      {
+       "v": "UvNOZhH0p2Q",
+       "t": "01:37"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "01:08"
+      },
+      {
+       "v": "Qbwm-p78q54",
+       "t": "02:44"
+      },
+      {
+       "v": "JTTxkwK_mLk",
+       "t": "06:01"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "31:54"
+      },
+      {
+       "v": "6OoV1YyMP-Y",
+       "t": "20:46"
+      },
+      {
+       "v": "93iVmELn4yY",
+       "t": "05:34"
+      },
+      {
+       "v": "vAZRacu3RIA",
+       "t": "08:19"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "02:15"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "05:35"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "01:38"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:53"
+      },
+      {
+       "v": "Y1I_O48XGdM",
+       "t": "08:24"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "32:41"
+      },
+      {
+       "v": "cAKT6inHKUg",
+       "t": "08:21"
+      },
+      {
+       "v": "Ru-q3WycDro",
+       "t": "00:00"
+      },
+      {
+       "v": "00HLGCZdYiQ",
+       "t": "06:40"
+      },
+      {
+       "v": "BlngZYYyD08",
+       "t": "09:21"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "u4-c1",
+   "front": "What is a derivation?",
+   "back": "A formal, mechanical skill for showing that an argument is valid, using a fixed structure and rules. From the truth of the premises the conclusion is shown to follow.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "26:17"
+    }
+   ]
+  },
+  {
+   "id": "u4-c2",
+   "front": "Why use derivations instead of a full truth table?",
+   "back": "A full truth table becomes impractical with many atomic letters and many premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:04"
+    }
+   ]
+  },
+  {
+   "id": "u4-c3",
+   "front": "What three things is a derivation made of?",
+   "back": "The rules we may use, the derivation types we may use, and the basic structure of a derivation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "00:36"
+    }
+   ]
+  },
+  {
+   "id": "u4-c4",
+   "front": "What is a derivation rule?",
+   "back": "An argument form: a special type of valid argument that we consider very natural or very common. The lecturer never proves a rule valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "01:08"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u4-c5",
+   "front": "What do φ and ψ stand for in a rule?",
+   "back": "Any atomic or molecular formula, so the rule works for any substitution.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u4-c6",
+   "front": "What are the three columns of a derivation?",
+   "back": "Line numbers; symbolic sentences (the only other thing there is the word show); justifications.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "10:32"
+    }
+   ]
+  },
+  {
+   "id": "u4-c7",
+   "front": "What is a show line?",
+   "back": "A line that states a goal, what you want to show. It is not something you already have, so it is not available until it is crossed off.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "13:17"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "20:46"
+    }
+   ]
+  },
+  {
+   "id": "u4-c8",
+   "front": "Do you write that the premises are true?",
+   "back": "No. Premises are assumed true; you just use them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "01:06"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "26:17"
+    }
+   ]
+  },
+  {
+   "id": "u4-c9",
+   "front": "What are the justification types?",
+   "back": "Restating (citing) a premise; a rule (short name plus the lines used); a closing code (dd, cd, id). Assumptions use ass cd and ass id.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "12:10"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "12:43"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "28:36"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "38:05"
+    }
+   ]
+  },
+  {
+   "id": "u4-c10",
+   "front": "Does the order of the two cited lines matter in one mp or mt step?",
+   "back": "No, as long as both references are there (the conditional first or the negated consequent first). In a chained justification such as 2 dn 4 mt, the order of the steps does matter.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "40:16"
+    }
+   ]
+  },
+  {
+   "id": "u4-c11",
+   "front": "Which lines are available?",
+   "back": "The premises (always), and any unboxed line that is not a show line. A crossed-off unboxed show line is also available.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "20:46"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:18"
+    }
+   ]
+  },
+  {
+   "id": "u4-c12",
+   "front": "Can you cite an open show line?",
+   "back": "No. It is something you hope to show; using it begs the question and is circular.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "20:46"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:18"
+    }
+   ]
+  },
+  {
+   "id": "u4-c13",
+   "front": "Can you use lines inside a closed box?",
+   "back": "No. They are in a sub-derivation under a different set of assumptions.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "05:55"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "26:33"
+    }
+   ]
+  },
+  {
+   "id": "u4-c14",
+   "front": "When is a derivation complete?",
+   "back": "Every show line is crossed off, and every line that is not a show line is boxed and properly justified.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:18"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-c15",
+   "front": "What do you do when a show line succeeds?",
+   "back": "Close it with a closing code, box all the lines that led to it, and cross off the show.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "16:39"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "17:16"
+    }
+   ]
+  },
+  {
+   "id": "u4-c16",
+   "front": "Which show line do you work in?",
+   "back": "The one presently open (the most recent).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "31:54"
+    }
+   ]
+  },
+  {
+   "id": "u4-c17",
+   "front": "Rule mp: pattern?",
+   "back": "From φ→ψ and φ conclude ψ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "02:13"
+    }
+   ]
+  },
+  {
+   "id": "u4-c18",
+   "front": "Rule mt: pattern?",
+   "back": "From φ→ψ and ∼ψ conclude ∼φ (the negation of the antecedent).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "02:45"
+    }
+   ]
+  },
+  {
+   "id": "u4-c19",
+   "front": "Rule dn: pattern?",
+   "back": "∼∼φ gives φ, and φ gives ∼∼φ. The two negations must be at the front of the line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "04:23"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "09:24"
+    }
+   ]
+  },
+  {
+   "id": "u4-c20",
+   "front": "Rule r (repetition): pattern?",
+   "back": "From φ conclude φ. If you know something you can say you know it. It is needed for bringing a line into a box.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "04:55"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "08:19"
+    }
+   ]
+  },
+  {
+   "id": "u4-c21",
+   "front": "Rule s (simplification): pattern?",
+   "back": "From φ∧ψ conclude φ, or conclude ψ. It eliminates ∧ (sl takes the left, sr the right).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "01:09"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "02:41"
+    }
+   ]
+  },
+  {
+   "id": "u4-c22",
+   "front": "Rule adj (adjunction): pattern?",
+   "back": "From φ and ψ conclude φ∧ψ (or ψ∧φ). It introduces ∧.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u4-c23",
+   "front": "Rule mtp: pattern?",
+   "back": "From φ∨ψ and ∼φ conclude ψ; from φ∨ψ and ∼ψ conclude φ. 'If not one, then the other.' It is the basic elimination rule for a disjunction; the lecturer says it is the only basic rule to use with one.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "02:18"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "08:17"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "03:45"
+    }
+   ]
+  },
+  {
+   "id": "u4-c24",
+   "front": "Rule add (addition): pattern?",
+   "back": "From φ conclude φ∨ψ, or ψ∨φ, for any ψ. You only need one part.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "02:50"
+    }
+   ]
+  },
+  {
+   "id": "u4-c25",
+   "front": "Rule bc: pattern?",
+   "back": "From φ↔ψ conclude φ→ψ, or conclude ψ→φ. It eliminates ↔. If unsure which, split it both ways.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "03:54"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "13:11"
+    }
+   ]
+  },
+  {
+   "id": "u4-c26",
+   "front": "Rule cb: pattern?",
+   "back": "From φ→ψ and ψ→φ conclude φ↔ψ (or flip the sides, ψ↔φ). It introduces ↔.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u4-c27",
+   "front": "What is the difference between elimination and introduction rules?",
+   "back": "Elimination rules remove the main connective to get at the parts (almost always automatic moves). Introduction rules build bigger sentences from parts (they reveal the proof structure).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "00:05"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "00:37"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "05:32"
+    }
+   ]
+  },
+  {
+   "id": "u4-c28",
+   "front": "What is the basic introduction rule for →?",
+   "back": "There is none among the basic rules. To get a conditional you write show φ→ψ and do a conditional derivation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "04:59"
+    }
+   ]
+  },
+  {
+   "id": "u4-c29",
+   "front": "How can negation be introduced?",
+   "back": "The lecturer says a single negation is introduced by an assume ID (an assumption step). Rule outputs can also begin with a negation: dn gives ∼∼φ and mt gives ∼φ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "04:59"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "05:32"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "02:45"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "04:23"
+    }
+   ]
+  },
+  {
+   "id": "u4-c30",
+   "front": "What does mt give from ∼S→R and ∼R?",
+   "back": "∼∼S, not S. mt gives the negation of the antecedent; use dn afterwards to get S.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "15:32"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "16:06"
+    }
+   ]
+  },
+  {
+   "id": "u4-c31",
+   "front": "Why can't you use mt on ∼(S∨P)→∼R with R?",
+   "back": "mt needs literally the negation of the consequent, ∼∼R. And even then it gives ∼∼(S∨P), not S∨P.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:07"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:43"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "08:15"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "08:48"
+    }
+   ]
+  },
+  {
+   "id": "u4-c32",
+   "front": "Why can't you use mp on Q∧(P→S) with P?",
+   "back": "mp and mt only operate on conditionals; the main connective here is ∧. Rules apply to whole lines by their main connective.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "06:34"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:07"
+    }
+   ]
+  },
+  {
+   "id": "u4-c33",
+   "front": "Why does dn fail on P↔∼∼Q?",
+   "back": "dn works only if the sentence starts with the two negations; the negations must be in front.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "09:24"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "09:59"
+    }
+   ]
+  },
+  {
+   "id": "u4-c34",
+   "front": "How do you use mtp on ∼P∨S with P?",
+   "back": "P is not literally the negation of ∼P. Double negate P to get ∼∼P, then mtp gives S.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "04:17"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "04:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-c35",
+   "front": "What are denying the antecedent and affirming the consequent?",
+   "back": "Invalid patterns, not rules: from φ→ψ and ∼φ conclude ∼ψ (denying the antecedent); from φ→ψ and ψ conclude φ (affirming the consequent).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "03:19"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "03:52"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "04:23"
+    }
+   ]
+  },
+  {
+   "id": "u4-c36",
+   "front": "What is show line breakdown?",
+   "back": "Find the main connective of the show line. If it is a conditional, assume CD (the antecedent) and show the consequent. If it is anything else, assume ID. Repeat for each new show line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "00:34"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "01:05"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "42:33"
+    }
+   ]
+  },
+  {
+   "id": "u4-c37",
+   "front": "When does show line breakdown end?",
+   "back": "When you reach the assume ID. If you did not get to an assume ID, you did not finish the breakdown.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "02:44"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "07:06"
+    }
+   ]
+  },
+  {
+   "id": "u4-c38",
+   "front": "A show line is Z∧∼(S∨T→Q). What do you assume?",
+   "back": "Assume ID at once. The main connective is ∧, not a conditional; do not go hunting for conditionals.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "06:01"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "06:35"
+    }
+   ]
+  },
+  {
+   "id": "u4-c39",
+   "front": "When do you use a direct derivation (dd)?",
+   "back": "When you can derive exactly the show line's sentence. Close with dd citing that line (dd can go on the same line as the sentence).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "16:39"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "22:56"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "26:17"
+    }
+   ]
+  },
+  {
+   "id": "u4-c40",
+   "front": "When do you use a conditional derivation (cd)?",
+   "back": "When the show line is a conditional φ→ψ. Assume φ (ass cd), show ψ, then close with cd citing the consequent line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "26:50"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "28:36"
+    },
+    {
+     "v": "Qbwm-p78q54",
+     "t": "07:32"
+    }
+   ]
+  },
+  {
+   "id": "u4-c41",
+   "front": "What does cd cite?",
+   "back": "The consequent line that you proved (the show-ψ line, or the line where ψ appeared if there was no show-ψ line).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "07:32"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "29:44"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "34:41"
+    }
+   ]
+  },
+  {
+   "id": "u4-c42",
+   "front": "What is indirect derivation (id)?",
+   "back": "Reductio ad absurdum: assume the opposite of the show line and derive a contradiction; then the assumption is false and the show line true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "35:51"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "36:24"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "37:31"
+    }
+   ]
+  },
+  {
+   "id": "u4-c43",
+   "front": "What do you assume for ID when the show line is ∼φ?",
+   "back": "You may peel the negation away and assume φ, instead of ∼∼φ.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "39:10"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "04:56"
+    }
+   ]
+  },
+  {
+   "id": "u4-c44",
+   "front": "What is a contradiction?",
+   "back": "Two lines φ and ∼φ, for any φ, however complicated. They need not involve the assume ID line, but both must be available under the current show; then they close it by id.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "40:49"
+    },
+    {
+     "v": "Ru-q3WycDro",
+     "t": "02:15"
+    }
+   ]
+  },
+  {
+   "id": "u4-c45",
+   "front": "What does id cite?",
+   "back": "The two contradictory lines, for example 5 6 id. They must be inside the box of the current show.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "38:05"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "41:23"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "14:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-c46",
+   "front": "What is the rule about closing lines and the current show?",
+   "back": "A line cited in dd, cd or id must fall under the current show. A non-premise line from outside must first be brought in with repeat.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "14:51"
+    },
+    {
+     "v": "93iVmELn4yY",
+     "t": "05:34"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "07:13"
+    }
+   ]
+  },
+  {
+   "id": "u4-c47",
+   "front": "When do you need repeat?",
+   "back": "Only when a line you created outside your current sub-derivation is used in a closing condition. Not for premises, and not for lines used only in a rule (such as cb).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "vAZRacu3RIA",
+     "t": "08:19"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "12:41"
+    }
+   ]
+  },
+  {
+   "id": "u4-c48",
+   "front": "What is a mixed derivation?",
+   "back": "Starting a derivation one way and finishing another (for example ass cd closed by id, or ass id closed by dd). The lecturer allows it when the closing condition of the closing you pick is met; an exercise may restrict it.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "41:58"
+    },
+    {
+     "v": "cAKT6inHKUg",
+     "t": "02:43"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "09:22"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "43:06"
+    }
+   ]
+  },
+  {
+   "id": "u4-c49",
+   "front": "Automatic moves: what do you do with ∧, ∨, → and ↔ lines?",
+   "back": "∧: simplify both sides. ∨: mtp if you have the negation of one side. →: mp with the antecedent, mt with the negated consequent. ↔: bc, split it both ways if unsure.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "02:08"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "03:14"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "03:45"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "13:11"
+    }
+   ]
+  },
+  {
+   "id": "u4-c50",
+   "front": "Proof structure: what do you show to get φ∧ψ, φ∨ψ, φ↔ψ?",
+   "back": "φ∧ψ: show both, then adj. φ∨ψ: show one side, then add. φ↔ψ: show φ→ψ and ψ→φ, then cb.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "06:05"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "06:39"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "07:13"
+    },
+    {
+     "v": "mW8BkxDLIhI",
+     "t": "01:05"
+    }
+   ]
+  },
+  {
+   "id": "u4-c51",
+   "front": "What is a contradiction generator?",
+   "back": "A line whose main connective is ∼ over a molecular sentence, e.g. ∼(P∧Q). Show the un-negated inside and you get a contradiction to close an id. ∼P alone is not one.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "00:33"
+    },
+    {
+     "v": "Ru-q3WycDro",
+     "t": "01:07"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "19:50"
+    }
+   ]
+  },
+  {
+   "id": "u4-c52",
+   "front": "Skill 5 (show something nice): what do you show?",
+   "back": "For a conditional you have not eliminated, show its antecedent (for mp) or the negation of its consequent (for mt). For a disjunction, show the negation of one side (for mtp).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "8h2bL2RKcqI",
+     "t": "06:01"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "21:27"
+    }
+   ]
+  },
+  {
+   "id": "u4-c53",
+   "front": "Why not show ∼∼X?",
+   "back": "It is awkward: show X and add the two negations afterwards with dn.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "8h2bL2RKcqI",
+     "t": "02:12"
+    },
+    {
+     "v": "8h2bL2RKcqI",
+     "t": "05:25"
+    },
+    {
+     "v": "Y1I_O48XGdM",
+     "t": "05:35"
+    }
+   ]
+  },
+  {
+   "id": "u4-c54",
+   "front": "What are the five skills?",
+   "back": "1 show line breakdown; 2 automatic moves; 3 proof structure; 4 contradiction generators; 5 show something nice. The first two must be mastered first; the last three are interchangeable.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "33:15"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "u4-c55",
+   "front": "What is a theorem?",
+   "back": "A tautology shown valid by a zero-premise derivation. A useful theorem can be used in any derivation, like a new rule.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "18:42"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "19:17"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "00:05"
+    }
+   ]
+  },
+  {
+   "id": "u4-c56",
+   "front": "How do you prove a theorem that is a biconditional?",
+   "back": "Show each direction (each a conditional), then join them with cb. One direction is usually much easier; if stuck on one, work on the other.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "22:33"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "32:41"
+    },
+    {
+     "v": "cAKT6inHKUg",
+     "t": "08:21"
+    }
+   ]
+  },
+  {
+   "id": "u4-c57",
+   "front": "What are the five derived rules?",
+   "back": "nc (negation of conditional), nb (negation of biconditional), dm (De Morgan's law), sc (separation of cases) and cdj (conditional as disjunction). nc, nb, dm are 'negation-of' rules; sc and cdj are situational.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "00:38"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "01:10"
+    }
+   ]
+  },
+  {
+   "id": "u4-c58",
+   "front": "When may you use the derived rules?",
+   "back": "Only in all-rules derivations. Basic-rules derivations allow the ten basic rules and none of the derived rules.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "00:00"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "01:06"
+    },
+    {
+     "v": "GwdkzuCLgjo",
+     "t": "00:02"
+    }
+   ]
+  },
+  {
+   "id": "u4-c59",
+   "front": "Rule nc: pattern?",
+   "back": "From ∼(φ→ψ) conclude φ∧∼ψ: affirm the antecedent and deny the consequent (the other direction is also a form but is not as helpful).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "02:15"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "03:20"
+    }
+   ]
+  },
+  {
+   "id": "u4-c60",
+   "front": "Rule nb: pattern?",
+   "back": "From ∼(φ↔ψ) conclude φ↔∼ψ. The negation goes on the right side; by convention, with no exceptions.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "03:20"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "03:52"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u4-c61",
+   "front": "Rule dm: pattern and memory aid?",
+   "back": "∼(φ∨ψ) gives ∼φ∧∼ψ, and ∼(φ∧ψ) gives ∼φ∨∼ψ. Distribute the negation and flip the main connective. The output is literal: ∼(∼W∨T) gives ∼∼W∧∼T.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "04:26"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "05:32"
+    },
+    {
+     "v": "Y1I_O48XGdM",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u4-c62",
+   "front": "Rule sc: forms?",
+   "back": "Form 1: φ∨ψ, φ→χ, ψ→χ give χ. Form 2: φ→χ, ∼φ→χ give χ. Three premises in form 1, so three citations.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "11:41"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "12:14"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "12:46"
+    }
+   ]
+  },
+  {
+   "id": "u4-c63",
+   "front": "Rule cdj: forms?",
+   "back": "Moves between a conditional and a disjunction: φ→ψ and ∼φ∨ψ; φ∨ψ and ∼φ→ψ (both directions). 'If not one then the other' is equivalent to 'or'.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "13:20"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "13:53"
+    }
+   ]
+  },
+  {
+   "id": "u4-c64",
+   "front": "How do you start an all-rules derivation (brute force)?",
+   "back": "You may assume ID right away, then apply nc, nb or dm to a negation where the formula matches and continue with the basic rules and useful show lines, looking for a contradiction. If stuck, show an antecedent, a negated consequent or the negation of one side of a disjunction.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "06:40"
+    },
+    {
+     "v": "GwdkzuCLgjo",
+     "t": "10:38"
+    },
+    {
+     "v": "k0fK1nfJ3Sk",
+     "t": "00:35"
+    }
+   ]
+  },
+  {
+   "id": "u4-c65",
+   "front": "How do you read 5 pr2 mt dn?",
+   "back": "From line 5 and premise 2 apply mt, then double negate the result.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "24:35"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "09:27"
+    }
+   ]
+  },
+  {
+   "id": "u4-c66",
+   "front": "How do you read 6 s 9 mp?",
+   "back": "Simplify line 6, then mp that result with line 9.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "k0fK1nfJ3Sk",
+     "t": "05:06"
+    }
+   ]
+  },
+  {
+   "id": "u4-c67",
+   "front": "What does 8 add dd mean?",
+   "back": "Add to line 8 to get the sentence, and the same line closes the show by dd (no separate dd line needed).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "22:56"
+    },
+    {
+     "v": "Qbwm-p78q54",
+     "t": "05:22"
+    }
+   ]
+  },
+  {
+   "id": "u4-c68",
+   "front": "In Logic 2010, how do you write a premise citation?",
+   "back": "Pr1 or pr1 on screen (for example 5 pr1 mt). The lecturer warns that a premise citation with a space in it does not work (the program says it contains something weird).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "04:55"
+    },
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "05:29"
+    }
+   ]
+  },
+  {
+   "id": "u4-c69",
+   "front": "In Logic 2010, how do you update an existing line?",
+   "back": "In the demo, to update a line he had already entered, the lecturer presses Shift+Enter; Enter alone did nothing. It can black out the last line's sentence; he says not to worry, on a test you can do it either way.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "06:07"
+    }
+   ]
+  },
+  {
+   "id": "u4-c70",
+   "front": "In Logic 2010, what does right-clicking the annotation box do?",
+   "back": "It lists the codes the program recognizes for the question (premise, conditional derivation, indirect derivation, direct derivation, assume CD, assume ID, repeat, modus ponens, modus tollens, double negate, and others); show conclusion and show consequent also appear as options.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "03:48"
+    },
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "04:22"
+    }
+   ]
+  },
+  {
+   "id": "u4-c71",
+   "front": "In Logic 2010, what happens if you close with a line outside the box?",
+   "back": "The program refuses: closing conditions must be in the box. Repeat the line first, then close.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "HDmCo9bbWpA",
+     "t": "08:52"
+    }
+   ]
+  },
+  {
+   "id": "u4-c72",
+   "front": "The textbook's extra dm forms?",
+   "back": "Besides the two lecture forms, the textbook allows the reverse of each, and φ∧ψ ⇔ ∼(∼φ∨∼ψ), φ∨ψ ⇔ ∼(∼φ∧∼ψ).",
+   "source": "textbook",
+   "certainty": "clear",
+   "cite": [
+    {
+     "b": "ch2 §8"
+    }
+   ]
+  },
+  {
+   "id": "u4-c73",
+   "front": "The textbook's rule for where the assumption goes?",
+   "back": "The assumption (ass cd or ass id) is the line immediately following its show line.",
+   "source": "textbook",
+   "certainty": "clear",
+   "cite": [
+    {
+     "b": "ch2 §9"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "u4-q1",
+   "type": "mc",
+   "prompt": "What does a completed derivation show?",
+   "options": [
+    "That the premises are true",
+    "That the conclusion is true whatever the premises are",
+    "That from the truth of the premises the conclusion follows, so the argument is valid",
+    "That the premises are consistent with each other"
+   ],
+   "answer": 2,
+   "explain": "The premises are assumed true, and the derivation shows that from their truth the conclusion follows, which means the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "26:17"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "18:42"
+    }
+   ]
+  },
+  {
+   "id": "u4-q2",
+   "type": "tf",
+   "prompt": "A derivation is complete only if every show line is crossed off, and every line that is not a show line is boxed and properly justified.",
+   "answer": true,
+   "explain": "These are the conditions on the completeness slide: every Show line is crossed off, and every line that is not a Show line is boxed off and properly justified. The slide exempts Show lines from the justification requirement.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:18"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "21:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-q3",
+   "type": "mc",
+   "prompt": "A stretch of a derivation has show lines on lines 10, 12 and 14 (none crossed off) and assumptions on lines 11, 13 and 15. Which of lines 10 to 15 are available at this point?",
+   "options": [
+    "Lines 10, 12 and 14",
+    "Lines 11, 13 and 15",
+    "None of lines 10 to 15",
+    "Every line from 10 to 15"
+   ],
+   "answer": 1,
+   "explain": "Unboxed lines that are not show lines are available: lines 11, 13 and 15. Lines 10, 12 and 14 carry an uncrossed show, so they are not available. The premises, if there are any, are always available as well.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "02:48"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "20:46"
+    }
+   ]
+  },
+  {
+   "id": "u4-q4",
+   "type": "tf",
+   "prompt": "Once a sub-derivation has been closed and boxed, the outer derivation may still cite the lines inside the box.",
+   "answer": false,
+   "explain": "Lines inside a closed box are in a sub-derivation under a different set of assumptions, so they can no longer be used.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "05:55"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "26:33"
+    }
+   ]
+  },
+  {
+   "id": "u4-q5",
+   "type": "mc",
+   "prompt": "Which rule gives ∼P from P→Q and ∼Q?",
+   "options": [
+    "mp",
+    "mt",
+    "dn",
+    "mtp"
+   ],
+   "answer": 1,
+   "explain": "mt: from a conditional and the negation of its consequent, conclude the negation of its antecedent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "02:45"
+    }
+   ]
+  },
+  {
+   "id": "u4-q6",
+   "type": "mc",
+   "prompt": "From Q→∼R and ∼∼R, which line follows by mt?",
+   "options": [
+    "∼Q",
+    "Q",
+    "∼R",
+    "∼∼Q"
+   ],
+   "answer": 0,
+   "explain": "The consequent is ∼R, and ∼∼R is its negation. mt gives the negation of the antecedent: ∼Q.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:43"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "08:15"
+    }
+   ]
+  },
+  {
+   "id": "u4-q7",
+   "type": "tf",
+   "prompt": "From P→∼R and R, mt gives ∼P.",
+   "answer": false,
+   "explain": "mt needs literally the negation of the consequent. The consequent is ∼R, so you need ∼∼R, not R.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:07"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:43"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "08:15"
+    }
+   ]
+  },
+  {
+   "id": "u4-q8",
+   "type": "tf",
+   "prompt": "From (P∨∼R)→(Q∧∼(P→S)) and P∨∼R, mp gives Q∧∼(P→S).",
+   "answer": true,
+   "explain": "A conditional and its antecedent give the consequent by mp, however complicated they are. The lecturer calls this a clean instance of mp.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "06:00"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "06:34"
+    }
+   ]
+  },
+  {
+   "id": "u4-q9",
+   "type": "tf",
+   "prompt": "From Q∧(P→S) and P, mp gives S.",
+   "answer": false,
+   "explain": "mp and mt only operate on conditionals. The main connective of the first line is ∧, so the rule does not apply to it (you would have to simplify first).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "06:34"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "07:07"
+    }
+   ]
+  },
+  {
+   "id": "u4-q10",
+   "type": "tf",
+   "prompt": "From P→Q and ∼P you may conclude ∼Q.",
+   "answer": false,
+   "explain": "That is denying the antecedent, an invalid pattern, not a rule. Neither mp nor mt applies.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "03:19"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "03:52"
+    }
+   ]
+  },
+  {
+   "id": "u4-q11",
+   "type": "tf",
+   "prompt": "From P↔∼∼Q, dn gives P↔Q.",
+   "answer": false,
+   "explain": "dn works only if the sentence starts with the two negations: the negations must be in front. Here they are inside the biconditional (the lecturer's example).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "09:24"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "09:59"
+    }
+   ]
+  },
+  {
+   "id": "u4-q12",
+   "type": "mc",
+   "prompt": "Which rule gives S∧T from S and T?",
+   "options": [
+    "s (simplification)",
+    "add (addition)",
+    "mtp",
+    "adj (adjunction)"
+   ],
+   "answer": 3,
+   "explain": "adj (adjunction) is the introduction rule for ∧: from φ and ψ conclude φ∧ψ.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u4-q13",
+   "type": "mc",
+   "prompt": "From P∨Q and ∼P, which line follows by mtp?",
+   "options": [
+    "P",
+    "∼Q",
+    "Q",
+    "P∧Q"
+   ],
+   "answer": 2,
+   "explain": "mtp: if you have a disjunction and the negation of one side, you conclude the other side.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "02:18"
+    }
+   ]
+  },
+  {
+   "id": "u4-q14",
+   "type": "tf",
+   "prompt": "From ∼P∨S and P, mtp gives S.",
+   "answer": false,
+   "explain": "mtp needs literally the negation of one side. P is not the negation of ∼P; you must double negate P to get ∼∼P first, and then mtp gives S.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "04:17"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "04:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-q15",
+   "type": "mc",
+   "prompt": "From P↔Q, which line follows by bc?",
+   "options": [
+    "Q→P",
+    "P∧Q",
+    "P∨Q",
+    "∼Q"
+   ],
+   "answer": 0,
+   "explain": "bc eliminates the biconditional and gives either direction of the conditional: P→Q or Q→P.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "03:54"
+    }
+   ]
+  },
+  {
+   "id": "u4-q16",
+   "type": "tf",
+   "prompt": "There is a basic rule for introducing a conditional.",
+   "answer": false,
+   "explain": "Among the basic rules there is no introduction rule for the conditional. When you want a conditional you write show φ→ψ and do a conditional derivation. (The derived rule cdj, which moves between a conditional and a disjunction, comes later.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "04:59"
+    }
+   ]
+  },
+  {
+   "id": "u4-q17",
+   "type": "mc",
+   "prompt": "The show line is Z∧∼(S∨T→Q). What does show line breakdown tell you to do first?",
+   "options": [
+    "Assume CD with Z",
+    "Assume CD with S∨T",
+    "Assume ID",
+    "Assume CD with ∼(S∨T→Q)"
+   ],
+   "answer": 2,
+   "explain": "Find the main connective: it is ∧, not a conditional. So you assume ID straight away; do not go hunting for the conditional inside.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "06:01"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "06:35"
+    }
+   ]
+  },
+  {
+   "id": "u4-q18",
+   "type": "mc",
+   "prompt": "The show line is (P∧Q)→(R∨S). What does show line breakdown tell you to do?",
+   "options": [
+    "Assume P∧Q for CD and write show R∨S",
+    "Assume the negation of the whole show line for ID",
+    "Assume R∨S for CD and write show P∧Q",
+    "Write show P∧Q and show R∨S and use adj"
+   ],
+   "answer": 0,
+   "explain": "The main connective is the middle →, so assume the antecedent P∧Q (ass cd) and show the consequent R∨S.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "00:34"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "01:05"
+    }
+   ]
+  },
+  {
+   "id": "u4-q19",
+   "type": "tf",
+   "prompt": "When the show line is ∼P, you may assume P (instead of ∼∼P) for the indirect derivation.",
+   "answer": true,
+   "explain": "The lecturer's shortcut: for an assume ID you can either add a negation or peel one away.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "39:10"
+    },
+    {
+     "v": "JTTxkwK_mLk",
+     "t": "04:56"
+    }
+   ]
+  },
+  {
+   "id": "u4-q20",
+   "type": "mc",
+   "prompt": "A conditional derivation shows P→Q: the assumption on the next line is P, and later a line containing Q is derived. What does the closing code cd cite?",
+   "options": [
+    "The line with the assumption P",
+    "The line containing the consequent Q that you proved",
+    "The premise that has the conditional",
+    "The first show line"
+   ],
+   "answer": 1,
+   "explain": "The conditional derivation is closed by citing the consequent line you proved, here the line containing Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Qbwm-p78q54",
+     "t": "07:32"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "29:44"
+    }
+   ]
+  },
+  {
+   "id": "u4-q21",
+   "type": "mc",
+   "prompt": "Your show line is P↔Q. What does proof structure suggest?",
+   "options": [
+    "Show P and show Q, then use adj",
+    "Show just one of P→Q or Q→P and use bc",
+    "Show P∨Q, then use add",
+    "Show P→Q and show Q→P, then use cb"
+   ],
+   "answer": 3,
+   "explain": "To build a biconditional, show it in both directions (each a conditional) and then use cb on the two conditionals.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "07:13"
+    },
+    {
+     "v": "mW8BkxDLIhI",
+     "t": "03:54"
+    }
+   ]
+  },
+  {
+   "id": "u4-q22",
+   "type": "mc",
+   "prompt": "Which way of proving a disjunction φ∨ψ does proof structure suggest?",
+   "options": [
+    "Show one disjunct and use add",
+    "Show both disjuncts and use adj",
+    "Show the negation of each disjunct",
+    "Use cb on the two disjuncts"
+   ],
+   "answer": 0,
+   "explain": "You only need one side. Show one disjunct, then build the disjunction with add.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "06:39"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "09:21"
+    }
+   ]
+  },
+  {
+   "id": "u4-q23",
+   "type": "mc",
+   "prompt": "Which of these lines is a contradiction generator?",
+   "options": [
+    "∼(P∧Q)",
+    "∼P",
+    "P∧∼Q",
+    "P→Q"
+   ],
+   "answer": 0,
+   "explain": "A contradiction generator is a negation of a molecular sentence. ∼(P∧Q) qualifies; ∼P does not, since P is atomic.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "00:33"
+    },
+    {
+     "v": "Ru-q3WycDro",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u4-q24",
+   "type": "tf",
+   "prompt": "To close an indirect derivation, the contradiction must involve the line you assumed for id.",
+   "answer": false,
+   "explain": "Two contradictory formulas that are available under the current show are enough; they need not include the assume ID line. The lecturer says it is rarely with that line.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "02:15"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "40:49"
+    }
+   ]
+  },
+  {
+   "id": "u4-q25",
+   "type": "tf",
+   "prompt": "A derivation may open with an ass cd and be closed with id.",
+   "answer": true,
+   "explain": "Mixed derivations are allowed: start one way and finish another. Once two contradictory lines are available under the current show, they close it by id.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "cAKT6inHKUg",
+     "t": "02:43"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "09:22"
+    },
+    {
+     "v": "6OoV1YyMP-Y",
+     "t": "41:58"
+    }
+   ]
+  },
+  {
+   "id": "u4-q26",
+   "type": "tf",
+   "prompt": "Line 8 lies above your current show line (line 9). It contradicts line 17, which is under show 9. You can close show 9 with '8 id' without any further step.",
+   "answer": false,
+   "explain": "A closing line must fall under the current show. Line 8 is not under show 9, so you first bring it in with repeat (8 r) and then close.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "93iVmELn4yY",
+     "t": "05:34"
+    },
+    {
+     "v": "93iVmELn4yY",
+     "t": "06:06"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "14:51"
+    }
+   ]
+  },
+  {
+   "id": "u4-q27",
+   "type": "tf",
+   "prompt": "A line that you only use inside a rule on a line (for example line 5 in '12 5 cb dd') must first be repeated into the box.",
+   "answer": false,
+   "explain": "Repeat is needed only when an outside line is cited in the closing condition itself. A line used in a rule is not.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "vAZRacu3RIA",
+     "t": "12:41"
+    },
+    {
+     "v": "vAZRacu3RIA",
+     "t": "08:19"
+    }
+   ]
+  },
+  {
+   "id": "u4-q28",
+   "type": "mc",
+   "prompt": "You are stuck, and have a conditional line that you have not eliminated. What does 'show something nice' suggest?",
+   "options": [
+    "Show its consequent",
+    "Show its antecedent or the negation of its consequent",
+    "Show the negation of the whole conditional",
+    "Assume CD again"
+   ],
+   "answer": 1,
+   "explain": "For a conditional you can show its antecedent (so you can use mp) or the negation of its consequent (so you can use mt).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "8h2bL2RKcqI",
+     "t": "06:01"
+    },
+    {
+     "v": "8h2bL2RKcqI",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u4-q29",
+   "type": "tf",
+   "prompt": "In a derivation that allows only the ten basic rules, you may use nc, nb and dm.",
+   "answer": false,
+   "explain": "The derived rules (nc, nb, dm, sc, cdj) are only for all-rules derivations; basic-rules derivations use none of them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ru-q3WycDro",
+     "t": "00:00"
+    },
+    {
+     "v": "UvNOZhH0p2Q",
+     "t": "01:06"
+    }
+   ]
+  },
+  {
+   "id": "u4-q30",
+   "type": "mc",
+   "prompt": "From ∼(∼P∨Q), which line does dm give?",
+   "options": [
+    "∼∼P∧∼Q",
+    "P∧∼Q",
+    "∼P∧∼Q",
+    "∼∼P∨∼Q"
+   ],
+   "answer": 0,
+   "explain": "dm distributes the negation and flips the connective, and the output is literal: ∼∼P∧∼Q. It does not drop the double negation.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "05:32"
+    },
+    {
+     "v": "Y1I_O48XGdM",
+     "t": "01:38"
+    }
+   ]
+  },
+  {
+   "id": "u4-q31",
+   "type": "mc",
+   "prompt": "From ∼(P→Q), which line does nc give?",
+   "options": [
+    "∼P∧Q",
+    "∼P∨Q",
+    "P∧∼Q",
+    "P→∼Q"
+   ],
+   "answer": 2,
+   "explain": "nc: affirm the antecedent and deny the consequent, P∧∼Q.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "02:15"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "02:48"
+    }
+   ]
+  },
+  {
+   "id": "u4-q32",
+   "type": "mc",
+   "prompt": "From ∼(P↔Q), which line does nb give?",
+   "options": [
+    "∼P↔∼Q",
+    "P∧∼Q",
+    "∼P∨∼Q",
+    "P↔∼Q"
+   ],
+   "answer": 3,
+   "explain": "nb puts the negation on the right side of the biconditional: P↔∼Q.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "03:20"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u4-q33",
+   "type": "tf",
+   "prompt": "From P∨Q, P→R and Q→R, sc gives R.",
+   "answer": true,
+   "explain": "This is the first form of separation of cases: a disjunction and a conditional from each disjunct to the same place.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "12:14"
+    }
+   ]
+  },
+  {
+   "id": "u4-q34",
+   "type": "tf",
+   "prompt": "From ∼P∨Q, cdj gives P→Q.",
+   "answer": true,
+   "explain": "cdj moves between a disjunction with a negated left side and a conditional: ∼φ∨ψ gives φ→ψ.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "13:53"
+    },
+    {
+     "v": "00HLGCZdYiQ",
+     "t": "15:38"
+    }
+   ]
+  },
+  {
+   "id": "u4-q35",
+   "type": "tf",
+   "prompt": "A theorem is a tautology that can be shown valid by a derivation with no premises.",
+   "answer": true,
+   "explain": "The lecturer defines a theorem as a tautology shown valid using a zero-premise proof.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "BlngZYYyD08",
+     "t": "18:42"
+    },
+    {
+     "v": "BlngZYYyD08",
+     "t": "19:17"
+    }
+   ]
+  }
+ ],
+ "drills": []
+}

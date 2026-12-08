@@ -1,0 +1,2785 @@
+{
+ "unit": 1,
+ "title": "Arguments",
+ "sections": [
+  {
+   "id": "u1-s1",
+   "heading": "What logic studies",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Fundamentally, logic is a study of arguments. We use it whenever we try to convince someone of a point; the lecturer says this does not mean two people yelling at each other.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "00:03"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In the technical sense, logic is an abstract study of arguments. The course is not interested in techniques of persuasion such as rhetoric. It is interested in the logical, technical apparatus that makes arguments work.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "00:03"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The course is called modern symbolic logic. The lecturer says it is essentially 12 weeks of studying validity, and that validity is the core concept to take away from Unit 1.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "00:03"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "21:11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s2",
+   "heading": "Statements and non-statements",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The course looks at clean arguments made up only of statements. A statement is a particular kind of sentence: one that has a truth value, so it is either true or false. Examples from the lecture: \"it's raining outside\" and \"I like cheesecake\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "00:36"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A non-statement is a sentence with no truth value at all. Three kinds are named:",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "01:08"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Any question.",
+      "Any command, such as \"clean your room\" or \"go away\".",
+      "Random expressions used for rhetorical purposes, such as \"woo\" or \"yay\"."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "01:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Non-statements are ignored in a technical logic course because they do not add any genuine content to an argument. They may add rhetorical persuasiveness, but that is not what the course is interested in.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "01:42"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s3",
+   "heading": "Arguments and deductive reasoning",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Broadly speaking, an argument is a collection of statements. A set of them, the premises, are meant to support the conclusion. An argument has a goal: for you, or anyone, to be convinced that the conclusion follows from the premises.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "01:42"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "What \"follows from the premises\" means depends; there are many ways to understand it, and the course will make it precise. In the lecture's rain example, the conclusion is marked off by the word \"therefore\". In the lecture 2 examples the conclusion is introduced by \"thus\" or \"therefore\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:15"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "04:23"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "01:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This course focuses on deductive arguments, which the lecturer calls the gold standard because of their certainty: the conclusion of a good deductive argument is certain, meaning it necessarily follows from the premises.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:15"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide puts it in one line: deductive arguments are certain; inductive and abductive arguments are fallible.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Inductive reasoning and abductive reasoning are other types of reasoning. The lecturer says abductive reasoning is the style seen all the time in science and in everyday life. They are not covered in this course; for them you would have to take another course.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "02:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Good\" is too vague a word for assessing arguments, since a good poem and a good piece of art are judged by different standards. So logic uses two senses of goodness for deductive arguments: validity and soundness. The focus is validity.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "03:19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s4",
+   "heading": "Validity and invalidity",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Definition: a deductive argument is valid if and only if whenever the premises are true the conclusion must be true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "03:52"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Equivalent phrasing: it is impossible for the premises to be true and for the conclusion to be false at the same time. The lecturer says the two conditions are perfectly equivalent. He says not to memorize the definition at once; you learn it by looking at many examples.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "03:52"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "04:23"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A valid argument preserves truth: if the premises are true, it passes that truth down to the conclusion.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Invalidity: an argument is invalid if it is not valid. This means it is possible for the premises to be true and the conclusion to be false at the same time.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "11:00"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "00:03"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The test for validity is always the same. Make the premises true (force them to be true). Then ask whether the conclusion can be false. If yes (this true-false combination can occur), the argument is invalid. If the true-false combination cannot occur, the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:46"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "00:36"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A tip from the lecturer: it is often easier to test for invalidity, which is what you do when you look for counterexamples. Testing for invalidity is the exact same thing as testing for validity: if you know the definition of validity, you always know how to test arguments.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "11:00"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "11:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Invalidity only comes in one case: true premises and a false conclusion. If an argument is not invalid, it is valid by default.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "13:03"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s5",
+   "heading": "Counterexamples: the rain and sidewalk arguments",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A counterexample to an argument is a possible situation in which the premises are true and the conclusion is false. Finding one shows the argument is invalid. The key rule is that a counterexample must keep all the premises true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "04:56"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "06:04"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:15"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? Premise 1: If it's raining then the sidewalk is wet. Premise 2: It's raining. Conclusion: Therefore the sidewalk is wet.",
+     "steps": [
+      "Ask whether it is possible for the premises to be true and the conclusion false.",
+      "The natural objection is a store with an awning: it rains but the sidewalk stays dry.",
+      "That does not work. Premise 1 says that if it rains the sidewalk is wet, so imagining something that stops the sidewalk getting wet makes premise 1 false.",
+      "With both premises true, the sidewalk must be wet. No counterexample exists."
+     ],
+     "answer": "Valid. The awning is not a counterexample because it makes a premise false.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "04:23"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "04:56"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "05:29"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "06:04"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "06:37"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? Premise 1: If it's raining then the sidewalk is wet. Premise 2: It's not raining. Conclusion: Therefore the sidewalk is not wet.",
+     "steps": [
+      "Ask whether the premises can be true while the conclusion is false.",
+      "Suppose it is not raining and someone washes their sidewalk, so the sidewalk is wet.",
+      "Premise 1 is still true (if it rains the sidewalk gets wet) and premise 2 is still true (it is not raining), but the conclusion is false."
+     ],
+     "answer": "Invalid. Washing the sidewalk while it is not raining is a legitimate counterexample because it leaves every premise true. (The verdict is spoken at 07:44; the slide shows the argument with \"Valid or Invalid?\" and no marked answer.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "07:11"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "07:44"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The difference between the two counterexample attempts is whether the premises stay true. The washing example makes no premise false; the awning example makes at least one premise false, and you cannot do that.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:15"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:46"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s6",
+   "heading": "Validity is about form, not actual truth",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Validity is about the form or structure of an argument, not its content. It is the structure that passes truth forward to the conclusion. So validity is not about actual truth; it is about possible truth.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:46"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "09:21"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "09:55"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "09:49"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An argument can be valid whether or not its premises are actually true. You do not check whether the premises are true in real life; you suppose them true, \"in some sort of possible world or in your mind\", and ask whether the conclusion could be false. The lecturer calls this almost a game of make-believe. If the premises cannot all be true together, there is no possible situation with true premises and a false conclusion, so the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "10:28"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:08"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:15"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? If unicorns roam UofT campus, then I will give you all 100%. Unicorns do roam the campus, so you'll all get perfect!",
+     "steps": [
+      "Compare it with the first rain argument: if (something), then (something else); (the first something); therefore (the something else).",
+      "It has the exact same form, so it is valid, whether or not the premises are actually true."
+     ],
+     "answer": "Valid. Validity does not require actually true premises. (The verdict is spoken at 10:28; the slide shows the unicorn argument without a marked answer.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "09:55"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "10:28"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Because only form matters, a good way to judge validity is to abstract the weird content away and replace statements with placeholders such as \"circle\" and \"square\". After Unit 1 the course looks at arguments purely in their abstract logical form, so that real-world meaning does not get in the way.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "11:32"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "12:04"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "12:36"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? This bettlewind is nuzzling green or time. It is not nuzzling time. Therefore it is nuzzling green.",
+     "steps": [
+      "Replace the content with placeholders, as the slide does: circle or square; not square; therefore circle.",
+      "If circle or square must be right, and square is not true, then circle is true.",
+      "Parallel: I want fries or salad; I don't want salad today; so I want fries. It follows immediately."
+     ],
+     "answer": "Valid. Only the form matters, so it does not matter what the nonsense words mean.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "09:21"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "09:55"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "11:32"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "12:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s7",
+   "heading": "Inclusive or, exclusive or, and \"either\"",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Exclusive or says you can be A or B but not both (fries or salad but not both, at a restaurant). Inclusive or means both is possible.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "02:12"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "02:45"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Logic settles the question: in logic, or is always inclusive. Nothing about the word or rules out both sides being true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "03:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide draws two Venn diagrams of overlapping circles. For exclusive or the overlap is left out (A or B but not both); for inclusive or the overlap is filled in like the rest. The slide's summary: in logic, \"or\" is always inclusive.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "02:45"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "03:49"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer's reason: logic is built from natural-language understanding, and he claims we naturally look at or in the inclusive sense. When or seems exclusive (Toronto or Montreal, here or not here), the exclusivity comes from the nature of the things on either side of the or, not from the word itself. Inclusive or does not say both must be true; it only does not rule it out.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "03:49"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "04:21"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "04:53"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "05:27"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "06:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The word \"either\" is, in the lecturer's words, totally useless: it does not serve any function, so it can be ignored. Adding or removing it does not change whether Toronto or Montreal seems exclusive.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "06:32"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "07:05"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "07:37"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? Premise 1: Either you're good at math or you're good at philosophy. Premise 2: I'm good at philosophy. Conclusion: Thus, I'm not good at math.",
+     "steps": [
+      "Many people think it is valid, as if being good at philosophy ruled out math.",
+      "Make the premises true and ask whether the conclusion can be false.",
+      "The lecturer's counterexample is a person who is good at both math and philosophy (he says almost every philosopher is, including himself); he argues that the premises can then be true while the conclusion is false.",
+      "The or is inclusive and \"either\" does nothing, so being good at philosophy does not rule anything out about math."
+     ],
+     "answer": "Invalid. Similarly, getting salad does not mean you did or did not get fries. (The slide's first premise says \"you're\" and the other lines say \"I'm\"; the app note below reads it literally.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "00:36"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "01:08"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "01:40"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "02:12"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "06:00"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "06:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note on \"you\" and \"I\" in this example: read literally, the first premise is about you and the other two lines are about me, so one person being good at both is not by itself the whole counterexample. Let P = you are good at math, Q = you are good at philosophy, R = I am good at philosophy, S = I am good at math, and take P true, Q false, R true, S true. Then P ∨ Q is true, R is true and ∼S is false (checked with the app's evaluator). If one person is meant throughout, that person is good at both. The argument is invalid on either reading.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "01:08"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "01:40"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s8",
+   "heading": "Non-sequiturs",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A non-sequitur is an argument whose premises have absolutely nothing to do with the conclusion. The lecturer calls it the argument of the internet.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "08:45"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? Premises: Today is a day. You are alive. Conclusion: Therefore my name is Alex.",
+     "steps": [
+      "The lecturer's name really is Alex, so the conclusion is actually true.",
+      "But the truth of the premises does not bear on the truth of the conclusion. It could be that today is a day and you are alive and his name is not Alex."
+     ],
+     "answer": "Invalid. A true conclusion does not make an argument valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "08:12"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "08:45"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In the lecturer's cartoon example, a speaker says to him \"my hand is a dolphin; your argument is invalid\". Her premise and her conclusion are both true, yet her argument is invalid: they are only coincidentally true at the same time. What matters is whether the truth of the premises bears on the truth of the conclusion, not whether everything happens to be true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "09:17"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "09:49"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Being a non-sequitur does not settle the question. Apply the validity test. Some non-sequiturs are invalid (above) and some are valid (see the tricky arguments below).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "08:45"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "11:58"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecturer notes that English statements raise possible-world questions (is his name Alex in the possible worlds we are considering?), which is a reason to move quickly to abstract form.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "09:17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s9",
+   "heading": "Tautologies and contradictions",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Term",
+      "Meaning (lecturer's wording)",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Tautology",
+       "A sentence that is always true; it can never be false (this definition is on the slide)",
+       "On the slide: it is raining or not raining; it is blah or not blah. Spoken only: a triangle has three angles (the lecturer calls it a better example, since triangle means three angles)"
+      ],
+      [
+       "Contradiction",
+       "A sentence that is always false (spoken; the slide's Contradiction column is empty)",
+       "Spoken only: it is raining and not raining; it is blah and not blah"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "10:21"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "10:53"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "11:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: \"a triangle has three angles\" is true by the meaning of the word, which is how the lecturer uses \"tautology\" in this broad Unit 1 discussion. It is not a tautology in the Unit 2 truth-table sense: as a single sentence letter it would be true on some assignments and false on others. A tautology by sentential form, true on every assignment, is \"it is raining or not raining\", of the form P ∨ ∼P.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "10:53"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "There are sentences in between, which are sometimes true and sometimes false, such as \"it's raining\". The lecturer gives no name for them here.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "19:32"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s10",
+   "heading": "Tricky valid arguments",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Four kinds of argument look bad but are valid, because the combination of true premises and a false conclusion can never occur. For the first three the lecturer says: it is not invalid, and if it is not invalid it is valid. The fourth is valid just by looking at the argument.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "12:31"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "13:03"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:15"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? I like cheese. Therefore I'm either tired or not tired.",
+     "steps": [
+      "It is a non-sequitur: liking cheese has nothing to do with being tired.",
+      "Force the premise true. Can the conclusion be false?",
+      "The conclusion is of the form 'tired or not tired', a tautology, which is always true.",
+      "So it is possible for the premise to be true, but impossible for the conclusion to be false. The true-false combination never occurs.",
+      "(The lecturer says to ignore 'either': or is inclusive.)"
+     ],
+     "answer": "Valid. If the conclusion is a tautology, the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "11:26"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "11:58"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "12:31"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? I love all logic but I don't love deductive reasoning. Therefore the moon is made of green cheese.",
+     "steps": [
+      "The conclusion can be false, which is the first thing the test needs.",
+      "But the premise is a contradiction: deductive reasoning is part of logic, so you cannot love all logic and not love a part of it.",
+      "A contradiction can never be true, so the premise can never be true. We never get true premise with false conclusion."
+     ],
+     "answer": "Valid. If a premise is a contradiction, the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "13:03"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "13:35"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide abstracts the moon argument to a circle and a square: \"circle and not circle; therefore square\". Circle and not circle is a contradiction, so the premise can never be true and the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:38"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? Philosophy is easy. Philosophy is not easy. Therefore logic is easy and not easy.",
+     "steps": [
+      "The conclusion is a contradiction, so it is always false.",
+      "But the premises contradict each other (one says philosophy is easy, the other that it is not), so they can never all be true at the same time.",
+      "We can only make one premise true at a time, so we never get all premises true with a false conclusion."
+     ],
+     "answer": "Valid. If the premises cannot all be true together, the argument is valid, even when the conclusion is a contradiction. (Adapted: the slide's second premise is \"Philosophy can be hard\"; see the slide note below.)",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:08"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:42"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: the slide reads \"Philosophy is easy. Philosophy can be hard. Therefore, logic is easy and not easy.\" and the lecturer says the two premises contradict each other. Strictly, \"can be hard\" does not contradict \"is easy\", so the example above uses the explicit pair \"Philosophy is easy\" and \"Philosophy is not easy\" to show the rule: premises that can never all be true together make the argument valid, even when the conclusion is a contradiction.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:08"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "14:42"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Valid or invalid? I'm awesome. I also don't like cats. Therefore I'm awesome.",
+     "steps": [
+      "No tautology or contradiction is needed.",
+      "The first premise is the same as the conclusion. Whenever the first premise is true, the conclusion is true.",
+      "So whenever all premises are true the conclusion is true. The second premise does not matter."
+     ],
+     "answer": "Valid. If the conclusion is the same as one of the premises, the argument is valid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:15"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:47"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s11",
+   "heading": "Circular reasoning",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "The last argument above is circular reasoning, also called begging the question. Some people object that it is a bad argument. The lecturer agrees that it is a bad way to argue, but says circular reasoning is not invalid: it is perfectly valid. Its problem is not its logical form of validity; it is something else.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "15:47"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:19"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Lesson: validity is certainly an important test of whether an argument is good, but it is not the only thing we would consider.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s12",
+   "heading": "Soundness",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "An argument is sound if and only if two things are true: (1) it is valid, and (2) all its premises are actually true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:52"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Test: first ask whether the argument is valid. If it is, then ask whether all the premises are actually true. In validity we only pretend the premises are true; in soundness we do care whether they are true in real life.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:52"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "17:24"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide's definition of sound adds one line: form, content and truth all matter.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:52"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Possible answers when classifying an argument: sound, valid but not sound, or invalid.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "17:24"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Sound, valid but not sound, or invalid? If I have a coffee then I'm alert. I'm not alert. Therefore I didn't have a coffee.",
+     "steps": [
+      "It is valid because of its structure: if circle implies square, and not square, then not circle. The lecturer says this is a form we will look at a lot.",
+      "Soundness would also need both premises to be actually true: the conditional \"if I have a coffee then I'm alert\" and the claim \"I'm not alert\" now. The student cannot know whether they are."
+     ],
+     "answer": "Valid (the lecturer says so at 17:56). Validity is settled; soundness depends on whether both stated premises are actually true, which cannot be determined from the information given, so the lecturer says he would never ask this. (The slide leaves the choice open: it boxes \"Sound\" and \"Valid but not sound\" with a question mark.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "17:24"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "17:56"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "18:27"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Sound, valid but not sound, or invalid? Premise 1: Every sentence is a tautology or a contradiction. Premise 2: This sentence is not a tautology. Conclusion: Therefore, that sentence is a contradiction.",
+     "steps": [
+      "Is it valid? Take the sentence the argument is about (the lecturer treats \"this sentence\" and \"that sentence\" as one sentence; see the slide note below). Premise 1 applied to it: it is a tautology or a contradiction. Premise 2: it is not a tautology. So it is a contradiction. The form is: circle or square; not circle; therefore square, the same form as the fries or salad argument.",
+      "Are the premises actually true? Premise 1 is false: there are sentences that are sometimes true and sometimes false, such as 'it's raining'."
+     ],
+     "answer": "Valid but not sound (on the reading where \"this sentence\" and \"that sentence\" are the same sentence).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "18:27"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "19:00"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "19:32"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: the slide says \"This sentence\" in premise 2 and \"that sentence\" in the conclusion, with a red arrow at premise 1 (the false premise). The lecturer treats them as one sentence and calls the argument valid; so does this app. If they were two different sentences the circle-or-square form would not hold.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "18:27"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "19:00"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In general the course focuses on validity, not soundness. Soundness is hard to examine because it depends on facts about the world and the lecturer will not test obscure facts. He may ask about soundness when the truth of the premises can be settled by technical logical definitions, such as tautology and contradiction.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "X4sflV8wQeo",
+       "t": "18:27"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "20:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1-s13",
+   "heading": "Summary of mistakes to avoid",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Do not use a counterexample that makes a premise false (the awning).",
+      "Do not think validity needs actually true premises, or that a conclusion that happens to be true makes an argument valid.",
+      "Do not read or as exclusive, and do not treat \"either\" as signalling exclusive or.",
+      "Do not call a non-sequitur automatically invalid or valid; apply the test.",
+      "Do not confuse a bad argument with an invalid one: circular reasoning is bad but valid.",
+      "Always apply the same test: true premises and false conclusion is the only thing that makes an argument invalid."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "06:04"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "08:46"
+      },
+      {
+       "v": "Gvd6ziVtLG0",
+       "t": "10:28"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "03:17"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "07:05"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "11:58"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "16:19"
+      },
+      {
+       "v": "X4sflV8wQeo",
+       "t": "21:11"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "u1-c1",
+   "front": "What is logic, fundamentally?",
+   "back": "A study of arguments.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "00:03"
+    }
+   ]
+  },
+  {
+   "id": "u1-c2",
+   "front": "What is logic in the technical sense?",
+   "back": "An abstract study of arguments. Not interested in rhetoric or persuasion, but in the logical apparatus that makes arguments work.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "00:03"
+    }
+   ]
+  },
+  {
+   "id": "u1-c3",
+   "front": "What is a statement?",
+   "back": "A sentence that has a truth value: it is either true or false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "00:36"
+    }
+   ]
+  },
+  {
+   "id": "u1-c4",
+   "front": "Give three kinds of non-statement.",
+   "back": "Questions; commands (e.g. \"clean your room\"); rhetorical expressions (e.g. \"woo\", \"yay\").",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-c5",
+   "front": "Why does a technical logic course ignore non-statements?",
+   "back": "They add no genuine content to an argument; they may only add rhetorical persuasiveness.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u1-c6",
+   "front": "What is an argument?",
+   "back": "A collection of statements: a set of premises meant to support a conclusion. Its goal is for you or anyone to be convinced that the conclusion follows from the premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:42"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-c7",
+   "front": "What word marks the conclusion in the lecturer's examples?",
+   "back": "\"Therefore\" (also \"thus\").",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "04:23"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "01:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-c8",
+   "front": "What kind of argument does this course focus on?",
+   "back": "Deductive arguments.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-c9",
+   "front": "Why are deductive arguments the \"gold standard\"?",
+   "back": "Certainty: the conclusion of a good deductive argument is certain; it necessarily follows from the premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:15"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:46"
+    }
+   ]
+  },
+  {
+   "id": "u1-c10",
+   "front": "Which other types of reasoning are mentioned but not covered?",
+   "back": "Inductive and abductive reasoning (abductive is common in science and everyday life).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:46"
+    }
+   ]
+  },
+  {
+   "id": "u1-c11",
+   "front": "What are the two senses of goodness for a deductive argument?",
+   "back": "Validity and soundness.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "03:19"
+    }
+   ]
+  },
+  {
+   "id": "u1-c12",
+   "front": "Define validity.",
+   "back": "A deductive argument is valid if and only if whenever the premises are true the conclusion must be true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "03:52"
+    }
+   ]
+  },
+  {
+   "id": "u1-c13",
+   "front": "Give the equivalent phrasing of validity.",
+   "back": "It is impossible for the premises to be true and the conclusion false at the same time.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "03:52"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "04:23"
+    }
+   ]
+  },
+  {
+   "id": "u1-c14",
+   "front": "Define invalidity.",
+   "back": "An argument is invalid if it is not valid: it is possible for the premises to be true and the conclusion false at the same time.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "11:00"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "00:03"
+    }
+   ]
+  },
+  {
+   "id": "u1-c15",
+   "front": "What is the test for validity?",
+   "back": "Make (force) the premises true, then ask whether the conclusion can be false. If it can, the argument is invalid; if not, it is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:46"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "00:36"
+    }
+   ]
+  },
+  {
+   "id": "u1-c16",
+   "front": "What is the only case that makes an argument invalid?",
+   "back": "True premises and a false conclusion. If that never happens, the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:08"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "21:11"
+    }
+   ]
+  },
+  {
+   "id": "u1-c17",
+   "front": "What does it mean that a valid argument \"preserves truth\"?",
+   "back": "If the premises are true, it passes that truth down to the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:46"
+    }
+   ]
+  },
+  {
+   "id": "u1-c18",
+   "front": "What is a counterexample?",
+   "back": "A situation in which the premises are true and the conclusion is false. Finding one shows the argument is invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "04:56"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u1-c19",
+   "front": "What must a counterexample do with the premises?",
+   "back": "Keep every premise true. A scenario that makes a premise false (like rain falling while an awning keeps the sidewalk dry) shows nothing.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:04"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:37"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:15"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "05:29"
+    }
+   ]
+  },
+  {
+   "id": "u1-c20",
+   "front": "Why does the awning not show that \"If it's raining then the sidewalk is wet; it's raining; therefore the sidewalk is wet\" is invalid?",
+   "back": "Premise 1 says that if it's raining then the sidewalk is wet. A scenario in which it rains and an awning keeps the sidewalk dry makes premise 1 false, so it cannot be a counterexample. With the premises true, the conclusion must be true: the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:04"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:37"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "05:29"
+    }
+   ]
+  },
+  {
+   "id": "u1-c21",
+   "front": "Is \"If it's raining then the sidewalk is wet; it's not raining; therefore the sidewalk is not wet\" valid? Why?",
+   "back": "Invalid. Counterexample: someone washes the sidewalk. Both premises stay true and the conclusion is false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:11"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u1-c22",
+   "front": "What tip does the lecturer give about testing?",
+   "back": "It is often easier to test for invalidity (look for counterexamples). Testing for invalidity is the same thing as testing for validity.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "11:00"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "11:32"
+    }
+   ]
+  },
+  {
+   "id": "u1-c23",
+   "front": "Is validity about form or about content?",
+   "back": "Form or structure, not content. It is about possible truth, not actual truth.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:46"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "09:21"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "09:55"
+    }
+   ]
+  },
+  {
+   "id": "u1-c24",
+   "front": "Can a valid argument have false premises?",
+   "back": "Yes. Validity does not require actually true premises. You ask whether a possible situation could have all the premises true and the conclusion false (\"make-believe\"). If the premises cannot all be true together, no such situation exists and the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "10:28"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:08"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-c25",
+   "front": "How can you see the form of an argument?",
+   "back": "Abstract the content away: replace statements with placeholders such as \"circle\" and \"square\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "11:32"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "12:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-c26",
+   "front": "Form: circle or square; not square; therefore circle. Valid or invalid?",
+   "back": "Valid. (Like: I want fries or salad; I don't want salad; so I want fries.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "12:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-c27",
+   "front": "Exclusive or versus inclusive or?",
+   "back": "Exclusive: A or B but not both. Inclusive: both is possible.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "02:12"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "02:45"
+    }
+   ]
+  },
+  {
+   "id": "u1-c28",
+   "front": "How is \"or\" read in logic?",
+   "back": "Always as inclusive: nothing about the word rules out both sides being true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "03:17"
+    }
+   ]
+  },
+  {
+   "id": "u1-c29",
+   "front": "What makes some \"or\" statements (Toronto or Montreal) seem exclusive?",
+   "back": "The nature of the things on either side of the or, not the word itself.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "05:27"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "07:37"
+    }
+   ]
+  },
+  {
+   "id": "u1-c30",
+   "front": "What does the lecturer say about the word \"either\"?",
+   "back": "It is totally useless and serves no function; ignore it. It does not make the or exclusive.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "06:32"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "07:05"
+    }
+   ]
+  },
+  {
+   "id": "u1-c31",
+   "front": "Valid or invalid? Either you're good at math or you're good at philosophy; I'm good at philosophy; thus I'm not good at math.",
+   "back": "Invalid. The \"or\" is inclusive, so someone can be good at both math and philosophy; the lecturer says almost every philosopher is, himself included, and argues that the premises can then be true while the conclusion is false. (The slide switches from \"you're\" to \"I'm\"; the app note under the worked example in this unit reads it literally.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "00:36"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "01:40"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "02:12"
+    }
+   ]
+  },
+  {
+   "id": "u1-c32",
+   "front": "What is a non-sequitur?",
+   "back": "An argument whose premises have absolutely nothing to do with the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "08:45"
+    }
+   ]
+  },
+  {
+   "id": "u1-c33",
+   "front": "Is a non-sequitur always invalid?",
+   "back": "No. Apply the validity test. Some are invalid, but ones with a tautologous conclusion or a contradictory premise are valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "08:45"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "11:58"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "13:35"
+    }
+   ]
+  },
+  {
+   "id": "u1-c34",
+   "front": "Does an actually true conclusion guarantee that an argument is valid?",
+   "back": "No. Even if everything in the argument is actually true, what matters is whether the truth of the premises bears on the truth of the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "08:45"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "09:49"
+    }
+   ]
+  },
+  {
+   "id": "u1-c35",
+   "front": "What is a tautology?",
+   "back": "A sentence that is always true; it can never be false. Example: it is raining or not raining.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "10:21"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "10:53"
+    }
+   ]
+  },
+  {
+   "id": "u1-c36",
+   "front": "What is a contradiction?",
+   "back": "A sentence that is always false. Example: it is raining and not raining.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "10:53"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "11:26"
+    }
+   ]
+  },
+  {
+   "id": "u1-c37",
+   "front": "What are sentences that are sometimes true and sometimes false?",
+   "back": "The sentences \"in between\" tautologies and contradictions, e.g. \"it's raining\". The lecturer gives no name for them.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "19:32"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "20:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-c38",
+   "front": "Why is an argument valid if its conclusion is a tautology?",
+   "back": "The conclusion can never be false, so true premises with a false conclusion never occur.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "12:31"
+    }
+   ]
+  },
+  {
+   "id": "u1-c39",
+   "front": "Why is an argument valid if one premise is a contradiction?",
+   "back": "That premise can never be true, so the premises can never all be true. The true-false combination never occurs.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "13:35"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-c40",
+   "front": "Why is an argument valid if its premises contradict each other?",
+   "back": "The premises cannot all be true at the same time, so we never get true premises and a false conclusion, even if the conclusion is a contradiction.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:42"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-c41",
+   "front": "Why is \"I'm awesome; I don't like cats; therefore I'm awesome\" valid?",
+   "back": "The conclusion is the same as the first premise. Whenever that premise is true the conclusion is true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:47"
+    }
+   ]
+  },
+  {
+   "id": "u1-c42",
+   "front": "Is circular reasoning (begging the question) invalid?",
+   "back": "No, it is perfectly valid. Its problem is something other than validity.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:19"
+    }
+   ]
+  },
+  {
+   "id": "u1-c43",
+   "front": "Define soundness.",
+   "back": "An argument is sound if and only if (1) it is valid and (2) all its premises are actually true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    }
+   ]
+  },
+  {
+   "id": "u1-c44",
+   "front": "What are the steps of the soundness test?",
+   "back": "First ask whether the argument is valid. If it is, ask whether all the premises are actually true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "17:24"
+    }
+   ]
+  },
+  {
+   "id": "u1-c45",
+   "front": "What is the difference between validity and soundness regarding truth?",
+   "back": "Validity only pretends the premises are true; soundness cares whether they are actually true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "17:24"
+    }
+   ]
+  },
+  {
+   "id": "u1-c46",
+   "front": "What three answers can you give when classifying an argument as sound or not?",
+   "back": "Sound; valid but not sound; invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "17:24"
+    }
+   ]
+  },
+  {
+   "id": "u1-c47",
+   "front": "Why does the lecturer say he won't usually ask whether an argument is sound?",
+   "back": "It depends on real-world facts that are hard to know. He may ask when technical definitions (tautology, contradiction) settle the truth of the premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "18:27"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "20:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-c48",
+   "front": "Verdict on the lecture's example: Every sentence is a tautology or a contradiction; this sentence is not a tautology; therefore that sentence is a contradiction?",
+   "back": "Valid but not sound: its premise \"every sentence is a tautology or a contradiction\" is false, since \"it's raining\" is sometimes true and sometimes false. (The slide says \"this sentence\" and \"that sentence\"; both are read as the same sentence.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "18:27"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "19:00"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "19:32"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "20:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-c49",
+   "front": "What is the core concept to take away from Unit 1?",
+   "back": "Validity: know the definition intimately and apply the test, looking for true premises and a false conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "21:11"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "u1-q1",
+   "type": "mc",
+   "prompt": "Which of these is a statement?",
+   "options": [
+    "Go away.",
+    "Is it raining outside?",
+    "It's raining outside.",
+    "Yay!"
+   ],
+   "answer": 2,
+   "explain": "A statement has a truth value. Questions, commands and rhetorical expressions have none.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "00:36"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-q2",
+   "type": "tf",
+   "prompt": "A question is not a statement, because it is neither true nor false.",
+   "answer": true,
+   "explain": "The lecturer lists any sort of question as a sentence with no truth value.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-q3",
+   "type": "tf",
+   "prompt": "A technical logic course is mainly interested in how persuasive an argument sounds.",
+   "answer": false,
+   "explain": "The course is not interested in rhetoric or persuasion, but in the logical apparatus that makes arguments work.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "00:03"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u1-q4",
+   "type": "mc",
+   "prompt": "In an argument, what are the premises?",
+   "options": [
+    "The statements meant to support the conclusion",
+    "The questions the arguer wants answered",
+    "The statement that the arguer wants to prove false",
+    "The rhetorical expressions"
+   ],
+   "answer": 0,
+   "explain": "An argument is a collection of statements, some of which (the premises) are meant to support the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "01:42"
+    }
+   ]
+  },
+  {
+   "id": "u1-q5",
+   "type": "mc",
+   "prompt": "Why does the lecturer call deductive arguments the gold standard?",
+   "options": [
+    "They are always sound",
+    "The conclusion of a good deductive argument is certain: it necessarily follows from the premises",
+    "They never contain false statements",
+    "They are the only arguments that use the word \"therefore\""
+   ],
+   "answer": 1,
+   "explain": "He ties it to the property of certainty: the conclusion necessarily follows from the premises.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:15"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "02:46"
+    }
+   ]
+  },
+  {
+   "id": "u1-q6",
+   "type": "mc",
+   "prompt": "Which pair names the two senses of goodness for a deductive argument?",
+   "options": [
+    "Validity and soundness",
+    "Truth and falsity",
+    "Tautology and contradiction",
+    "Inclusive and exclusive"
+   ],
+   "answer": 0,
+   "explain": "The lecturer says the two senses are validity and soundness.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "03:19"
+    }
+   ]
+  },
+  {
+   "id": "u1-q7",
+   "type": "mc",
+   "prompt": "Which of these is equivalent to the definition of validity?",
+   "options": [
+    "The premises are all actually true",
+    "The conclusion is actually true",
+    "It is impossible for the premises to be true and the conclusion false at the same time",
+    "It is possible for the premises to be false and the conclusion true"
+   ],
+   "answer": 2,
+   "explain": "The lecturer says this phrasing is perfectly equivalent to \"whenever the premises are true the conclusion must be true\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "03:52"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "04:23"
+    }
+   ]
+  },
+  {
+   "id": "u1-q8",
+   "type": "tf",
+   "prompt": "An argument is invalid if it is possible for the premises to be true and the conclusion to be false at the same time.",
+   "answer": true,
+   "explain": "This is the definition of invalidity: an argument that is not valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "11:00"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "00:03"
+    }
+   ]
+  },
+  {
+   "id": "u1-q9",
+   "type": "mc",
+   "prompt": "What is the test for validity?",
+   "options": [
+    "Check that every premise is actually true",
+    "Check that the conclusion is actually true",
+    "Make the premises true and see whether the conclusion can be false",
+    "Count whether there are more premises than conclusions"
+   ],
+   "answer": 2,
+   "explain": "Force the premises to be true, then ask whether the conclusion can be false. If it can, the argument is invalid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:46"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "00:36"
+    }
+   ]
+  },
+  {
+   "id": "u1-q10",
+   "type": "mc",
+   "prompt": "\"If it's raining then the sidewalk is wet. It's raining. Therefore the sidewalk is wet.\" Is it valid or invalid?",
+   "options": [
+    "Valid",
+    "Invalid, because of stores with awnings",
+    "Invalid, because rain does not always wet the sidewalk",
+    "Neither: it has no truth value"
+   ],
+   "answer": 0,
+   "explain": "With both premises true, the sidewalk must be wet. There is no counterexample.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:37"
+    }
+   ]
+  },
+  {
+   "id": "u1-q11",
+   "type": "mc",
+   "prompt": "Why does the awning scenario (it rains but the sidewalk stays dry) not show the rain argument is invalid?",
+   "options": [
+    "Awnings are rare",
+    "If it rains and the awning keeps the sidewalk dry, premise 1 (if it's raining then the sidewalk is wet) is false in that scenario, and counterexamples must keep premises true",
+    "Stores are not part of the argument",
+    "The conclusion would still be true"
+   ],
+   "answer": 1,
+   "explain": "A counterexample must keep all the premises true. In the awning scenario it rains and the sidewalk stays dry, which makes premise 1 false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:04"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "06:37"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "05:29"
+    }
+   ]
+  },
+  {
+   "id": "u1-q12",
+   "type": "mc",
+   "prompt": "\"If it's raining then the sidewalk is wet. It's not raining. Therefore the sidewalk is not wet.\" Valid or invalid?",
+   "options": [
+    "Valid, because the first premise is true",
+    "Valid, because the conclusion is true",
+    "Invalid: it isn't raining and someone washes the sidewalk, leaving it wet, which makes the premises true and the conclusion false",
+    "Invalid, because the second premise is false"
+   ],
+   "answer": 2,
+   "explain": "Suppose it isn't raining and someone washes the sidewalk, leaving it wet. Both premises are still true and the conclusion is false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:11"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u1-q13",
+   "type": "tf",
+   "prompt": "For the argument \"If it's raining then the sidewalk is wet. It's not raining. Therefore the sidewalk is not wet\", washing the sidewalk is an acceptable counterexample because it leaves both premises true and makes the conclusion false.",
+   "answer": true,
+   "explain": "Suppose it is not raining and the sidewalk is washed, so it is wet. Both premises are still true (unlike the awning case, which makes premise 1 false), and the conclusion \"the sidewalk is not wet\" is false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:15"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u1-q14",
+   "type": "tf",
+   "prompt": "An argument is valid only if its premises are actually true.",
+   "answer": false,
+   "explain": "Validity does not require actually true premises. The test is whether there is a possible situation in which all the premises are true and the conclusion is false (the lecturer: a game of make-believe). If the premises cannot all be true together, there is no such situation and the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "10:28"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:08"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-q15",
+   "type": "tf",
+   "prompt": "Validity is about the form or structure of an argument rather than its content.",
+   "answer": true,
+   "explain": "The lecturer says it is the structure that confers truth to the conclusion, and the content does not matter so much.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "08:46"
+    },
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "09:21"
+    }
+   ]
+  },
+  {
+   "id": "u1-q16",
+   "type": "mc",
+   "prompt": "\"Circle or square. Not square. Therefore circle.\" Valid or invalid?",
+   "options": [
+    "Valid",
+    "Invalid, because circle might be false",
+    "Invalid, because the premises do not use \"either\"",
+    "It cannot be assessed without knowing what circle and square mean"
+   ],
+   "answer": 0,
+   "explain": "If circle or square must be right and square is not true, circle is true. It is like: I want fries or salad; I don't want salad; so I want fries.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Gvd6ziVtLG0",
+     "t": "12:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-q17",
+   "type": "tf",
+   "prompt": "In logic, \"or\" is always inclusive.",
+   "answer": true,
+   "explain": "The lecturer says logic settles the question: or is always inclusive. Inclusive or is true when both sides are true, and the word itself places no further restriction on whether both can be true. The two claims themselves may rule it out (for example, being here and not here).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "03:17"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "04:53"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "06:00"
+    }
+   ]
+  },
+  {
+   "id": "u1-q18",
+   "type": "tf",
+   "prompt": "The word \"either\" turns an or into an exclusive or.",
+   "answer": false,
+   "explain": "The lecturer says \"either\" is totally useless and can be ignored.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "06:32"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "07:05"
+    }
+   ]
+  },
+  {
+   "id": "u1-q19",
+   "type": "mc",
+   "prompt": "\"Either you're good at math or you're good at philosophy. I'm good at philosophy. Thus, I'm not good at math.\" Take \"you\" and \"I\" to be one and the same person. Valid or invalid?",
+   "options": [
+    "Valid, because being good at one rules out the other",
+    "Valid, because \"either\" makes the or exclusive",
+    "Invalid: the \"or\" is inclusive, so a person can be good at both and the premises can be true while the conclusion is false",
+    "Invalid, because the second premise is false"
+   ],
+   "answer": 2,
+   "explain": "Or is inclusive, so a person who is good at both math and philosophy makes both premises true and the conclusion false (the lecturer says almost every philosopher is good at both). The slide itself switches between \"you're\" and \"I'm\"; this question uses one person throughout.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "01:08"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "01:40"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "02:12"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "06:00"
+    }
+   ]
+  },
+  {
+   "id": "u1-q20",
+   "type": "mc",
+   "prompt": "What makes \"you're in Toronto or Montreal\" seem exclusive, according to the lecturer?",
+   "options": [
+    "The word \"or\" itself",
+    "The word \"either\"",
+    "What we know about the things on either side of the or",
+    "The Venn diagram"
+   ],
+   "answer": 2,
+   "explain": "The exclusivity comes from the nature of the things on either side of the or, not from the word.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "05:27"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "07:37"
+    }
+   ]
+  },
+  {
+   "id": "u1-q21",
+   "type": "mc",
+   "prompt": "What is a non-sequitur?",
+   "options": [
+    "An argument whose premises have nothing to do with the conclusion",
+    "An argument with a false conclusion",
+    "An argument with a contradiction in it",
+    "An argument that repeats its conclusion as a premise"
+   ],
+   "answer": 0,
+   "explain": "The lecturer defines it as an argument where the premises have absolutely nothing to do with the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "08:45"
+    }
+   ]
+  },
+  {
+   "id": "u1-q22",
+   "type": "tf",
+   "prompt": "An argument is valid whenever its premises and its conclusion all happen to be true.",
+   "answer": false,
+   "explain": "The lecturer's dolphin example has a true premise and conclusion yet is invalid; what matters is whether the truth of the premises bears on the conclusion.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "09:17"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "09:49"
+    }
+   ]
+  },
+  {
+   "id": "u1-q23",
+   "type": "mc",
+   "prompt": "Which describes a tautology?",
+   "options": [
+    "A sentence that is always true",
+    "A sentence that is true in some cases and false in others",
+    "A sentence that is always false",
+    "A sentence that is a question"
+   ],
+   "answer": 0,
+   "explain": "A tautology is a sentence that is always true; it can never be false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "10:21"
+    }
+   ]
+  },
+  {
+   "id": "u1-q24",
+   "type": "mc",
+   "prompt": "Which sentence is a contradiction, in the lecturer's terms?",
+   "options": [
+    "It is raining or not raining",
+    "It is raining",
+    "It is raining and not raining",
+    "It is raining outside, I think"
+   ],
+   "answer": 2,
+   "explain": "A contradiction is always false, like \"it is raining and not raining\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "10:53"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "11:26"
+    }
+   ]
+  },
+  {
+   "id": "u1-q25",
+   "type": "mc",
+   "prompt": "\"I like cheese. Therefore I'm either tired or not tired.\" Valid or invalid?",
+   "options": [
+    "Invalid, because it is a non-sequitur",
+    "Valid, because the conclusion is a tautology and can never be false",
+    "Invalid, because \"either\" makes the or exclusive",
+    "Valid, because liking cheese makes you tired"
+   ],
+   "answer": 1,
+   "explain": "The conclusion can never be false, so true premises with a false conclusion never occur.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "11:26"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "11:58"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "12:31"
+    }
+   ]
+  },
+  {
+   "id": "u1-q26",
+   "type": "mc",
+   "prompt": "\"I love all logic but I don't love deductive reasoning. Therefore the moon is made of green cheese.\" Valid or invalid?",
+   "options": [
+    "Invalid, because the conclusion is false",
+    "Invalid, because the premise has nothing to do with the conclusion",
+    "Valid, because the premise is a contradiction and can never be true",
+    "Valid, because the moon really is made of green cheese"
+   ],
+   "answer": 2,
+   "explain": "The conclusion can be false, but the premise can never be true: deductive reasoning is a part of logic, so one cannot love all logic and not love deductive reasoning. The premise is a contradiction. Invalidity needs a true premise with a false conclusion, and that never happens, so the argument is valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "13:03"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "13:35"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:08"
+    }
+   ]
+  },
+  {
+   "id": "u1-q27",
+   "type": "tf",
+   "prompt": "If the premises of an argument can never all be true together, the argument is valid, even if its conclusion is a contradiction.",
+   "answer": true,
+   "explain": "The true-premises-false-conclusion combination can never occur, so the argument is not invalid and is therefore valid.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "14:42"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:15"
+    }
+   ]
+  },
+  {
+   "id": "u1-q28",
+   "type": "mc",
+   "prompt": "\"I'm awesome. I also don't like cats. Therefore I'm awesome.\" Valid or invalid?",
+   "options": [
+    "Invalid, because it is circular",
+    "Invalid, because the second premise is irrelevant",
+    "Valid, because whenever the first premise is true the conclusion is true",
+    "Valid, because it contains a tautology"
+   ],
+   "answer": 2,
+   "explain": "The first premise is the conclusion, so the conclusion is true whenever all the premises are true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:15"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "15:47"
+    }
+   ]
+  },
+  {
+   "id": "u1-q29",
+   "type": "tf",
+   "prompt": "Circular reasoning is invalid.",
+   "answer": false,
+   "explain": "The lecturer says circular reasoning is perfectly valid; its problem lies elsewhere.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:19"
+    }
+   ]
+  },
+  {
+   "id": "u1-q30",
+   "type": "mc",
+   "prompt": "What are the two conditions for an argument to be sound?",
+   "options": [
+    "It is valid and all its premises are actually true",
+    "It is valid and its conclusion is a tautology",
+    "Its premises are true and its conclusion is true",
+    "It is invalid and has at least one false premise"
+   ],
+   "answer": 0,
+   "explain": "An argument is sound if and only if it is valid and all the premises are actually true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    }
+   ]
+  },
+  {
+   "id": "u1-q31",
+   "type": "tf",
+   "prompt": "An invalid argument can be sound.",
+   "answer": false,
+   "explain": "Soundness requires validity as its first condition.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    }
+   ]
+  },
+  {
+   "id": "u1-q32",
+   "type": "tf",
+   "prompt": "A valid argument with an actually false premise is valid but not sound.",
+   "answer": true,
+   "explain": "It meets the first condition (valid) but not the second (all premises actually true).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "17:24"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "20:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-q33",
+   "type": "tf",
+   "prompt": "\"Every sentence is a tautology or a contradiction\" is false, because some sentences, such as \"it's raining\", are sometimes true and sometimes false.",
+   "answer": true,
+   "explain": "The lecturer uses exactly this reasoning.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "19:32"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "20:04"
+    }
+   ]
+  },
+  {
+   "id": "u1-q34",
+   "type": "tf",
+   "prompt": "In validity we only pretend the premises are true; in soundness we care whether they are actually true.",
+   "answer": true,
+   "explain": "This is how the lecturer distinguishes the two.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "X4sflV8wQeo",
+     "t": "16:52"
+    },
+    {
+     "v": "X4sflV8wQeo",
+     "t": "17:24"
+    }
+   ]
+  }
+ ],
+ "drills": []
+}

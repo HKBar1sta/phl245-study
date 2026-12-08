@@ -1,0 +1,6581 @@
+{
+ "unit": 3,
+ "title": "Sentential symbolization",
+ "sections": [
+  {
+   "id": "u3-s1",
+   "heading": "Symbolizing English: statements and abbreviation schemes",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Symbolization means moving English sentences into logical sentences, so that tools such as truth tables can be applied to them. The atomic statement letters are the capital letters P through Z.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "00:03"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "01:09"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An abbreviation scheme tells you which letter stands for which statement. The statements are the ones expressed inside the sentence you have to translate. A statement is something that is true or false, so a letter must stand for a whole statement such as \"you can have fries\", never for a bare noun such as \"fries\". Normally the scheme is given to you and you only translate.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "05:00"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "05:33"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "06:07"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ∨ Q"
+     ],
+     "caption": "\"You can have fries or salad\", with P = you can have fries and Q = you can have salad.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "06:39"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "An answer may be written in official notation (a pair of brackets around every binary connective) or in informal notation (read with the hierarchy of connectives and the rightmost rule for strings of ands and ors, from Unit 2). In informal notation the conditional ranks above ∧, ∨ and ∼, so in the example U → (∼V ∧ ∼Q) the brackets around the conjunction ∼V ∧ ∼Q are optional and do no harm. A negation-led consequent such as ∼(V ∨ Q) is written without an outer pair: (∼(V ∨ Q)) is not allowed, because brackets directly round a negation are not permitted.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "00:37"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "10:35"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "04:30"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "On a test, give one answer, not several equivalent ones. Be a little generous with the abbreviation scheme: it does not always match the English perfectly, so use common sense.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "05:02"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "02:46"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s2",
+   "heading": "The five connectives and their parts",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Connective",
+      "Symbol",
+      "English",
+      "Names of the parts"
+     ],
+     "rows": [
+      [
+       "Negation",
+       "∼",
+       "not",
+       "unary: it modifies a single statement"
+      ],
+      [
+       "Conjunction",
+       "∧",
+       "and",
+       "left conjunct, right conjunct"
+      ],
+      [
+       "Disjunction",
+       "∨",
+       "or",
+       "left disjunct, right disjunct"
+      ],
+      [
+       "Conditional",
+       "→",
+       "if then",
+       "antecedent (the front), consequent (the back)"
+      ],
+      [
+       "Biconditional",
+       "↔",
+       "if and only if",
+       "just a left side and a right side"
+      ]
+     ],
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "01:43"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "02:16"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "02:49"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "03:22"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "03:54"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This is a summary table. On the slides (aKS7uJIdmtQ f_005-f_010) the list shows the five connectives with their symbols, the unary and binary labels, \"Left Conjunct\" and \"Right Conjunct\" for the conjunction, and \"Left Side\" and \"Right Side\" for the biconditional. The names left and right disjunct and antecedent and consequent are spoken (02:49 to 03:54); the sampled frames do not show those labels.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "02:49"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "03:22"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Negation is unary and simply flips the truth value. The other four connectives are binary: they have two halves.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "02:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In a conditional the sides matter, unlike in a conjunction or a disjunction. Symbolizing the conditional is the most difficult thing to master in symbolization, so the labels antecedent and consequent are used constantly in this unit.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "03:22"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "03:54"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s3",
+   "heading": "Main connective, punctuation and scope",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Complicated sentences are handled by first finding the main connective, then the sub-connectives. Punctuation is the main tool, and the comma is the most important marker: a comma is paired with a connective word and tells you which connective is the main one. Reading the sentence aloud and listening for the natural pause at the comma helps.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "06:39"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "07:13"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "07:44"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Ava likes cheese, and crackers or bread.",
+     "steps": [
+      "There are two connectives, a conjunction (and) and a disjunction (or).",
+      "The comma is paired with the \"and\", so the conjunction is the main connective.",
+      "If the comma is moved (\"Ava likes cheese and crackers, or bread\") it is paired with the \"or\", and the disjunction becomes the main connective."
+     ],
+     "answer": "With P = Ava likes cheese, Q = Ava likes crackers, R = Ava likes bread: P ∧ (Q ∨ R) for the first sentence and (P ∧ Q) ∨ R for the second. The two readings have different truth values. (On the slide, f_017 shows P ∧ (Q ∨ R) in official and informal form for the first sentence. For the second sentence the slide circles the comma after \"crackers\" and a green arrow points from the first sentence's formula down to it; its symbolization is only spoken.)",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "07:44"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "08:18"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "08:54"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "If Sina is not on time, then she (Sina) will miss the meeting. (R = Sina is on time, T = Sina will miss the meeting.)",
+     "steps": [
+      "The comma and the if-then are paired, so the conditional is the main connective.",
+      "The \"not\" modifies only \"Sina is on time\", so the antecedent is ∼R.",
+      "The consequent is T."
+     ],
+     "answer": "∼R → T. In official notation: (∼R → T). The answer ∼(R → T) is not a good solution: it lets the negation apply to the whole if-then sentence.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "09:27"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "10:01"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "10:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Being able to tell what a connective modifies (its scope) is critically important in symbolization. A common slip is to make the negation modify the whole conditional when it modifies only one part.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "10:35"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "11:07"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "If it is not the case that Jameela volunteers, then if it is not the case that she goes to the gym then she will be happy. (X = Jameela volunteers, Y = Jameela goes to the gym, Z = Jameela will be happy.)",
+     "steps": [
+      "The first if-then is tied to the comma, so it is the main connective: the antecedent is ∼X.",
+      "The consequent is itself an if-then. Work on it alone: its antecedent is ∼Y and its consequent is Z.",
+      "Put brackets around the consequent and check that the main connective is the one found in the English."
+     ],
+     "answer": "∼X → (∼Y → Z)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "11:07"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "11:39"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "12:13"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "12:48"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "13:21"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The lecture ends this example by putting a more natural sentence under it on the slide, \"Jameela will be happy unless she goes to the gym, assuming that she doesn't volunteer.\", with the question \"Same?\". The lecturer asks whether the two sentences mean the same or whether the logical meaning has changed, and says working out what sentences really mean is the core skill of the course.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "13:54"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "14:26"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "14:58"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "00:03"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Method for long sentences: mark up the sentence first, find the main connective, then symbolize the pieces one at a time. While working on one part, do not be distracted by the rest of the question, which is already symbolized. Open a bracket around a part so that you do not spoil the main connective by accident. At the end, check that the main connective of your answer is the one you found in the English.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "12:13"
+      },
+      {
+       "v": "aKS7uJIdmtQ",
+       "t": "13:21"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "10:31"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "01:04"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "05:02"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A sentence can begin with a binary connective word, such as \"although ...\", \"even though ...\", \"unless ...\" or \"only if ...\". A comma paired with the opening connective word can mark the break between the two clauses, and the opening connective is then the main one. The comma is a clue, not a requirement: \"Only if I see a puppy, then I'm happy\" has one, while \"Only if Sarah is in charge of hiring will exactly two of Rosie, Martha and Don get an interview\" is printed without one.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "00:33"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "07:12"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "00:03"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "01:43"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s4",
+   "heading": "Stylistic variants: negation, conjunction and disjunction",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Stylistic variants are alternate ways to express a logical connective, so that we do not always sound like a robot (\"it is not the case that ...\", \"if this occurs then that will occur\"). The lists in this unit are not exhaustive.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "00:03"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "00:35"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Connective",
+      "Stylistic variants listed on the slides"
+     ],
+     "rows": [
+      [
+       "Negation",
+       "It is not the case that, not, won't, doesn't"
+      ],
+      [
+       "Conjunction",
+       "but, moreover, although, even though, however, despite the fact that, in addition to, as well as, also. (Not on this slide: \"notwithstanding the fact that\", which the lecturer treats as \"and\" in a test question.)"
+      ],
+      [
+       "Disjunction",
+       "either/or, on the other hand, else, otherwise, unless"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "00:03"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "00:35"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "01:41"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "02:13"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "01:07"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Disjunction variants: the lecturer says that a couple of the disjunction variants are a bit problematic and spends time on two of them, either/or and unless. Treat a phrase such as \"on the other hand\", \"else\" or \"otherwise\" as a disjunction only when it introduces an alternative. In \"It is sunny. On the other hand, it is cold.\" the speaker asserts both claims, so P ∨ Q would be wrong: it would allow either claim to be false.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "02:13"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Be careful with opposites: not everything is binary, so \"someone didn't win\" does not necessarily mean they lost. The lecturer says he would not deliberately trick students with this on a test.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "01:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The conjunction has the most stylistic variants. If you do not recognize a connective word, odds are it is a conjunction; almost all the stylistic variants of things end up being \"and\". Whenever you meet a strange phrase, ask whether it just means \"and\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "01:41"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "01:07"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Although X, Y\" means X and Y: the \"and\" part is simply said before the two cases, and the comma is the main break.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "01:05"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "01:37"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Inclusive or exclusive: an inclusive \"or\" allows both sides to be true together (\"bring your driver's licence or your passport\"). An exclusive \"or\" would forbid both (\"you can fly to Montreal or Ottawa\"). What makes the second feel exclusive is outside knowledge (you cannot be in both cities at once), not the logic of \"or\". So in this course the disjunction is always inclusive.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "02:46"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "03:51"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "04:55"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "05:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Either\" makes no difference: \"either ... or\" is just a stylised \"or\", and it is still inclusive. Exclusivity does not depend on adding \"either\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "05:31"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "06:03"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "06:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Example of the trap: \"Pam plays either left wing, right wing or goalie\" is just a disjunction. Do not treat it as exclusive and write a long complicated statement.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "09:58"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s5",
+   "heading": "Unless",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "\"Unless\" just means \"or\". It is a rhetorical device: it seems to carry some extra implication, but logically only the truth values of the atomic statements matter.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "07:11"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "12:09"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "They'll die unless we operate. (P = we operate, Q = they die.)",
+     "steps": [
+      "List the four combinations of operating and dying and ask which are possible if the sentence is true.",
+      "We operate and they die: possible (the sentence does not promise that the operation succeeds).",
+      "We operate and they live: possible.",
+      "We do not operate and they die: possible.",
+      "We do not operate and they live: impossible. This is the only outcome ruled out.",
+      "So the sentence allows three combinations (P and Q, P and ∼Q, ∼P and Q) and forbids one (∼P and ∼Q)."
+     ],
+     "answer": "∼P → Q, ∼Q → P and P ∨ Q all allow exactly those three combinations and forbid the fourth, as a truth table shows. So \"unless\" can be symbolized as any of them; the lecturer's preferred form is the disjunction.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "07:44"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "08:16"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "08:50"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "09:22"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "09:57"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "10:30"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "11:03"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "11:36"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "01:09"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼P → Q",
+      "∼Q → P",
+      "P ∨ Q"
+     ],
+     "caption": "Three equivalent symbolizations of \"P unless Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "10:30"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "11:36"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "P",
+      "Q",
+      "∼P → Q",
+      "∼Q → P",
+      "P ∨ Q"
+     ],
+     "rows": [
+      [
+       "T",
+       "T",
+       "T",
+       "T",
+       "T"
+      ],
+      [
+       "T",
+       "F",
+       "T",
+       "T",
+       "T"
+      ],
+      [
+       "F",
+       "T",
+       "T",
+       "T",
+       "T"
+      ],
+      [
+       "F",
+       "F",
+       "F",
+       "F",
+       "F"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "11:03"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "11:36"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "12:09"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "12:42"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This also shows what a disjunction means: \"P or Q\" just means \"if not one, then the other\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "12:42"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s6",
+   "heading": "Stylistic variants of the conditional",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Because the conditional has a front and a back, there are stylistic variants both for introducing the antecedent and for introducing the consequent. You do not need a marker for both; one marker is enough to tell you which part is which.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "13:14"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "13:48"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "14:20"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "if",
+      "assuming that",
+      "provided that",
+      "in the case that",
+      "given",
+      "whenever",
+      "on the condition",
+      "no word at all when A causes B: the cause is the antecedent (\"causally prior\")"
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "13:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Phrases that introduce a consequent include \"then\", \"will happen\", \"will occur\", \"is a consequent\", \"must be the case\" and \"follows that\". (The caption for this list is run together, so the exact list on the slide may differ.)",
+     "source": "lecture",
+     "certainty": "unclear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "13:48"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Then\" is optional in English: a comma can replace it. In an inverted sentence such as \"only if I haven't had coffee do I bump into things\", the word \"do\" can play the part of \"then\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "09:23"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "10:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Trap 1, order of introduction. In English the order can be swapped: \"P if Q\" means Q → P. What comes first in the English is not always the antecedent, so always spend an extra moment asking which part is the antecedent.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "14:20"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "14:53"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "15:25"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P → Q",
+      "Q → P"
+     ],
+     "caption": "\"If P then Q\" is P → Q. \"P if Q\" is Q → P.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "14:53"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Trap 2, direction of reference. \"Provided\" introduces an antecedent, but you must look at what it points to. In \"P provided that Q\" the phrase points to Q, so Q is the antecedent: Q → P. Do not just memorize that what comes after \"provided\" is the antecedent.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "15:25"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "16:00"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "16:33"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "17:07"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "Q → P"
+     ],
+     "caption": "\"P provided that Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "16:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The same word can point backwards: on the slide, \"P is provided then Q\" has \"provided\" pointing back at P, so P is the antecedent and it symbolizes as P → Q. (By contrast \"P provided that Q\" is Q → P.)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "16:33"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Sometimes these phrases point forward and sometimes backward, which is especially confusing for people who are not native English speakers, so watch the pointing, not just the word.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "16:33"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "17:07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s7",
+   "heading": "Necessary and sufficient conditions",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "To see which way a necessary condition goes, use a toy example. \"Oxygen is necessary for fire\" (P = there is oxygen, Q = there is fire) means: if there is fire then there is oxygen. The other direction, \"if there is oxygen then there is fire\", would mean we would be burning in flames right now.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "17:41"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "18:13"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "18:44"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "Q → P"
+     ],
+     "caption": "\"P is necessary for Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "18:44"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Sleeping is sufficient for feeling rested\" (true or not does not matter) means: if one sleeps then one feels rested. Sufficiency leaves room for other ways to feel rested (meditating, say), but whenever one sleeps one feels rested.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "19:16"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "19:51"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P → Q"
+     ],
+     "caption": "\"P is sufficient for Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "19:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Short form: a necessary condition introduces the consequent, and a sufficient condition introduces the antecedent of a conditional claim.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "19:51"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Is enough for\" means \"is sufficient for\", and \"is required for\" means \"is necessary for\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "03:55"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Warning: do not memorize that a necessary condition \"puts the front thing at the back\". Always check what the phrase points at. In \"for one to be happy it is necessary to be healthy\" the necessary condition is healthiness, so it goes in the consequent: happy → healthy.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "09:22"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "09:54"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Joint necessary conditions go together in the consequent. \"Exercise and eating healthy are necessary for a long life\" (R = one has a long life, P = one exercises, Q = one eats healthy) is R → P ∧ Q, as the board writes it, which is the same sentence as R → (P ∧ Q).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "05:31"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "R → P ∧ Q"
+     ],
+     "caption": "\"P and Q are necessary for R\". On the board the antecedent of the longer example is written ( R → P ∧ Q ), with no brackets round P ∧ Q; R → (P ∧ Q) is the same sentence with the optional brackets shown.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "05:31"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Not necessary\" and \"not sufficient\": the negation modifies the necessity (or sufficiency) itself, which is a conditional relationship, so the negation goes in front of the whole conditional. Putting it in front of one letter gives the wrong meaning. For example, \"P is not necessary for R\" is ∼(R → P).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "02:44"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "03:16"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "03:52"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Necessary and sufficient\" together give the biconditional, so there is no need to work out the two directions separately.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "02:10"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "20:57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s8",
+   "heading": "The biconditional and \"just in case\"",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "if and only if",
+      "exactly in/on the case that",
+      "is equivalent to",
+      "necessary and sufficient",
+      "exactly on the condition that",
+      "exactly on the following condition that"
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "20:57"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "06:01"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:19"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "21:30"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Each of these symbolizes as P ↔ Q. The slide's list for the biconditional is: if and only if; exactly in/on the case that; is equivalent to; necessary and sufficient; and \"just in (the) case\", which the slide strikes out with a red X (see the next note).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "20:57"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "21:30"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "22:04"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Just in case\" is never used in this course. It is ambiguous: some people read it as a conditional, some as a biconditional, and the answer depends on background knowledge, which the course avoids.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "21:30"
+      },
+      {
+       "v": "ULnySRIpL3Q",
+       "t": "22:04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s9",
+   "heading": "Only",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Phrases built on \"only\", such as \"only if\", \"only when\" and \"only provided that\", signal a conditional, but in a funny way. They are the most difficult and the most important phrases to master in this unit, so practise them. \"Only one of P or Q\" is a different use of the word: it states exclusive or.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "00:03"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "11:59"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "09:16"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:19"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "04:30"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Only if I see a puppy, then I'm happy. (P = I see a puppy, Q = I'm happy.)",
+     "steps": [
+      "Without the \"only\": \"if I see a puppy then I'm happy\" is P → Q.",
+      "With \"only\" the claim is different. \"If P then Q\" allows other things to lead to Q; \"only if P then Q\" seems to apply a restriction. The lecturer puts this loosely as \"P is the only factor that can lead to Q\"; the exact rule is in the next step.",
+      "Ask what case cannot happen. For \"if P then Q\" it is P true with Q false. For \"only if P then Q\" it is Q occurring although P did not: Q cannot occur without P, so the forbidden assignment is Q true, P false (Q and not P). Forbidding that case is the conditional Q → P."
+     ],
+     "answer": "Q → P",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "00:03"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "00:37"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "01:08"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "01:40"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "02:12"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: \"only if\" changes which case is ruled out; it does not add to the ordinary conditional. The two conditionals are different claims: when P is true and Q is false, P → Q is false and Q → P is true.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "02:12"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Another way to put it: \"only if I see a puppy then I'm happy\" says that P is necessary for Q, and a necessary condition goes in the consequent. So \"only if\" introduces the consequent.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "03:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Working method for conditional phrases such as \"only if\", \"only when\" and \"only provided that\": symbolize the sentence as if the word \"only\" were not there, then put \"only\" back, which swaps the antecedent and the consequent. If you are stuck, ask which case is impossible, or say the sentence out loud. The method does not apply to \"only one of P or Q\", which states exclusive or.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "03:51"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "11:02"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "11:35"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:47"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "09:16"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:19"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "04:30"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Sam only shows up if it isn't raining out. (Y = Sam shows up, Z = it is raining.)",
+     "steps": [
+      "Without \"only\": Sam shows up if it isn't raining out, which is ∼Z → Y.",
+      "Put \"only\" back and swap the two sides."
+     ],
+     "answer": "Y → ∼Z",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:12"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Only when\" and \"only provided that\" work exactly like \"only if\". Example: \"she falls only when she is drunk\" (S = she falls, T = she is drunk) is S → T.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:19"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:51"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "04:30"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Only if\" can open a sentence and be inverted: \"Only if Sarah is in charge of hiring will exactly two of them get an interview\" is (exactly two get an interview) → (Sarah is in charge of hiring). Without the \"only\" it would be the other way round.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "01:43"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "02:16"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This explains \"if and only if\". \"P if and only if Q\" says two things: \"P if Q\" (Q → P) and \"P only if Q\" (P → Q). The conjunction of these two conditionals is the biconditional P ↔ Q.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "04:24"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(Q → P) ∧ (P → Q)"
+     ],
+     "caption": "The slide's chain for \"P if and only if Q\": \"P if Q, and P only if Q\", then Q → P and P → Q, then their conjunction.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "04:24"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ↔ Q"
+     ],
+     "caption": "\"P if and only if Q\" = \"P if Q\" and \"P only if Q\". The lecturer says the combined form is the biconditional P ↔ Q (spoken at 04:24); the slide's chain ends with the conjunction of the two conditionals shown above.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "04:24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s10",
+   "heading": "Three common phrases: not both, neither nor, exclusive or",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "\"Not both P and Q\" rules out exactly one case, the combination case where P and Q are both true. Getting nothing, or just one of the two, is fine. So it is the negation of a conjunction, or equivalently a disjunction of negations.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "05:28"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "06:00"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "06:33"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼(P ∧ Q)",
+      "∼P ∨ ∼Q"
+     ],
+     "caption": "\"Not both P and Q\" (two forms). Brackets are needed when the surrounding connectives would otherwise change the intended grouping, for example to keep ∧ as the main connective of a conjunction. The ∼P ∨ ∼Q form needs none as the consequent of an unbracketed conditional, because the conditional ranks above ∨.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "06:33"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:12"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "04:30"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Neither P nor Q\" means: not P, and not Q. It can also be written as the negation of a disjunction, with the negation on the outside.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "07:05"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "07:38"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼P ∧ ∼Q",
+      "∼(P ∨ Q)"
+     ],
+     "caption": "\"Neither P nor Q\" (two forms).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "07:38"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide's truth table agrees: the two forms of \"not both\" have the same column, and the two forms of \"neither nor\" have the same column. \"Not both\" is false when P and Q are both true. \"Neither nor\" is true only when neither is true.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "08:11"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "P",
+      "Q",
+      "∼(P ∧ Q)",
+      "∼P ∨ ∼Q",
+      "∼(P ∨ Q)",
+      "∼P ∧ ∼Q"
+     ],
+     "rows": [
+      [
+       "T",
+       "T",
+       "F",
+       "F",
+       "F",
+       "F"
+      ],
+      [
+       "T",
+       "F",
+       "T",
+       "T",
+       "F",
+       "F"
+      ],
+      [
+       "F",
+       "T",
+       "T",
+       "T",
+       "F",
+       "F"
+      ],
+      [
+       "F",
+       "F",
+       "T",
+       "T",
+       "T",
+       "T"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "08:11"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Exclusive or. \"You can fly to Montreal or Ottawa\" is just P ∨ Q, because \"or\" is always inclusive. To make an exclusive or, the English must rule out the combined case explicitly: \"P or Q but not both\", \"exactly one of P or Q\", \"only one of P or Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "08:43"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "09:16"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(P ∨ Q) ∧ ∼(P ∧ Q)",
+      "(P ∨ Q) ∧ (∼P ∨ ∼Q)",
+      "(P ∧ ∼Q) ∨ (∼P ∧ Q)",
+      "∼(P ↔ Q)"
+     ],
+     "caption": "Exclusive or (\"P or Q, but not both\", \"exactly one of P or Q\", \"only one of P or Q\"): the slide gives these four forms in two groups. The last, the negation of the biconditional, the lecturer calls a really nice short form that you are always welcome to use. The slide also warns: \"Careful: One of P or Q\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "09:48"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "10:20"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "11:25"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "00:00"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "00:33"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "P",
+      "Q",
+      "(P ∨ Q) ∧ ∼(P ∧ Q)",
+      "∼(P ↔ Q)"
+     ],
+     "rows": [
+      [
+       "T",
+       "T",
+       "F",
+       "F"
+      ],
+      [
+       "T",
+       "F",
+       "T",
+       "T"
+      ],
+      [
+       "F",
+       "T",
+       "T",
+       "T"
+      ],
+      [
+       "F",
+       "F",
+       "F",
+       "F"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "11:25"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Do not rely on \"one of P or Q\" to mean exclusive or: it is unclear whether the joint case is allowed, and the lecturer himself reads it as inclusive. To get an exclusive or, be explicit.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "10:20"
+      },
+      {
+       "v": "T7J2d16Fjm0",
+       "t": "10:52"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s11",
+   "heading": "Logical equivalence and acceptable answers",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Two sentences are logically equivalent if and only if they have the same truth value for every truth value assignment. A truth table can show it. Because of this, two people can symbolize the same sentence differently and both be right.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "00:02"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "00:35"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "But not every equivalent answer is acceptable. The lecturer accepts a logically equivalent answer so long as it still reflects the natural-language sentence. An answer gratuitously padded with repeated pieces is equivalent but is not an acceptable symbolization of \"Jo likes fries but not salad\". The app's drills accept any well-formed answer, using only the scheme's letters, that is logically equivalent to the stored answer; they do not check how closely it follows the English.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "01:09"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "01:41"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "02:15"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ∧ ∼Q",
+      "(P ∧ ∼Q) ∧ (P ∨ (P ∨ (P ∨ P)))"
+     ],
+     "caption": "The slide's example: \"Jo likes fries but not salad\" (P = Jo likes fries, Q = Jo likes salad). The first line is the provided solution and the second is marked \"Unacceptable Solution\": it is logically equivalent, but the slide's rule is \"Must capture the natural language\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "00:35"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "01:09"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "01:41"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "02:15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Standard equivalences mentioned: for ↔, ∧ and ∨ you may swap the two sides (commutative law). The associative law says that for ∧, ∨ and ↔ the two bracketed groupings (φ ∘ ψ) ∘ θ and φ ∘ (ψ ∘ θ) are equivalent: as the lecturer puts it, with a string of things in a row you can change which connective is the main one because it does not matter. The conditional is not in these two laws because its order matters. The lecturer does not recommend memorizing the laws.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "02:47"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:21"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:54"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: the associative law compares two bracketed sentences; a chain still needs brackets. Strings of ∧ or of ∨ may drop them under the right-most rule, but a string of ↔ (or of →) may not: P ↔ Q ↔ R is not well-formed under the course rules (two arrows at the same level; the right-most rule applies only to ands and ors). Write (P ↔ Q) ↔ R or P ↔ (Q ↔ R); the associative law says these two are equivalent.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "08:16"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:21"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Law (slide title)",
+      "Schema on the slide"
+     ],
+     "rows": [
+      [
+       "Commutative law for ∧, ∨ and ↔",
+       "(φ ∧ ψ) ↔ (ψ ∧ φ); (φ ∨ ψ) ↔ (ψ ∨ φ); (φ ↔ ψ) ↔ (ψ ↔ φ)"
+      ],
+      [
+       "Associative law for ∧, ∨ and ↔",
+       "((φ ∧ ψ) ∧ θ) ↔ (φ ∧ (ψ ∧ θ)); ((φ ∨ ψ) ∨ θ) ↔ (φ ∨ (ψ ∨ θ)); ((φ ↔ ψ) ↔ θ) ↔ (φ ↔ (ψ ↔ θ))"
+      ],
+      [
+       "Distribution law of → over ∧ and ∨",
+       "(φ → (ψ ∨ θ)) ↔ ((φ → ψ) ∨ (φ → θ)); (φ → (ψ ∧ θ)) ↔ ((φ → ψ) ∧ (φ → θ))"
+      ],
+      [
+       "Double negation",
+       "φ ↔ ∼∼φ"
+      ],
+      [
+       "Contrapositive/Transposition",
+       "(φ → ψ) ↔ (∼ψ → ∼φ)"
+      ],
+      [
+       "Exportation",
+       "((φ ∧ ψ) → θ) ↔ (φ → (ψ → θ))"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "02:47"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:21"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:54"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:26"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:59"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "05:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Double negation: ∼∼P is equivalent to P, and a double-negated answer would be okay in most cases.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:26"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "01:35"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P → Q",
+      "∼Q → ∼P"
+     ],
+     "caption": "Contrapositive (also called transposition): a conditional is equivalent to the conditional with the two sides swapped and both negated. The slide writes it as (φ → ψ) ↔ (∼ψ → ∼φ).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:59"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Distribution law of → over ∧ and ∨: a conditional whose consequent is a disjunction can be broken up into two conditionals joined by a disjunction, and the same holds for a conjunction. The slide's schemas are in the table of laws above.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "03:54"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Exportation: a conjunction in the antecedent of a conditional can be broken up into a series of conditionals. \"Being rested and alert is sufficient for passing the test\" (X = one is rested, Y = one is alert, Z = one passes the test) is X ∧ Y → Z. Exportation says this can also be thought of as \"if I'm rested then if I'm alert then I pass\", and, because X ∧ Y is equivalent to Y ∧ X, as Y → (X → Z).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "05:32"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "06:06"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "06:37"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "07:11"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "X ∧ Y → Z",
+      "X → (Y → Z)",
+      "Y → (X → Z)"
+     ],
+     "caption": "Exportation: these three are equivalent. The slide writes the first as X∧Y→Z, with no brackets, as shown here; the other two are as on the slide.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "06:06"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "06:37"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "07:11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s12",
+   "heading": "Symbolization strategies and a worked example",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Identify the main connective.",
+      "Paraphrase.",
+      "Break things up.",
+      "Evaluate the cases (what is the antecedent, what is the consequent).",
+      "Go with your instincts: you only need an answer that is logically equivalent and captures the natural-language meaning, not an exact match to the lecturer's solution."
+     ],
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "07:11"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "07:44"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "08:15"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Assuming that I'm neither in a hurry nor hungry, only if I haven't had coffee do I bump into things. (Slide scheme: Q = I'm in a hurry, R = I'm hungry, S = I had coffee, T = I bump into things.)",
+     "steps": [
+      "Main connective: the comma, paired with \"assuming that\", which introduces an antecedent. So the first part is the antecedent and the rest is the consequent.",
+      "\"Neither in a hurry nor hungry\" is the neither-nor form: ∼(Q ∨ R).",
+      "Consequent: \"only if I haven't had coffee do I bump into things\". \"Do I\" is the then-marker. The two parts are ∼S (haven't had coffee) and T (bump into things).",
+      "Without \"only\": if ∼S then T, that is ∼S → T. Put \"only\" back, which swaps the sides: T → ∼S.",
+      "Check that the main connective is the conditional found from \"assuming that\" and the comma."
+     ],
+     "answer": "∼(Q ∨ R) → (T → ∼S). The slide also shows the equivalent (∼Q ∧ ∼R) → (S → ∼T): the other neither-nor form for the antecedent and the contrapositive of the consequent.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "08:15"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "08:49"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "09:23"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "09:57"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "10:31"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "11:02"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "11:35"
+      },
+      {
+       "v": "Ih_zH2_AWVc",
+       "t": "12:08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s13",
+   "heading": "Quantities of two and three statements",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Quantities are the possible outcomes of a collection of events. The method is to think in terms of the cases allowed and the cases ruled out. Either list the allowed cases joined by ∨, or negate the ruled-out cases. Several routes are fine: choose the one that makes most sense to you, and take care with brackets and with whether to join with ∧ or ∨.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "00:03"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:22"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:55"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Two statements (P = the Raptors win, Q = the Leafs win) give four outcomes: neither, both, or exactly one (two cases).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "00:03"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "02:18"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Quantity (two statements)",
+      "Symbolization"
+     ],
+     "rows": [
+      [
+       "neither / none",
+       "∼P ∧ ∼Q, or ∼(P ∨ Q)"
+      ],
+      [
+       "both",
+       "P ∧ Q"
+      ],
+      [
+       "exactly one",
+       "(P ∧ ∼Q) ∨ (Q ∧ ∼P), or (P ∨ Q) ∧ ∼(P ∧ Q)"
+      ],
+      [
+       "at most one",
+       "∼(P ∧ Q) (rule out the both case; spoken at 03:23, the slide shows \"Not All (Both)\" without the formula); or none-or-exactly-one, ∼(P ∨ Q) joined by ∨ to the exactly-one formula (slide)"
+      ]
+     ],
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "00:36"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "01:09"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "01:44"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "02:50"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "03:23"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "\"Exactly one\" of two is the same thing as the exclusive or. \"At most one\" allows none or exactly one, and rules out only the case where both obtain.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "01:44"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "02:50"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "03:23"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For three statements P, Q, R the lecturer stops at three because longer lists become unwieldy; the method extends to any number.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "03:56"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "04:30"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ∧ Q ∧ R"
+     ],
+     "caption": "All of P, Q, R. Spoken at 05:02; the slide for this case is not in the sampled frames.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "05:02"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "P ∨ Q ∨ R"
+     ],
+     "caption": "At least one of P, Q, R: just a disjunction. Spoken at 05:02 to 05:35; the slide for this case is not in the sampled frames.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "05:02"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "05:35"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼P ∧ ∼Q ∧ ∼R",
+      "∼(P ∨ Q ∨ R)"
+     ],
+     "caption": "None of P, Q, R: list the negations, or negate \"at least one\" (both forms are on the slide).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "05:02"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q)"
+     ],
+     "caption": "At least two of P, Q, R: list the pairs. Because ∨ is inclusive, the all-three case is already covered; adding the disjunct \"P ∧ Q ∧ R\" is redundant but not wrong.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "05:35"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "06:08"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "06:41"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "07:15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "At least two, second method: state the explicit cases (P and Q but not R, P and R but not Q, and so on). Then you must also add the all-three case, because each of these explicit exactly-two cases contains a negated letter, so when P, Q and R are all true every one of the cases is false.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "07:15"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "07:50"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(P ∧ ∼Q ∧ ∼R) ∨ (∼P ∧ Q ∧ ∼R) ∨ (∼P ∧ ∼Q ∧ R)"
+     ],
+     "caption": "Exactly one of P, Q, R: three cases, each with the other two letters negated. There is no need to add \"and not at least two\", because the disjuncts already rule each other out; adding it is allowed.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "08:24"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "08:57"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "09:29"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:04"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "((P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q)) ∧ ∼(P ∧ Q ∧ R)"
+     ],
+     "caption": "Exactly two of P, Q, R as \"at least two but not all\" (\"but\" is a conjunction). Assembled from the slide's two pieces, (P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q) and ∼(P ∧ Q ∧ R), and the spoken \"but\" (11:11); the slide does not print the whole conjunction as one formula.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:37"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "11:11"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(P ∧ Q ∧ ∼R) ∨ (P ∧ ∼Q ∧ R) ∨ (∼P ∧ Q ∧ R)"
+     ],
+     "caption": "Exactly two of P, Q, R by explicit cases, each with the third letter negated, as on the slide (f_022).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:04"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:37"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "02:16"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "02:52"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Exactly two: the slide gives the three explicit cases, each with the third letter negated, and also \"at least two but not all\": the pairs (P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q) together with ∼(P ∧ Q ∧ R) (the green arrow goes from \"not\" to ∼(P ∧ Q ∧ R)). The bare pairs alone are not exactly two, because they are also true when all three hold.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:04"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "10:37"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "11:11"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "At most one of P, Q, R: allow none or exactly one (a disjunction of the two), or rule out the cases that cannot happen, which are exactly two and all three, that is \"at least two\". So it is the negation of \"at least two\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "11:44"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:17"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:49"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼((P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q))"
+     ],
+     "caption": "At most one of P, Q, R: not at least two (spoken at 12:17; the slide's \"Cases Ruled Out\" is \"At Least Two\"). The slide writes this negated formula as the consequent of its translation exercise, with R ∧ Q as here.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:17"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:49"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "15:34"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(∼P ∧ ∼Q ∧ ∼R) ∨ ((P ∧ ∼Q ∧ ∼R) ∨ (∼P ∧ Q ∧ ∼R) ∨ (∼P ∧ ∼Q ∧ R))"
+     ],
+     "caption": "At most one of P, Q, R, the slide's \"Cases Allowed\": none, or exactly one. The slide stacks the two lines with a green ∨ between them; they are joined on one line here, with each line's brackets kept. The slide's \"Cases Ruled Out\" is \"At Least Two\".",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "11:44"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:17"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "At most two of P, Q, R: allow none, exactly one, or exactly two; or, faster, notice that the only ruled-out case is that all three are true, so put a negation in front of the conjunction. You can then have none, one or two, but not all.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:49"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:22"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "07:09"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼(P ∧ Q ∧ R)"
+     ],
+     "caption": "At most two of P, Q, R: rule out all three. Spoken at 13:22; the slide with this formula is not in the sampled frames. A written instance with other letters is in the grad-school example, ∼(Q ∧ R ∧ S) (1ofC-lxFOO0 f_016).",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:22"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "07:09"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(∼P ∧ ∼Q ∧ ∼R) ∨ ((P ∧ ∼Q ∧ ∼R) ∨ (∼P ∧ Q ∧ ∼R) ∨ (∼P ∧ ∼Q ∧ R)) ∨ ((P ∧ Q ∧ ∼R) ∨ (P ∧ ∼Q ∧ R) ∨ (∼P ∧ Q ∧ R))"
+     ],
+     "caption": "At most two of P, Q, R, the slide's \"Cases Allowed\": none, exactly one, or exactly two. The slide stacks the three lines with green ∨ lines between them; they are joined on one line here, with each line's brackets kept. This is equivalent to ∼(P ∧ Q ∧ R) above.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "12:49"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:22"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide's tips for numerical quantities: identify the allowed cases and the ruled-out cases in terms of exact cases; symbolize the simpler version; use meaning to help you; be careful with parentheses and with whether the connectives are ∧ or ∨.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:22"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "13:55"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s14",
+   "heading": "Translating symbolic sentences into English",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Translation works both ways. Given a symbolic sentence, read off its logical form. The slide's example is ∼(X ∨ Y) → ∼((P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q)). The antecedent is the neither-nor form of X and Y, and the consequent is the negation of \"at least two of P, Q, R\", that is, \"at most one\". The slide asks \"Where's the abbreviation scheme?\" (there is none) and says to focus on the logical meaning and the logical form.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "14:28"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "15:00"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "15:34"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "16:07"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "∼(X ∨ Y) → ∼((P ∧ Q) ∨ (P ∧ R) ∨ (R ∧ Q))"
+     ],
+     "caption": "The slide's translation exercise.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "14:28"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "15:00"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The result is a rough \"English logic mashup\": if neither X nor Y then at most one of P, Q, and R. The slide adds the equivalent wording \"Only if at most one of P, Q, and R will it be the case that none of X or Y.\" With an abbreviation scheme, substitute the English statements for the letters.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "16:07"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "16:39"
+      },
+      {
+       "v": "lLQrr_lYtA8",
+       "t": "17:12"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The test-question video has a similar translation page. Scheme: P = Becky is sad, Q = Scott is doing construction, R = Aiden goes to school, S = Maya eats her dinner, T = Becky is tired. The formula is (Q ∧ ∼R) ∨ (Q ∧ ∼S) ∨ (∼R ∧ ∼S) → ∼(P ∨ T). On the board the lecturer circles ∼(P ∨ T) and writes \"Neither nor\" for it, and writes \"At least two of Q, ∼R, ∼S\" under the antecedent; he does not write out the English.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "06:12"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "06:45"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "07:19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s15",
+   "heading": "Ambiguity and the semicolon",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "A sentence is ambiguous, for the purposes of this course, if at least two logical connectives could be the main connective, so that you would not be wrong either way. The competing main connectives can occur in the whole sentence or inside one of its clauses: in the lecture's second example a semicolon settles the overall main connective, but the right-hand side is still ambiguous. This is typically caused by a lack of punctuation. The lecturer says he would never ask an ambiguous question without telling you that it is ambiguous.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "00:35"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "05:36"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "It is not the case that Keegan passes if he doesn't study.",
+     "steps": [
+      "Letters (S = he studies, P = Keegan passes): the second negation clearly modifies the study clause.",
+      "Reading 1: the first negation modifies only \"Keegan passes\". Then the conditional is the main connective.",
+      "Reading 2: the first negation modifies the whole conditional. Then the negation is the main connective."
+     ],
+     "answer": "Reading 1: ∼S → ∼P. Reading 2: ∼(∼S → P). A truth table shows they are not logically equivalent, so these are two genuinely different readings.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "00:35"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "01:06"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "01:39"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "02:13"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: in the truth table on the slide, the column headed ∼(∼S → P) shows T, T, T, F, which are the values of ∼S → P (without the outer negation). ∼(∼S → P) is F, F, F, T. The column headed ∼S → ∼P (T, F, T, T) is correct. The two sentences are still not logically equivalent: with the correct column they differ on the first and third rows instead of the second and fourth (the rows the slide marks in red).",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Symbolize in two ways: It is not the case that Sarah is the boss and she is in charge of hiring. (Y = Sarah is the boss, X = she is in charge of hiring.)",
+     "steps": [
+      "Reading 1: the negation modifies only \"Sarah is the boss\"; the conjunction is main.",
+      "Reading 2: the negation modifies the whole conjunction; the negation is main."
+     ],
+     "answer": "∼Y ∧ X and ∼(Y ∧ X)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:37"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "06:12"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Other ambiguous patterns have two bracketings each: \"P or Q and S\", \"if P then Q and R\", \"not P and Q\". Commas can disambiguate them, but English does not always allow a comma. In ordinary English \"not P and Q\" can seem ambiguous. The lecturer's own convention settles it: \"not both P and Q\" has the negation as the main connective, and \"not P and Q\" attaches the \"not\" to P only.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "03:21"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "03:56"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "04:28"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A semicolon marks the dominant (main) connective in the compound sentences the lecturer discusses, normally a conjunction. \"P or Q; but X or Y.\" is (P ∨ Q) ∧ (X ∨ Y). A semicolon does not solve everything: in \"P, Q, or R; however, if X then Y and Z.\" the main connective is the conjunction, but the right side is still ambiguous. A semicolon dominates other commas in the sentence.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "05:00"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "05:36"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "04:27"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Comma plus \"but\", or comma plus \"however\", marks a conjunction as the main connective.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "00:36"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "00:01"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "With no comma, read the sentence aloud and listen for where you naturally pause. In the lecture's example the natural pause came right before \"only if\", which pointed to that connective as the main one. Treat the pause as a clue about grouping, not as a proof.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "00:00"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "00:32"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s16",
+   "heading": "Restrictive and non-restrictive clauses",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "\"Cats that scratch terrify me\" and \"cats, which scratch, terrify me\" differ in meaning. A restrictive clause (introduced by \"that\", and also by who, whom, whose) makes a claim about a subset of the main group: here only the cats that happen to scratch. A non-restrictive clause (introduced by \"which\", and also by who, whom, whose, set off by commas) makes an additional claim about the whole main group.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "06:10"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "06:43"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "07:16"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "08:54"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "10:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Rely on the commas: comma which, comma who, comma whom, comma whose means a non-restrictive clause. The lecturer will not use ungrammatical sentences where the commas are missing.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "09:28"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "10:00"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "10:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The slide's warning pairs \"Philosophy which is interesting is fun\" with \"Philosophy, which is interesting, is fun\". The lecturer says the commas are what matter, that the first sentence is grammatically doubtful and misleading about whether it is restrictive, and that he will not use sentences like it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "09:28"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "10:00"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "10:32"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A non-restrictive clause is symbolized with a conjunction: take the clause out, symbolize it separately, and join it with ∧ to the rest of the sentence, symbolized without the clause. \"Dogs, who are cuddly, make great pets\" (the commas mark the clause as non-restrictive) says two things: dogs make great pets (P) and dogs are cuddly (Q), so P ∧ Q. A string of such clauses uses ∧ repeatedly.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "08:54"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "03:20"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "04:58"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A \"who\" clause refers to the noun phrase it modifies. In the frosh example the lecturer says the who is \"referring to the subject right before it\", the frosh (04:59), so the clause is about the frosh. A scheme may contain letters that the sentence does not need: use only the letters the sentence requires.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "04:59"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "07:13"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "07:45"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Restrictive clauses cannot be properly symbolized yet; that needs the tools of Unit 5.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "08:20"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "01:07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s17",
+   "heading": "Reference phrases",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Reference phrases point back to something said earlier in the English. \"The first\", \"the second\", \"the third\" pick out items in a list just given. \"The former\" and \"the latter\" pick out the first and last thing mentioned (by convention used with two options, but not strictly only then).",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "11:05"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "11:37"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "12:08"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Two more reference examples from the slide. \"P, Q, and R; but if the first happens, then Z\" is (P ∧ Q ∧ R) ∧ (P → Z), because \"the first\" is P. \"P and Q; but only if the former will Z\" is (P ∧ Q) ∧ (Z → P): \"the former\" is the first thing mentioned, and \"only if\" swaps the sides of the conditional. The slide also has a \"latter\" version but writes no symbolization for it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "11:05"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "11:37"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "12:08"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "12:41"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "For \"in that case\", \"it\", \"which\" and similar words, look at the English, not at the partial symbolization you have started. \"In that case\" refers to the last case or condition clause stated in the English before it. \"The former\" is the first English alternative: in the grad-school example (\"One can go to grad school or not, but doing the former ...\") it is \"can go to grad school\" (the lecturer's words, 06:36), not the negated form.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "13:50"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "14:22"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "01:44"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "06:36"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "03:20"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "I'll feel better if I take a nap, and in that case I'll go for a walk. (P = I take a nap, Q = I feel better, R = I go for a walk.)",
+     "steps": [
+      "\"I'll feel better if I take a nap\" is a conditional with the nap as antecedent: P → Q.",
+      "\"And\" is a conjunction.",
+      "\"In that case\" means \"if something then R\". The last thing stated in the English before it is \"I take a nap\", so the something is P: P → R."
+     ],
+     "answer": "(P → Q) ∧ (P → R). On the slide the first conjunct is written, followed by the skeleton (P → Q) ∧ (? → R), the candidates (Q → R), (P → R), ((P → Q) → R) and the rule \"In that case refers to the last case stated in English\"; the final form with P → R is spoken only (a faint box round (P → R) appears at the end).",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "JQMmfGokL5g",
+       "t": "12:41"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "13:16"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "13:50"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "14:22"
+      },
+      {
+       "v": "JQMmfGokL5g",
+       "t": "14:55"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s18",
+   "heading": "Worked test questions",
+   "blocks": [
+    {
+     "type": "example",
+     "prompt": "If determinism is true, then neither am I free nor does God exist. (U = determinism is true, V = I am free, Q = God exists.)",
+     "steps": [
+      "The comma and the if-then make the conditional the main connective.",
+      "\"Neither ... nor\" has two forms: ∼(V ∨ Q) or ∼V ∧ ∼Q.",
+      "The lecturer says brackets round the consequent are not strictly needed, because in informal notation the conditional dominates the other connectives, and that \"it doesn't hurt\" to put them in (04:30). That advice is loose; the app note below says what the course syntax allows."
+     ],
+     "answer": "U → ∼(V ∨ Q), or U → (∼V ∧ ∼Q). These standalone forms are the app's normalized readings: the board writes \"U →\" and then the two forms stacked on two lines inside one large pair of brackets, and does not write either form as a standalone formula.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "03:22"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "03:57"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "04:30"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:20"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: on the board (WJ9ih54ia2I f_011, about 05:00) one large pair of brackets is drawn round the two stacked alternatives ∼(V ∨ Q) and ∼V ∧ ∼Q, to show \"either of these\" as the consequent. That is a visual grouping of two alternatives, not a sentence of the course syntax. The lecturer's remark (04:30) that brackets round the consequent \"doesn't hurt\" is loose: under the course syntax a pair of brackets directly round a negation is not allowed, so U → (∼(V ∨ Q)) is not well-formed (the app parser rejects it), while U → ∼(V ∨ Q) and U → (∼V ∧ ∼Q) are well-formed. In your answer write one form only. The standalone forms in the example above are the app's normalized readings of the board.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "04:30"
+      },
+      {
+       "v": "WJ9ih54ia2I",
+       "t": "05:02"
+      },
+      {
+       "v": "2iTh4IL1ahk",
+       "t": "14:20"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Exactly one of Tyson and Chandler likes cheese.",
+     "steps": [
+      "\"Exactly one\" means one or the other but not both: P ∨ Q together with \"not both\".",
+      "Or state the cases: Tyson likes cheese and Chandler doesn't, or Chandler likes cheese and Tyson doesn't."
+     ],
+     "answer": "(P ∨ Q) ∧ ∼(P ∧ Q), or (P ∧ ∼Q) ∨ (Q ∧ ∼P). The board prints the scheme (P = Tyson likes cheese, Q = Chandler likes cheese) and writes the first formula in full. The second is cut off in the sampled frame after \"(P ∧ ∼Q) ∨ (\" and is completed here from the narration (00:33: Tyson likes cheese and Chandler doesn't, or Chandler likes cheese and Tyson doesn't).",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "00:00"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "00:33"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Notwithstanding the fact that not both Sam and Tim can attend the meeting, Sam only shows up if isn't raining out. (X = Sam can attend, W = Tim can attend, Y = Sam shows up, Z = it is raining.)",
+     "steps": [
+      "\"Notwithstanding the fact that\" just means \"and\", and since it opens the sentence the comma marks the main break: the conjunction is main.",
+      "First clause, not both: ∼(X ∧ W).",
+      "Second clause: without \"only\", ∼Z → Y; with \"only\", Y → ∼Z.",
+      "Brackets keep the \"and\" as the main connective."
+     ],
+     "answer": "∼(X ∧ W) ∧ (Y → ∼Z). Assembled: the board shows ∼(X ∧ W) (with (∼X ∨ ∼W) as the alternative), a large ∧ and a boxed Y → ∼Z separately; the whole string is not written out. The board's sentence reads \"if isn't raining out\", without \"it\"; the lecturer reads it aloud as \"if it isn't raining out\".",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "01:07"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "01:39"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:12"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "02:47"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "You can dine at Alo exactly on the condition that you make a reservation, unless you know the chef. (S = you can dine at Alo, T = you make a reservation, W = you know the chef.)",
+     "steps": [
+      "\"Exactly on the condition that\" is a biconditional.",
+      "The comma means the biconditional stops there: it is one side of the \"unless\".",
+      "\"Unless\" is the main connective; the easiest form is the disjunction."
+     ],
+     "answer": "(S ↔ T) ∨ W. Brackets are needed to keep the \"unless\" as the main connective. The if-not-one-then-the-other form ∼W → (S ↔ T) is also acceptable.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "03:21"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "03:53"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "04:26"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "For Don to get the job it is sufficient that he gets an interview, however he won't get an interview. (Q = Don gets the job, P = Don gets an interview.)",
+     "steps": [
+      "\"However\" is a conjunction, and the comma marks the main break, so the conjunction is main.",
+      "\"Sufficient\" introduces the antecedent: the interview is sufficient for the job, so P → Q.",
+      "The second part is ∼P."
+     ],
+     "answer": "(P → Q) ∧ ∼P. Completed from narration: in the sampled frames the board stops at \"( P → Q\"; the brackets, the ∧ and ∼P are given in the narration (00:36, 01:09).",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "00:01"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "00:36"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "01:09"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Rosie will get an interview exactly on the condition that not both Martha and Don get an interview, although Rosie will get the job only provided that Sarah is not the boss. (R = Rosie gets an interview, T = Martha gets an interview, P = Don gets an interview, S = Rosie gets the job, Y = Sarah is the boss.)",
+     "steps": [
+      "\"Although\" with its comma makes the conjunction main. Symbolize each conjunct separately.",
+      "Left: biconditional with a not-both on the right: R ↔ ∼(T ∧ P). The board writes the not-both part twice, stacked inside one pair of tall brackets: ∼(T ∧ P) and ∼T ∨ ∼P.",
+      "Right: without \"only\", ∼Y → S; with \"only provided that\", S → ∼Y."
+     ],
+     "answer": "(R ↔ ∼(T ∧ P)) ∧ (S → ∼Y). Reconstructed from the board's pieces and the narration: in the sampled frames the board shows the stacked left conjunct, a large ∧ and S → ∼Y, with no brackets round S → ∼Y (see the slide note below). The slide prints \"Sara\" in this problem and \"Sarah\" in its scheme and in problems 2 and 5; the app writes Sarah throughout.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "02:52"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "03:24"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "03:57"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "04:30"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Slide note: in the last sampled frame of this problem (60QPd5TSqvg f_011, 05:00) the board reads ( R ↔ ∼(T ∧ P) / ∼T ∨ ∼P ) ∧ S → ∼Y, where the slash means two alternatives stacked on two lines inside one pair of tall brackets, and S → ∼Y has no brackets round it. The lecturer says he puts brackets round the conjuncts so that the ∧ stays the main connective (\"I put those in Brackets to preserve the and as the main connective\"); those brackets are absent in the sampled frames, which cannot show whether they were added later. Under the course's informal notation → ranks above ∧, so the string as drawn has → as its main connective, which is a different sentence: with the left conjunct false and S false, the unbracketed reading is true while the intended conjunction is false. The intended form, used in the answer above, is (R ↔ ∼(T ∧ P)) ∧ (S → ∼Y). The same omission appears in the sampled final frame of the Jane problem below.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "60QPd5TSqvg",
+       "t": "04:30"
+      },
+      {
+       "v": "60QPd5TSqvg",
+       "t": "05:05"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "One can go to grad school or not, but doing the former means you have at most two of good grades, social life or enough sleep. (P = one goes to grad school, Q = one has good grades, R = one has a social life, S = one gets enough sleep.)",
+     "steps": [
+      "The comma plus \"but\" marks a conjunction as the main connective.",
+      "Left: \"one can go to grad school or not\". The lecturer restates it as \"one goes to grad school or not\" (06:04), which is P ∨ ∼P.",
+      "\"The former\" refers to the English clause: going to grad school, P.",
+      "\"Doing the former means ...\" is a conditional. \"At most two of three\" is ∼(Q ∧ R ∧ S)."
+     ],
+     "answer": "(P ∨ ∼P) ∧ (P → ∼(Q ∧ R ∧ S))",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "05:30"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "06:04"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "06:36"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "07:09"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "07:40"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note on \"can go\": the board sentence says \"One can go to grad school or not\" (ability), but its scheme says P = \"one goes to grad school\" (attendance), and the lecturer moves between the two at 06:04 and 06:36. The answer above symbolizes the attendance reading: \"One either goes to grad school or doesn't\" is P ∨ ∼P, and \"doing the former\" is going to grad school. Whether someone can go and whether they do go can differ, so the answer is for the sentence as the scheme adapts it.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "06:04"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "06:36"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Although Pam plays either left wing, right wing or goalie, only if she's the second of these will she score. (P = Pam plays left wing, Q = Pam plays right wing, R = Pam plays goalie, Z = Pam scores.)",
+     "steps": [
+      "\"Although\" with its comma makes the conjunction main.",
+      "\"The second of these\" is the second item in the list, right wing, Q.",
+      "Without \"only\": Q → Z. With \"only\": Z → Q.",
+      "\"Either left wing, right wing or goalie\" is an inclusive disjunction."
+     ],
+     "answer": "(P ∨ Q ∨ R) ∧ (Z → Q), as written on the board.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "07:45"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "08:17"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "08:48"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "09:23"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "09:58"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Jane doesn't buy both popcorn and candy unless it's a cheat day, but only when it's not will she work out. (P = Jane buys popcorn, Q = Jane buys candy, R = it is a cheat day, S = Jane works out.)",
+     "steps": [
+      "The comma plus \"but\" makes the conjunction the main connective.",
+      "Left: \"doesn't buy both ... unless it's a cheat day\". Not both is ∼(P ∧ Q) (the board also writes ∼P ∨ ∼Q), and \"unless\" is a disjunction with R: ∼(P ∧ Q) ∨ R, bracketed so that the ∧ stays main.",
+      "Right: \"it\" is a reference word that points back to the last clause, the cheat day, so \"when it's not\" is ∼R. Without \"only\": ∼R → S. With \"only when\", the sides swap: S → ∼R."
+     ],
+     "answer": "(∼(P ∧ Q) ∨ R) ∧ (S → ∼R). Reconstructed from the board's pieces and the narration. The board writes the not-both part twice (∼(P ∧ Q) ∨ R, and beneath it ( ∼P ∨ ∼Q )) and writes the last line as ( ∼(P ∧ Q) ∨ R ) ∧ S → ∼R, with no brackets round S → ∼R in the sampled frames (see the slide note above). The lecturer says he puts brackets up (01:44, 02:16) to keep the ∧ main.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "00:36"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "01:09"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "01:44"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "02:16"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "If it's a Monday, which is enough for Rosie to be sad, or a Tuesday, which is required for Shannon to be sad, then neither Rosie nor Shannon have the day off. (P = it is Monday, Q = it is Tuesday, R = Rosie is sad, S = Shannon is sad, X = Rosie has the day off, Y = Shannon has the day off.)",
+     "steps": [
+      "Each \", which ...\" clause is non-restrictive, so it is pulled out as its own conjunct.",
+      "\"Is enough for Rosie to be sad\" is sufficient: Monday is the antecedent, P → R.",
+      "\"Is required for Shannon to be sad\" is necessary: Shannon's being sad is the antecedent, S → Q.",
+      "What is left is \"If Monday or Tuesday, then neither Rosie nor Shannon have the day off\": P ∨ Q → ∼(X ∨ Y)."
+     ],
+     "answer": "(P → R) ∧ (S → Q) ∧ (P ∨ Q → ∼(X ∨ Y)). On the board the last conjunct has tall brackets round it; the lecturer starts the alternative ∼X ∧ ∼Y under it but does not finish it.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "02:48"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "03:20"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "03:55"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "04:26"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "04:58"
+      },
+      {
+       "v": "1ofC-lxFOO0",
+       "t": "05:30"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Neither frosh, who aren't both mentally and physically ready for school, nor faculty enjoy Frosh Week; however, frosh leaders do. (P = frosh enjoy Frosh Week, Q = faculty enjoy it, R = leaders enjoy it, S = frosh are mentally ready, T = frosh are physically ready; W, X, Y, Z are the same readiness facts for faculty and leaders.)",
+     "steps": [
+      "\"; however,\" is a conjunction and the semicolon marks it as the main break of the sentence: the left part is \"Neither frosh, who ..., nor faculty enjoy Frosh Week\", the right part is \"frosh leaders do\".",
+      "The non-restrictive clause \"who aren't both mentally and physically ready\" is about the frosh only: ∼(S ∧ T) (the board also writes ∼S ∨ ∼T).",
+      "\"Neither frosh nor faculty enjoy\": ∼(P ∨ Q) (the board also writes ∼P ∧ ∼Q). Leaders enjoying it is R.",
+      "W, X, Y and Z are unused: the clause does not apply to faculty or leaders."
+     ],
+     "answer": "∼(S ∧ T) ∧ (∼(P ∨ Q) ∧ R), exactly as the board groups it. This groups the readiness claim against everything else. Following the semicolon's break instead gives (∼(S ∧ T) ∧ ∼(P ∨ Q)) ∧ R. The two groupings are equivalent, because in a string of ands the grouping does not matter (the lecturer says so at 06:40); the board's grouping is an equivalent regrouping of the semicolon structure.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "auPi_iWb9t8",
+       "t": "03:52"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "04:27"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "04:59"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "05:32"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "06:04"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "06:40"
+      },
+      {
+       "v": "auPi_iWb9t8",
+       "t": "07:13"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "If exercise and eating healthy are necessary for a long life, then at least one of Rikki, Bill, and Dennis will live long only if a miracle occurs. (P = one exercises, Q = one eats healthy, R = one has a long life, W = Rikki will live long, X = Bill will live long, Y = Dennis will live long, Z = a miracle occurs.)",
+     "steps": [
+      "The comma and the if-then make the conditional the main connective.",
+      "Antecedent: joint necessary conditions go together in the consequent: R → (P ∧ Q).",
+      "Consequent: \"at least one of the three\" is W ∨ X ∨ Y. Without \"only\" the miracle would be the antecedent (Z → ...); with \"only if\" the sides swap: (W ∨ X ∨ Y) → Z. The board shows a crossed-out attempt that began Z →."
+     ],
+     "answer": "(R → P ∧ Q) → ((W ∨ X ∨ Y) → Z)",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "04:58"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "05:31"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "06:04"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Unless Belinda neither eats nor drinks, she will give up exactly on the following condition: that she falls only when she is drunk. (P = Belinda eats, Q = Belinda drinks, R = Belinda will give up, S = Belinda falls, T = Belinda is drunk.)",
+     "steps": [
+      "\"Unless\" is the main connective and is written as a disjunction.",
+      "Its first part is \"Belinda neither eats nor drinks\": ∼(P ∨ Q) (the board also writes ∼P ∧ ∼Q).",
+      "Its second part is a biconditional (\"exactly on the following condition\"): R ↔ (...).",
+      "\"She falls only when she is drunk\": without \"only\" it is T → S, with \"only when\" it is S → T. The board writes S → T in a box and crosses out T → S."
+     ],
+     "answer": "∼(P ∨ Q) ∨ (R ↔ (S → T))",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "06:39"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "07:12"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "07:46"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:19"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "08:51"
+      },
+      {
+       "v": "KGuO3cBFBsw",
+       "t": "09:24"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Even though Rosie likes coffee, she won't order 2 unless she's on vacation. (P = Rosie likes coffee, Q = Rosie is on vacation, R = Rosie will order 2 coffees.)",
+     "steps": [
+      "\"Even though\" opens the sentence and the comma marks the break, so the conjunction is the main connective.",
+      "The second part is \"∼R unless Q\". \"Unless\" is a disjunction, or one of its equivalent conditional forms.",
+      "The board lists three forms for the unless part: ∼R ∨ Q, ∼Q → ∼R and R → Q."
+     ],
+     "answer": "P ∧ (∼R ∨ Q), or with either of the other two forms in place of ∼R ∨ Q. The board writes P ∧ ( ∼R unless Q ) and the three forms separately; the lecturer says the answer is P and one of these three forms, but the combined string is not written out.",
+     "source": "lecture",
+     "certainty": "inferred",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "00:01"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "00:33"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "01:04"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Sally will be on time only if neither Joe nor Kelly will be late. (Assume that if you are not on time then you are late.) (P = Sally will be on time, Q = Joe will be on time, R = Kelly will be on time.)",
+     "steps": [
+      "Without \"only\": Sally is on time if neither Joe nor Kelly is late. With \"only if\" the sides swap, so P is the antecedent: P → (...).",
+      "The lecturer reads the note as: to be late is really the negation of being on time (02:39). So \"neither Joe nor Kelly will be late\" becomes \"neither Joe nor Kelly is not on time\": ∼(∼Q ∨ ∼R).",
+      "The board lists three ways to write the neither-nor part: ∼(∼Q ∨ ∼R), ∼∼Q ∧ ∼∼R and Q ∧ R (all equivalent). The lecturer crosses out the reversed conditional, boxes P → ... and writes P → ∼(∼Q ∨ ∼R)."
+     ],
+     "answer": "P → ∼(∼Q ∨ ∼R), as the board writes it. It is a correct symbolization only on the app's assumption, stated in the app note below, that a person is late if and only if they are not on time; the board prints just one direction of that assumption.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "01:35"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "02:08"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "02:39"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "03:14"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "03:46"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note on the assumption: the board prints only one direction, \"if you are not on time then you are late\". Reading \"late\" as exactly \"not on time\" needs the other direction too, which the board does not print. Assume, as the app does, that a person is late if and only if they are not on time. Without it, a person could be both on time and late: if Sally, Joe and Kelly are all on time but Joe is also late, then P → ∼(∼Q ∨ ∼R) (and P → (Q ∧ R)) is true while the English conditional is false. With the if-and-only-if assumption, \"Joe will be late\" is ∼Q and \"Kelly will be late\" is ∼R, and the board's answer is a correct symbolization.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "02:39"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "At least two of Max, Josh, and Atziri showing up is sufficient for Yi to start the game. (W = Max shows up, X = Josh shows up, Y = Atziri shows up, Z = Yi starts the game.)",
+     "steps": [
+      "\"Is sufficient for\" makes the conditional the main connective, with the sufficient condition as the antecedent.",
+      "\"At least two of three\" is the three pairs joined by ∨."
+     ],
+     "answer": "(W ∧ X) ∨ (W ∧ Y) ∨ (X ∧ Y) → Z. The board writes it with no brackets round the disjunction: under the informal notation → ranks above ∨, so the conditional is still the main connective.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "04:20"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "04:55"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "05:29"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Tiff won't play both ultimate frisbee and soccer exactly on the condition that she isn't healthy. (P = Tiff will play ultimate frisbee, Q = Tiff will play soccer, T = Tiff is healthy.)",
+     "steps": [
+      "\"Exactly on the condition that\" is a biconditional.",
+      "Left side: \"won't play both\" is a not-both, ∼(P ∧ Q) (the board also writes ∼P ∨ ∼Q).",
+      "Right side: \"isn't healthy\" is ∼T."
+     ],
+     "answer": "∼(P ∧ Q) ↔ ∼T",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "05:29"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "06:01"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "prompt": "Although one being happy is necessary for being satisfied, only if one being satisfied is sufficient for happiness is it the case that for one to be happy it is necessary to be healthy. (S = one is happy, T = one is satisfied, W = one is healthy.)",
+     "steps": [
+      "\"Although\" with its comma makes the conjunction main.",
+      "First part: happy is necessary for satisfied, so happiness goes in the consequent: T → S.",
+      "Second part: \"only if A is it the case that B\", where A is \"satisfied is sufficient for happiness\" (T → S) and B is \"for one to be happy it is necessary to be healthy\" (S → W). Without \"only\" it would be A → B; \"only if\" swaps the sides: B → A, that is (S → W) → (T → S)."
+     ],
+     "answer": "(T → S) ∧ ((S → W) → (T → S))",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "LoPBhlhlARc",
+       "t": "06:34"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "07:05"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "07:38"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "08:14"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "08:50"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "09:22"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "09:54"
+      },
+      {
+       "v": "LoPBhlhlARc",
+       "t": "10:26"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3-s19",
+   "heading": "Why truth tables are not enough",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "\"If not one then the other\" is logically equivalent to \"or\", as shown earlier by a truth table. But proving the equivalence of every new-looking pair of sentences by a new truth table is impractical in practice, and the table explodes in size as letters are added. This limitation, the problem of logical equivalence, is what motivates a purely syntactic system of rules that preserve truth: derivations, the next unit.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "01:39"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "02:11"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "02:45"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "03:18"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "formulas": [
+      "(∼P → Q) ↔ (P ∨ Q)",
+      "(∼(X ∧ Y) → Q) ↔ ((X ∧ Y) ∨ Q)",
+      "(∼(X ∧ Y ∧ Z) → Q ∨ R) ↔ ((X ∧ Y ∧ Z) ∨ (Q ∨ R))"
+     ],
+     "caption": "The slide's three equivalences. The slide prints \"Truth-table\" under the first and under the second. The third is marked \"Uh oh...\" and has no completed demonstration: it illustrates how the table keeps growing.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "01:39"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "02:11"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "02:45"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "App note: all three formulas are true on every assignment, and the second and third are instances of the same equivalence as the first. The lecturer proposes a fresh truth table for each as the method whose cost grows; a fresh table for each instance is the method being illustrated, not a logical necessity.",
+     "source": "app",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "02:11"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Almost every statement we read or say can be understood in terms of logical connectives, in any natural language. \"Almost\" because the system so far cannot yet handle, for instance, restrictive clauses.",
+     "source": "lecture",
+     "certainty": "clear",
+     "cite": [
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "00:34"
+      },
+      {
+       "v": "SCTZzIg7tk0",
+       "t": "01:07"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "u3-c1",
+   "front": "What do the letters P to Z stand for in symbolization?",
+   "back": "Atomic statements: each letter stands for one whole statement that is true or false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "00:03"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-c2",
+   "front": "What is an abbreviation scheme?",
+   "back": "A list telling you which letter stands for which statement. The statements are the ones expressed within the sentence you translate.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:00"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "06:07"
+    }
+   ]
+  },
+  {
+   "id": "u3-c3",
+   "front": "Why is \"P = fries\" a bad abbreviation?",
+   "back": "\"Fries\" is not a statement; it has no truth value. Use a whole statement such as \"you can have fries\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:00"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-c4",
+   "front": "What are the two sides of a conditional called?",
+   "back": "The front is the antecedent and the back is the consequent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "03:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-c5",
+   "front": "What are the two parts of a conjunction and of a disjunction called?",
+   "back": "Left conjunct and right conjunct; left disjunct and right disjunct.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "02:49"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "03:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-c6",
+   "front": "Which connective is unary?",
+   "back": "Negation: it modifies a single statement. The other four are binary.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "01:43"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "02:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-c7",
+   "front": "What is the first step with a long sentence?",
+   "back": "Find the main connective, using punctuation (commas, semicolons) and opening connective words.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "06:39"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "07:13"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "08:49"
+    },
+    {
+     "v": "JQMmfGokL5g",
+     "t": "05:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-c8",
+   "front": "What should you check at the end of a symbolization?",
+   "back": "That the main connective of your answer is the one you found in the English.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "12:48"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "13:21"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-c9",
+   "front": "In \"If Sina is not on time, then she will miss the meeting\" (R = Sina is on time, T = Sina will miss the meeting), what is the answer?",
+   "back": "∼R → T. The answer ∼(R → T) is wrong because the negation modifies only \"on time\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:01"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-c10",
+   "front": "Official versus informal notation: which may you use?",
+   "back": "Either. Official: a pair of brackets around every binary connective. Informal: read by the hierarchy of connectives and the rightmost rule.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "00:37"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "06:39"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-c11",
+   "front": "Name stylistic variants of conjunction.",
+   "back": "But, moreover, although, even though, however, despite the fact that, in addition to, as well as, also; also \"notwithstanding the fact that\" (test question).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "01:41"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "01:07"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "u3-c12",
+   "front": "What should you assume about a strange connective word you do not recognize?",
+   "back": "Odds are it is a conjunction; almost all stylistic variants end up being \"and\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "01:41"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "01:07"
+    }
+   ]
+  },
+  {
+   "id": "u3-c13",
+   "front": "How does \"Although X, Y\" symbolize?",
+   "back": "X ∧ Y. \"Although\" is a variant of \"and\", and the comma is the main break.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "01:05"
+    },
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "01:37"
+    }
+   ]
+  },
+  {
+   "id": "u3-c14",
+   "front": "Which stylistic variants of disjunction are listed on the slide?",
+   "back": "Either/or, on the other hand, else, otherwise, unless. The lecturer says a couple of these are problematic (he singles out either/or and unless).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "02:13"
+    }
+   ]
+  },
+  {
+   "id": "u3-c15",
+   "front": "Is \"or\" inclusive or exclusive in this course?",
+   "back": "Always inclusive. Exclusivity comes from outside knowledge or from explicit wording, not from \"or\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "05:31"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "08:43"
+    }
+   ]
+  },
+  {
+   "id": "u3-c16",
+   "front": "What does \"either\" add to \"either ... or\"?",
+   "back": "Nothing. It is a stylised \"or\", still inclusive.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "05:31"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "06:03"
+    }
+   ]
+  },
+  {
+   "id": "u3-c17",
+   "front": "How do you symbolize \"P unless Q\"?",
+   "back": "As P ∨ Q (the preferred form), or ∼P → Q, or ∼Q → P.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "10:30"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "01:09"
+    }
+   ]
+  },
+  {
+   "id": "u3-c18",
+   "front": "What does \"unless\" rule out?",
+   "back": "Only the case where both sides are false: it allows P and Q, P and ∼Q, and ∼P and Q, and forbids ∼P and ∼Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "09:57"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "10:30"
+    }
+   ]
+  },
+  {
+   "id": "u3-c19",
+   "front": "What does a disjunction P ∨ Q mean in terms of a conditional?",
+   "back": "\"If not one, then the other\": P ∨ Q is equivalent to ∼P → Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "12:42"
+    }
+   ]
+  },
+  {
+   "id": "u3-c20",
+   "front": "Does \"someone didn't win\" mean \"they lost\"?",
+   "back": "Not necessarily: opposites are not always negations, since not everything is binary.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "01:08"
+    }
+   ]
+  },
+  {
+   "id": "u3-c21",
+   "front": "Name markers that introduce an antecedent.",
+   "back": "If, assuming that, provided that, in the case that, given, whenever, on the condition; or no word when A causes B (causally prior).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "13:48"
+    }
+   ]
+  },
+  {
+   "id": "u3-c22",
+   "front": "How does \"P if Q\" symbolize?",
+   "back": "Q → P. The antecedent is what \"if\" points to, not what comes first in the English.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "14:53"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "15:25"
+    }
+   ]
+  },
+  {
+   "id": "u3-c23",
+   "front": "How does \"P provided that Q\" symbolize?",
+   "back": "Q → P: \"provided that\" points to Q, so Q is the antecedent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "16:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-c24",
+   "front": "Does the word \"provided\" always introduce the antecedent in the same place?",
+   "back": "No. You must look at what the phrase points to; it can point forward or backward.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "16:33"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "17:07"
+    }
+   ]
+  },
+  {
+   "id": "u3-c25",
+   "front": "Is \"then\" required in an English conditional?",
+   "back": "No. The comma can replace it, and \"do\" can serve as the then-marker in \"only if ... do I ...\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "09:23"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "10:31"
+    }
+   ]
+  },
+  {
+   "id": "u3-c26",
+   "front": "How does \"P is necessary for Q\" symbolize?",
+   "back": "Q → P (if Q then P).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "18:44"
+    }
+   ]
+  },
+  {
+   "id": "u3-c27",
+   "front": "How does \"P is sufficient for Q\" symbolize?",
+   "back": "P → Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-c28",
+   "front": "Which side does a necessary condition introduce, and which does a sufficient condition introduce?",
+   "back": "Necessary introduces the consequent; sufficient introduces the antecedent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-c29",
+   "front": "Toy example for necessary versus sufficient?",
+   "back": "\"Oxygen is necessary for fire\" means if fire then oxygen. \"Sleeping is sufficient for feeling rested\" means if sleep then rested.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "17:41"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "18:44"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-c30",
+   "front": "Is \"is enough for\" necessary or sufficient? And \"is required for\"?",
+   "back": "\"Is enough for\" means sufficient. \"Is required for\" means necessary.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "03:55"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u3-c31",
+   "front": "\"For one to be happy it is necessary to be healthy\": which way does the arrow go?",
+   "back": "Happy → healthy. Do not memorize that necessary puts the front thing at the back; check what the phrase points at.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:22"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-c32",
+   "front": "How do you symbolize \"P and Q are necessary for R\"?",
+   "back": "R → (P ∧ Q): joint necessary conditions go together in the consequent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "05:31"
+    }
+   ]
+  },
+  {
+   "id": "u3-c33",
+   "front": "Where does the negation go in \"not necessary\" or \"not sufficient\"?",
+   "back": "In front of the whole conditional, because it negates the necessity (or sufficiency) relationship itself.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "auPi_iWb9t8",
+     "t": "03:16"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "03:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-c34",
+   "front": "Name phrases that symbolize as a biconditional.",
+   "back": "If and only if, is equivalent to, necessary and sufficient, exactly on the condition that.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "20:57"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "06:01"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "08:19"
+    }
+   ]
+  },
+  {
+   "id": "u3-c35",
+   "front": "Why is \"just in case\" avoided in this course?",
+   "back": "It is ambiguous between a conditional and a biconditional, and the choice depends on background knowledge.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "21:30"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "22:04"
+    }
+   ]
+  },
+  {
+   "id": "u3-c36",
+   "front": "What does \"P if and only if Q\" combine?",
+   "back": "\"P if Q\" (Q → P) and \"P only if Q\" (P → Q); together they give P ↔ Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "04:24"
+    }
+   ]
+  },
+  {
+   "id": "u3-c37",
+   "front": "Method for \"only if\"?",
+   "back": "Symbolize without the word \"only\", then put it back, which swaps antecedent and consequent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "03:51"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:02"
+    }
+   ]
+  },
+  {
+   "id": "u3-c38",
+   "front": "\"Only if I see a puppy then I'm happy\" (P = I see a puppy, Q = I'm happy)?",
+   "back": "Q → P. Plain \"if I see a puppy then I'm happy\" is P → Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "00:37"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u3-c39",
+   "front": "Which case does \"only if P then Q\" forbid?",
+   "back": "The case where Q occurs but P did not.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "02:12"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u3-c40",
+   "front": "Which side does \"only if\" introduce?",
+   "back": "The consequent: \"only if P then Q\" says P is necessary for Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "03:20"
+    }
+   ]
+  },
+  {
+   "id": "u3-c41",
+   "front": "Which other phrases work like \"only if\"?",
+   "back": "\"Only when\" and \"only provided that\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "08:19"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "05:05"
+    }
+   ]
+  },
+  {
+   "id": "u3-c42",
+   "front": "How do you handle an inverted \"Only if X will Y\"?",
+   "back": "Take Y → X: without \"only\" it would be X → Y, and \"only\" swaps the sides.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-c43",
+   "front": "How hard is \"only\"?",
+   "back": "By far the most difficult and important word to master in this unit; practise it.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "11:59"
+    }
+   ]
+  },
+  {
+   "id": "u3-c44",
+   "front": "How do you symbolize \"not both P and Q\"?",
+   "back": "∼(P ∧ Q), or ∼P ∨ ∼Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "06:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-c45",
+   "front": "How do you symbolize \"neither P nor Q\"?",
+   "back": "∼P ∧ ∼Q, or ∼(P ∨ Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "07:38"
+    }
+   ]
+  },
+  {
+   "id": "u3-c46",
+   "front": "What does \"not both\" rule out?",
+   "back": "Exactly one case: the combination case where both are true.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "06:00"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "06:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-c47",
+   "front": "How do you make an exclusive or?",
+   "back": "Say it explicitly: \"P or Q but not both\", \"exactly one of P or Q\", \"only one of P or Q\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "08:43"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-c48",
+   "front": "Three ways to symbolize exclusive or (exactly one of P, Q)?",
+   "back": "(P ∨ Q) ∧ ∼(P ∧ Q); (P ∧ ∼Q) ∨ (Q ∧ ∼P); ∼(P ↔ Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:48"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "10:20"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "11:25"
+    }
+   ]
+  },
+  {
+   "id": "u3-c49",
+   "front": "Why avoid \"one of P or Q\"?",
+   "back": "It is unclear whether both may hold; the lecturer reads it as inclusive. Be explicit instead.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "10:20"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "10:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-c50",
+   "front": "Define logical equivalence.",
+   "back": "Two sentences are logically equivalent iff they have the same truth value for every truth value assignment.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "00:02"
+    }
+   ]
+  },
+  {
+   "id": "u3-c51",
+   "front": "Is every logically equivalent answer acceptable?",
+   "back": "No. The lecturer accepts equivalent answers so long as they still reflect the natural-language sentence; gratuitously padded ones are not accepted. (The app's drills accept any well-formed answer over the scheme's letters that is logically equivalent to the stored answer; they do not check how closely it follows the English.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "01:09"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "01:41"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "02:15"
+    }
+   ]
+  },
+  {
+   "id": "u3-c52",
+   "front": "Which connectives allow swapping sides and regrouping a string?",
+   "back": "↔, ∧ and ∨. The conditional does not, because its order matters.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "02:47"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "03:21"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "03:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-c53",
+   "front": "What is exportation?",
+   "back": "A conjunction in the antecedent can be broken into a series of conditionals: (X ∧ Y) → Z is equivalent to X → (Y → Z), and to Y → (X → Z).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "05:32"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "06:37"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "07:11"
+    }
+   ]
+  },
+  {
+   "id": "u3-c54",
+   "front": "What is the contrapositive of P → Q?",
+   "back": "∼Q → ∼P (also called transposition).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "04:59"
+    }
+   ]
+  },
+  {
+   "id": "u3-c55",
+   "front": "List the symbolization strategies on the slide.",
+   "back": "Identify the main connective; paraphrase; break things up; evaluate the cases; go with your instincts.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u3-c56",
+   "front": "Exactly one of two statements: how to symbolize?",
+   "back": "(P ∧ ∼Q) ∨ (Q ∧ ∼P), or \"at least one but not both\": (P ∨ Q) ∧ ∼(P ∧ Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "01:09"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "01:44"
+    }
+   ]
+  },
+  {
+   "id": "u3-c57",
+   "front": "At most one of two statements?",
+   "back": "∼(P ∧ Q): rule out the case where both are true. Or allow none or exactly one.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "02:50"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "03:23"
+    }
+   ]
+  },
+  {
+   "id": "u3-c58",
+   "front": "At least one of P, Q, R?",
+   "back": "P ∨ Q ∨ R.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "05:02"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "05:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-c59",
+   "front": "All of P, Q, R?",
+   "back": "P ∧ Q ∧ R.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "05:02"
+    }
+   ]
+  },
+  {
+   "id": "u3-c60",
+   "front": "At least two of P, Q, R?",
+   "back": "(P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R). The all-three case is already covered, since ∨ is inclusive.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "06:08"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "06:41"
+    }
+   ]
+  },
+  {
+   "id": "u3-c61",
+   "front": "At least two of P, Q, R by explicit cases: what must you add?",
+   "back": "The all-three case, P ∧ Q ∧ R. Each of the three explicit exactly-two cases contains a negated letter, so when P, Q and R are all true every one of those cases is false.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "07:50"
+    }
+   ]
+  },
+  {
+   "id": "u3-c62",
+   "front": "Exactly one of P, Q, R?",
+   "back": "Three cases joined by ∨, each with the other two letters negated: (P ∧ ∼Q ∧ ∼R) ∨ (Q ∧ ∼P ∧ ∼R) ∨ (R ∧ ∼P ∧ ∼Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "08:24"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "08:57"
+    }
+   ]
+  },
+  {
+   "id": "u3-c63",
+   "front": "Exactly two of P, Q, R?",
+   "back": "\"At least two but not all\": ((P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R)) ∧ ∼(P ∧ Q ∧ R); or three explicit cases each with the third letter negated.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "10:37"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "11:11"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-c64",
+   "front": "At most one of P, Q, R?",
+   "back": "Not at least two; or none ∨ exactly one.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "12:17"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "12:49"
+    }
+   ]
+  },
+  {
+   "id": "u3-c65",
+   "front": "At most two of P, Q, R?",
+   "back": "∼(P ∧ Q ∧ R): only the all-three case is ruled out.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "13:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-c66",
+   "front": "In symbol-to-English translation, what does ∼(at least two of P, Q, R) say?",
+   "back": "At most one of P, Q, R.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "16:07"
+    }
+   ]
+  },
+  {
+   "id": "u3-c67",
+   "front": "When is a sentence ambiguous in this course?",
+   "back": "When at least two logical connectives could be the main connective, whether in the whole sentence or within one of its clauses; typically from missing punctuation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "00:35"
+    },
+    {
+     "v": "JQMmfGokL5g",
+     "t": "05:36"
+    }
+   ]
+  },
+  {
+   "id": "u3-c68",
+   "front": "Convention: \"not both P and Q\" versus \"not P and Q\"?",
+   "back": "\"Not both P and Q\" has the negation as main connective; in \"not P and Q\" the not attaches to P only.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "04:28"
+    }
+   ]
+  },
+  {
+   "id": "u3-c69",
+   "front": "What does a semicolon indicate?",
+   "back": "In the lecturer's examples (\"P or Q; but X or Y.\"), the dominant (main) connective, normally a conjunction. It dominates other commas in the sentence.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "05:00"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "04:27"
+    }
+   ]
+  },
+  {
+   "id": "u3-c70",
+   "front": "Comma plus \"but\" or comma plus \"however\"?",
+   "back": "Conjunction as the main connective.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "00:36"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "00:01"
+    }
+   ]
+  },
+  {
+   "id": "u3-c71",
+   "front": "Restrictive versus non-restrictive clause?",
+   "back": "Restrictive (\"that\"): claim about a subset of the group. Non-restrictive (\", which ...,\"): an extra claim about the whole group.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "06:43"
+    },
+    {
+     "v": "JQMmfGokL5g",
+     "t": "08:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-c72",
+   "front": "How do you symbolize a non-restrictive clause?",
+   "back": "Take it out, symbolize it separately, and join it to the rest with ∧.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "08:54"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "04:58"
+    }
+   ]
+  },
+  {
+   "id": "u3-c73",
+   "front": "How do you spot a non-restrictive clause?",
+   "back": "Commas around which, who, whom or whose.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "10:32"
+    }
+   ]
+  },
+  {
+   "id": "u3-c74",
+   "front": "What does \"in that case\" refer to?",
+   "back": "The last relevant case or condition clause stated in the English before it, not the symbolization you have started.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "14:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-c75",
+   "front": "\"The former\" and \"the latter\"?",
+   "back": "The first and the last thing mentioned in the English. In the grad-school example, \"the former\" is \"can go to grad school\" (the lecturer's words), not the negated form.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "12:08"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "06:36"
+    }
+   ]
+  },
+  {
+   "id": "u3-c76",
+   "front": "Why is the truth-table method limited?",
+   "back": "Building a fresh truth table for every pair that looks equivalent becomes impractical, and tables explode in size as letters are added; the lecturer uses this to motivate derivations (Unit 4).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "SCTZzIg7tk0",
+     "t": "02:45"
+    },
+    {
+     "v": "SCTZzIg7tk0",
+     "t": "03:18"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "u3-q1",
+   "type": "tf",
+   "prompt": "In an abbreviation scheme, the letter P may stand for the noun \"fries\".",
+   "answer": false,
+   "explain": "A letter must stand for a statement, something true or false. \"Fries\" has no truth value; \"you can have fries\" does.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:00"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "05:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-q2",
+   "type": "mc",
+   "prompt": "If Sina is not on time, then she will miss the meeting. (R = Sina is on time, T = Sina will miss the meeting.) Which symbolization is correct?",
+   "options": [
+    "∼(R → T)",
+    "∼R → T",
+    "R → ∼T",
+    "∼R ∧ T"
+   ],
+   "answer": 1,
+   "explain": "The comma and the if-then make the conditional main; the \"not\" modifies only \"Sina is on time\". The answer ∼(R → T) puts the negation over the whole conditional, which the lecturer calls not a good solution.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "09:27"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:01"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-q3",
+   "type": "mc",
+   "prompt": "In \"Ava likes cheese, and crackers or bread\", which connective is the main connective?",
+   "options": [
+    "The disjunction",
+    "A negation",
+    "The conjunction",
+    "A conditional"
+   ],
+   "answer": 2,
+   "explain": "The comma is paired with the \"and\", so the conjunction is the main connective; moving the comma to after \"crackers\" would make the \"or\" main.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "07:44"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "08:18"
+    }
+   ]
+  },
+  {
+   "id": "u3-q4",
+   "type": "tf",
+   "prompt": "In this course the disjunction (\"or\") is always inclusive.",
+   "answer": true,
+   "explain": "Exclusivity comes from outside knowledge or explicit wording, not from the logic of \"or\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "05:31"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "08:43"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-q5",
+   "type": "tf",
+   "prompt": "\"Either P or Q\" must be symbolized as an exclusive or.",
+   "answer": false,
+   "explain": "\"Either\" makes no difference: it is a stylised \"or\" and is still inclusive.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "06:03"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "06:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-q6",
+   "type": "mc",
+   "prompt": "Which symbolization does the lecturer say \"unless\" just means?",
+   "options": [
+    "P ∨ Q",
+    "P ∧ Q",
+    "∼P ∧ ∼Q",
+    "P ↔ Q"
+   ],
+   "answer": 0,
+   "explain": "\"Unless\" is a rhetorical device: logically it just means \"or\", so P unless Q is P ∨ Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "07:11"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "12:09"
+    }
+   ]
+  },
+  {
+   "id": "u3-q7",
+   "type": "tf",
+   "prompt": "\"P unless Q\" can be symbolized as ∼P → Q.",
+   "answer": true,
+   "explain": "The three equivalent forms given are ∼P → Q, ∼Q → P and P ∨ Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "10:30"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "01:04"
+    }
+   ]
+  },
+  {
+   "id": "u3-q8",
+   "type": "mc",
+   "prompt": "How does \"P if Q\" symbolize?",
+   "options": [
+    "P → Q",
+    "P ↔ Q",
+    "P ∧ Q",
+    "Q → P"
+   ],
+   "answer": 3,
+   "explain": "The order of introduction can be swapped in English: \"P if Q\" means Q → P.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "14:53"
+    }
+   ]
+  },
+  {
+   "id": "u3-q9",
+   "type": "tf",
+   "prompt": "\"P provided that Q\" symbolizes as P → Q.",
+   "answer": false,
+   "explain": "\"Provided that\" points at Q, so Q is the antecedent: Q → P.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "16:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-q10",
+   "type": "mc",
+   "prompt": "\"P is necessary for Q\" symbolizes as which of these?",
+   "options": [
+    "P → Q",
+    "P ∧ Q",
+    "Q → P",
+    "Q ∨ P"
+   ],
+   "answer": 2,
+   "explain": "A necessary condition introduces the consequent: if Q then P. Oxygen is necessary for fire means if fire then oxygen.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "18:44"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-q11",
+   "type": "mc",
+   "prompt": "\"P is sufficient for Q\" symbolizes as which of these?",
+   "options": [
+    "P → Q",
+    "Q → P",
+    "∼P ∨ ∼Q",
+    "P ↔ Q"
+   ],
+   "answer": 0,
+   "explain": "A sufficient condition introduces the antecedent: if P then Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:16"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-q12",
+   "type": "mc",
+   "prompt": "Let P = one is happy and Q = one is healthy. \"For one to be happy it is necessary to be healthy\" is",
+   "options": [
+    "Q → P",
+    "P → Q",
+    "P ↔ Q",
+    "P ∧ Q"
+   ],
+   "answer": 1,
+   "explain": "The necessary condition is healthiness, so it goes in the consequent: P → Q. The lecturer warns that the front thing does not always go to the back; look at what the phrase points at.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:22"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-q13",
+   "type": "mc",
+   "prompt": "Let P = I see a puppy and Q = I'm happy. \"Only if I see a puppy am I happy\" symbolizes as",
+   "options": [
+    "P → Q",
+    "P ↔ Q",
+    "P ∧ Q",
+    "Q → P"
+   ],
+   "answer": 3,
+   "explain": "\"Only if\" swaps the sides of \"if I see a puppy then I'm happy\" (P → Q), giving Q → P.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "00:37"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u3-q14",
+   "type": "tf",
+   "prompt": "For conditional phrases such as \"only if\", \"only when\" and \"only provided that\", the method is to symbolize as if \"only\" were absent and then swap the antecedent and the consequent.",
+   "answer": true,
+   "explain": "That is the method the lecturer uses repeatedly. It is not a rule about the bare word \"only\": \"only one of P or Q\" is a different use, a way of stating exclusive or.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "03:51"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:02"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:35"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "08:19"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "04:30"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "05:05"
+    }
+   ]
+  },
+  {
+   "id": "u3-q15",
+   "type": "mc",
+   "prompt": "Let Y = Sam shows up and Z = it is raining. \"Sam only shows up if it isn't raining out\" is",
+   "options": [
+    "∼Z → Y",
+    "Z → Y",
+    "Y → ∼Z",
+    "Y ∧ ∼Z"
+   ],
+   "answer": 2,
+   "explain": "Without \"only\": it isn't raining then Sam shows up, ∼Z → Y. With \"only\" the sides swap: Y → ∼Z.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "02:12"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u3-q16",
+   "type": "tf",
+   "prompt": "\"Only when\" and \"only provided that\" work like \"only if\".",
+   "answer": true,
+   "explain": "The lecturer treats \"only when\" and \"only provided that\" as the same as \"only if\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "08:19"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "05:05"
+    }
+   ]
+  },
+  {
+   "id": "u3-q17",
+   "type": "tf",
+   "prompt": "\"Necessary and sufficient\" together symbolize as a biconditional.",
+   "answer": true,
+   "explain": "Necessary and sufficient together give the biconditional.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "02:10"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "20:57"
+    }
+   ]
+  },
+  {
+   "id": "u3-q18",
+   "type": "tf",
+   "prompt": "The phrase \"just in case\" is used on tests in this course to mean a biconditional.",
+   "answer": false,
+   "explain": "The lecturer says he will never use it, because it is ambiguous between a conditional and a biconditional.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "21:30"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "22:04"
+    }
+   ]
+  },
+  {
+   "id": "u3-q19",
+   "type": "mc",
+   "prompt": "Which symbolizes \"not both P and Q\"?",
+   "options": [
+    "∼P ∧ ∼Q",
+    "∼(P ∧ Q)",
+    "∼(P ∨ Q)",
+    "P ∧ ∼Q"
+   ],
+   "answer": 1,
+   "explain": "\"Not both\" rules out only the combination case: ∼(P ∧ Q), or equivalently ∼P ∨ ∼Q.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "06:33"
+    }
+   ]
+  },
+  {
+   "id": "u3-q20",
+   "type": "mc",
+   "prompt": "Which symbolizes \"neither P nor Q\"?",
+   "options": [
+    "∼P ∧ ∼Q",
+    "∼P ∨ ∼Q",
+    "∼(P ∧ Q)",
+    "P ∨ Q"
+   ],
+   "answer": 0,
+   "explain": "\"Neither\" means not P and not Q, or the negation of the disjunction.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "07:38"
+    }
+   ]
+  },
+  {
+   "id": "u3-q21",
+   "type": "tf",
+   "prompt": "\"You can fly to Montreal or Ottawa\" is symbolized in this course as P ∨ Q, even though you cannot be in both places at once.",
+   "answer": true,
+   "explain": "\"Or\" is always inclusive; to be exclusive the English must say so, for example \"but not both\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "08:43"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    }
+   ]
+  },
+  {
+   "id": "u3-q22",
+   "type": "mc",
+   "prompt": "Which symbolizes \"exactly one of P and Q\"?",
+   "options": [
+    "P ∨ Q",
+    "P ∧ Q",
+    "(P ∨ Q) ∧ ∼(P ∧ Q)",
+    "∼(P ∨ Q)"
+   ],
+   "answer": 2,
+   "explain": "Exactly one means one or the other but not both: (P ∨ Q) ∧ ∼(P ∧ Q). Equivalently the two explicit cases, or ∼(P ↔ Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:48"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-q23",
+   "type": "tf",
+   "prompt": "\"One of P or Q\" is a clear way to state an exclusive or.",
+   "answer": false,
+   "explain": "It is unclear whether the joint case is allowed (the lecturer reads it as inclusive), so be explicit.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "10:20"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "10:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-q24",
+   "type": "mc",
+   "prompt": "Which symbolizes \"at most one of P and Q\"?",
+   "options": [
+    "P ∨ Q",
+    "∼(P ∧ Q)",
+    "∼P ∧ ∼Q",
+    "P ∧ Q"
+   ],
+   "answer": 1,
+   "explain": "At most one rules out only the case where both are true: ∼(P ∧ Q).",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "02:50"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "03:23"
+    }
+   ]
+  },
+  {
+   "id": "u3-q25",
+   "type": "mc",
+   "prompt": "Which symbolizes \"at most two of P, Q and R\"?",
+   "options": [
+    "P ∧ Q ∧ R",
+    "∼(P ∨ Q ∨ R)",
+    "(P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R)",
+    "∼(P ∧ Q ∧ R)"
+   ],
+   "answer": 3,
+   "explain": "Only the case where all three are true is ruled out, so put a negation in front of P ∧ Q ∧ R.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "12:49"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "13:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-q26",
+   "type": "mc",
+   "prompt": "Which symbolizes \"exactly two of P, Q and R\"?",
+   "options": [
+    "((P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R)) ∧ ∼(P ∧ Q ∧ R)",
+    "P ∨ Q ∨ R",
+    "∼(P ∧ Q ∧ R)",
+    "P ∧ Q ∧ R"
+   ],
+   "answer": 0,
+   "explain": "Exactly two is \"at least two but not all\": the \"but\" is a conjunction, \"all\" is P ∧ Q ∧ R and \"not\" is the negation.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "10:37"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "11:11"
+    }
+   ]
+  },
+  {
+   "id": "u3-q27",
+   "type": "tf",
+   "prompt": "If \"at least two of P, Q, R\" is written as explicit cases such as (P ∧ Q ∧ ∼R) ∨ (P ∧ R ∧ ∼Q) ∨ (Q ∧ R ∧ ∼P), you must also add the all-three case.",
+   "answer": true,
+   "explain": "Each of the three explicit cases listed contains a negated letter, so when P, Q and R are all true every one of those cases is false. The all-three case P ∧ Q ∧ R therefore has to be added.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "07:50"
+    }
+   ]
+  },
+  {
+   "id": "u3-q28",
+   "type": "mc",
+   "prompt": "Let W = Lee wins and P = Lee practises. \"Practising is not necessary for winning\" is",
+   "options": [
+    "∼(W → P)",
+    "∼W → P",
+    "W → ∼P",
+    "P → ∼W"
+   ],
+   "answer": 0,
+   "explain": "Necessary: W → P. The \"not\" modifies the necessity relationship itself, so the negation goes in front of the whole conditional.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "auPi_iWb9t8",
+     "t": "02:44"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "03:16"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "03:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-q29",
+   "type": "tf",
+   "prompt": "Under the lecturer's test policy, a logically equivalent answer is always acceptable, even one padded with extra repeated pieces so that it no longer reflects the natural-language sentence.",
+   "answer": false,
+   "explain": "The lecturer accepts equivalent answers so long as they still reflect the natural-language sentence; gratuitously padded ones are not accepted. The app's drills accept any well-formed answer, using only the scheme's letters, that is logically equivalent to the stored answer; they do not check how closely it follows the English.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "01:41"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "02:15"
+    }
+   ]
+  },
+  {
+   "id": "u3-q30",
+   "type": "tf",
+   "prompt": "Exportation lets (X ∧ Y) → Z be restated as X → (Y → Z).",
+   "answer": true,
+   "explain": "A conjunction in the antecedent can be broken up into a series of conditionals.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "05:32"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "06:37"
+    }
+   ]
+  },
+  {
+   "id": "u3-q31",
+   "type": "tf",
+   "prompt": "In the lecture's compound sentences such as \"P or Q; but X or Y.\", the semicolon marks the main connective, which is a conjunction.",
+   "answer": true,
+   "explain": "In the lecture's examples (\"P or Q; but X or Y.\" and \"P, Q, or R; however, if X then Y and Z.\") the semicolon marks the dominant connective, normally a conjunction, and it dominates other commas.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "05:00"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "04:27"
+    }
+   ]
+  },
+  {
+   "id": "u3-q32",
+   "type": "tf",
+   "prompt": "A non-restrictive clause (\", which ...,\") is symbolized by a conjunction with the rest of the sentence.",
+   "answer": true,
+   "explain": "It makes an additional claim about the main group, and an additional claim is joined with ∧.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "08:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-q33",
+   "type": "mc",
+   "prompt": "Under the lecture's convention for reference words, in \"I'll feel better if I take a nap, and in that case I'll go for a walk\", \"in that case\" refers to",
+   "options": [
+    "I feel better",
+    "I'll feel better if I take a nap, taken as a whole",
+    "I take a nap",
+    "I go for a walk"
+   ],
+   "answer": 2,
+   "explain": "The lecture's convention: \"in that case\" refers to the last case or condition clause stated in the English before it, which is \"I take a nap\". (Without that convention it could be read as referring to feeling better; the question asks for the lecture's convention.)",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "14:22"
+    },
+    {
+     "v": "JQMmfGokL5g",
+     "t": "13:50"
+    }
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "u3-d1",
+   "english": "Either determinism is true or I am free.",
+   "scheme": {
+    "U": "determinism is true",
+    "V": "I am free"
+   },
+   "answer": "U ∨ V",
+   "explain": "\"Either ... or\" is just a stylised \"or\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "00:34"
+    }
+   ]
+  },
+  {
+   "id": "u3-d2",
+   "english": "Although God exists, determinism is true.",
+   "scheme": {
+    "Q": "God exists",
+    "U": "determinism is true"
+   },
+   "answer": "Q ∧ U",
+   "explain": "\"Although\" is a stylistic variant of \"and\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "01:05"
+    },
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "01:37"
+    }
+   ]
+  },
+  {
+   "id": "u3-d3",
+   "english": "If Sina is not on time, then she will miss the meeting.",
+   "scheme": {
+    "R": "Sina is on time",
+    "T": "Sina will miss the meeting"
+   },
+   "answer": "∼R → T",
+   "explain": "The comma pairs with the if-then, which is main. The \"not\" modifies only \"Sina is on time\".",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "09:27"
+    },
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "10:01"
+    }
+   ]
+  },
+  {
+   "id": "u3-d4",
+   "english": "Ava likes cheese, and crackers or bread.",
+   "scheme": {
+    "P": "Ava likes cheese",
+    "Q": "Ava likes crackers",
+    "R": "Ava likes bread"
+   },
+   "answer": "P ∧ (Q ∨ R)",
+   "explain": "The comma is paired with the \"and\", so the conjunction is main.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "07:44"
+    }
+   ]
+  },
+  {
+   "id": "u3-d5",
+   "english": "Ava likes cheese and crackers, or bread.",
+   "scheme": {
+    "P": "Ava likes cheese",
+    "Q": "Ava likes crackers",
+    "R": "Ava likes bread"
+   },
+   "answer": "(P ∧ Q) ∨ R",
+   "explain": "The comma now sits at the \"or\", so the disjunction is main and the conjunction is inside the left disjunct.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "aKS7uJIdmtQ",
+     "t": "08:18"
+    }
+   ]
+  },
+  {
+   "id": "u3-d6",
+   "english": "The picnic is held if the weather is fine.",
+   "scheme": {
+    "P": "the picnic is held",
+    "Q": "the weather is fine"
+   },
+   "answer": "Q → P",
+   "explain": "\"P if Q\" is Q → P: \"if\" points at the weather.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "14:53"
+    }
+   ]
+  },
+  {
+   "id": "u3-d7",
+   "english": "Assuming that it rains, the match is cancelled.",
+   "scheme": {
+    "R": "it rains",
+    "S": "the match is cancelled"
+   },
+   "answer": "R → S",
+   "explain": "\"Assuming that\" introduces the antecedent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "13:48"
+    }
+   ]
+  },
+  {
+   "id": "u3-d8",
+   "english": "The package will arrive on time provided that the courier leaves today.",
+   "scheme": {
+    "P": "the package arrives on time",
+    "Q": "the courier leaves today"
+   },
+   "answer": "Q → P",
+   "explain": "\"Provided that\" points at the courier leaving, which is the antecedent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "16:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-d9",
+   "english": "Mia's having a ticket is necessary for Mia to enter the concert.",
+   "scheme": {
+    "P": "Mia has a ticket",
+    "Q": "Mia enters the concert"
+   },
+   "answer": "Q → P",
+   "explain": "A necessary condition goes in the consequent: if she enters, she has a ticket.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "17:41"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "18:44"
+    }
+   ]
+  },
+  {
+   "id": "u3-d10",
+   "english": "Sam's passing the final is sufficient for Sam to pass the course.",
+   "scheme": {
+    "P": "Sam passes the final",
+    "Q": "Sam passes the course"
+   },
+   "answer": "P → Q",
+   "explain": "A sufficient condition goes in the antecedent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:16"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "19:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-d11",
+   "english": "For Ana to be happy it is necessary that she be healthy.",
+   "scheme": {
+    "P": "Ana is happy",
+    "Q": "Ana is healthy"
+   },
+   "answer": "P → Q",
+   "explain": "The necessary condition is the healthiness, so it is the consequent. Check what the phrase points at.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:22"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "09:54"
+    }
+   ]
+  },
+  {
+   "id": "u3-d12",
+   "english": "Only if I see a puppy am I happy.",
+   "scheme": {
+    "P": "I see a puppy",
+    "Q": "I am happy"
+   },
+   "answer": "Q → P",
+   "explain": "Without \"only\" it is P → Q; \"only\" swaps the sides.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "00:37"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "02:47"
+    }
+   ]
+  },
+  {
+   "id": "u3-d13",
+   "english": "Belinda falls only when she is drunk.",
+   "scheme": {
+    "S": "Belinda falls",
+    "T": "Belinda is drunk"
+   },
+   "answer": "S → T",
+   "explain": "\"Only when\" is like \"only if\": without \"only\" it is T → S, and \"only\" swaps the sides.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "08:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-d14",
+   "english": "Only if it is sunny will the picnic be held.",
+   "scheme": {
+    "R": "it is sunny",
+    "S": "the picnic is held"
+   },
+   "answer": "S → R",
+   "explain": "Without \"only\": if it is sunny then the picnic is held (R → S). \"Only\" swaps the sides.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:16"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "03:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-d15",
+   "english": "Maya wins the prize if and only if she finishes the race.",
+   "scheme": {
+    "P": "Maya wins the prize",
+    "Q": "Maya finishes the race"
+   },
+   "answer": "P ↔ Q",
+   "explain": "\"If and only if\" is the biconditional.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "04:24"
+    }
+   ]
+  },
+  {
+   "id": "u3-d16",
+   "english": "God's existence is a necessary and sufficient condition for the existence of angels.",
+   "scheme": {
+    "Q": "God exists",
+    "R": "angels exist"
+   },
+   "answer": "Q ↔ R",
+   "explain": "Necessary and sufficient together give the biconditional.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "02:10"
+    },
+    {
+     "v": "WJ9ih54ia2I",
+     "t": "02:46"
+    }
+   ]
+  },
+  {
+   "id": "u3-d17",
+   "english": "They will die unless we operate.",
+   "scheme": {
+    "P": "we operate",
+    "Q": "they die"
+   },
+   "answer": "P ∨ Q",
+   "explain": "\"Unless\" is a disjunction. Equivalent forms ∼P → Q and ∼Q → P are also accepted.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "07:11"
+    },
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "10:30"
+    }
+   ]
+  },
+  {
+   "id": "u3-d18",
+   "english": "Sam will not come to the party unless Tia comes.",
+   "scheme": {
+    "S": "Sam comes to the party",
+    "T": "Tia comes to the party"
+   },
+   "answer": "∼S ∨ T",
+   "explain": "\"Sam will not come\" is ∼S; \"unless\" joins it to T with a disjunction.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "ULnySRIpL3Q",
+     "t": "10:30"
+    },
+    {
+     "v": "LoPBhlhlARc",
+     "t": "01:04"
+    }
+   ]
+  },
+  {
+   "id": "u3-d19",
+   "english": "Lena does not buy both a coat and a hat.",
+   "scheme": {
+    "P": "Lena buys a coat",
+    "Q": "Lena buys a hat"
+   },
+   "answer": "∼(P ∧ Q)",
+   "explain": "\"Not both\" is the negation of the conjunction (or ∼P ∨ ∼Q).",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "06:33"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-d20",
+   "english": "Neither Max nor Josh came to the party.",
+   "scheme": {
+    "P": "Max came to the party",
+    "Q": "Josh came to the party"
+   },
+   "answer": "∼(P ∨ Q)",
+   "explain": "\"Neither ... nor\" is ∼(P ∨ Q) or ∼P ∧ ∼Q.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "07:38"
+    }
+   ]
+  },
+  {
+   "id": "u3-d21",
+   "english": "Exactly one of Tyson and Chandler likes cheese.",
+   "scheme": {
+    "P": "Tyson likes cheese",
+    "Q": "Chandler likes cheese"
+   },
+   "answer": "(P ∨ Q) ∧ ∼(P ∧ Q)",
+   "explain": "One or the other but not both; the explicit cases or ∼(P ↔ Q) are equivalent.",
+   "source": "lecture",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "00:00"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "00:33"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "11:25"
+    }
+   ]
+  },
+  {
+   "id": "u3-d22",
+   "english": "You'll fly to exactly one of Montreal and Ottawa on this trip.",
+   "scheme": {
+    "P": "you'll fly to Montreal on this trip",
+    "Q": "you'll fly to Ottawa on this trip"
+   },
+   "answer": "(P ∨ Q) ∧ ∼(P ∧ Q)",
+   "explain": "\"Exactly one\" means one or the other but not both: P ∨ Q together with ∼(P ∧ Q).",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:16"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "09:48"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "00:00"
+    }
+   ]
+  },
+  {
+   "id": "u3-d23",
+   "english": "Lee's practising is not necessary for Lee to win.",
+   "scheme": {
+    "P": "Lee practises",
+    "Q": "Lee wins"
+   },
+   "answer": "∼(Q → P)",
+   "explain": "Necessary: Q → P. The negation goes in front of the whole conditional.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "auPi_iWb9t8",
+     "t": "02:44"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "03:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-d24",
+   "english": "My being rested and alert is sufficient for my passing the test.",
+   "scheme": {
+    "X": "I am rested",
+    "Y": "I am alert",
+    "Z": "I pass the test"
+   },
+   "answer": "(X ∧ Y) → Z",
+   "explain": "The sufficient condition is the antecedent. By exportation X → (Y → Z) is equivalent and is also accepted.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "05:32"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "06:06"
+    }
+   ]
+  },
+  {
+   "id": "u3-d25",
+   "english": "Even though Rosie likes coffee, she will order tea only if she is on vacation.",
+   "scheme": {
+    "P": "Rosie likes coffee",
+    "Q": "Rosie orders tea",
+    "R": "Rosie is on vacation"
+   },
+   "answer": "P ∧ (Q → R)",
+   "explain": "\"Even though\" with the comma makes the conjunction main. In the second clause \"only if\" swaps the sides.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "LoPBhlhlARc",
+     "t": "00:33"
+    },
+    {
+     "v": "T7J2d16Fjm0",
+     "t": "03:51"
+    }
+   ]
+  },
+  {
+   "id": "u3-d26",
+   "english": "For Don to get the job it is sufficient that he gets an interview, however he won't get an interview.",
+   "scheme": {
+    "P": "Don gets an interview",
+    "Q": "Don gets the job"
+   },
+   "answer": "(P → Q) ∧ ∼P",
+   "explain": "App exercise based on the board problem (the board shows ( P → Q and the rest is given in the narration). \"However\" is a conjunction and the comma marks it as main, so the conjunction is main. \"Sufficient\" introduces the antecedent: the interview is sufficient for the job, so P → Q. The second part is ∼P.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "60QPd5TSqvg",
+     "t": "00:36"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "01:09"
+    }
+   ]
+  },
+  {
+   "id": "u3-d27",
+   "english": "If you don't know the chef, you can dine at Alo if and only if you make a reservation.",
+   "scheme": {
+    "S": "you can dine at Alo",
+    "T": "you make a reservation",
+    "W": "you know the chef"
+   },
+   "answer": "∼W → (S ↔ T)",
+   "explain": "The condition is \"you don't know the chef\", ∼W, and the consequent is the biconditional S ↔ T. This is the \"if not one then the other\" form for \"unless\". The equivalent disjunction form (S ↔ T) ∨ W is also accepted.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "03:21"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "03:53"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "04:26"
+    }
+   ]
+  },
+  {
+   "id": "u3-d28",
+   "english": "Tonight, at most one of the Raptors and the Leafs will win.",
+   "scheme": {
+    "P": "the Raptors will win tonight",
+    "Q": "the Leafs will win tonight"
+   },
+   "answer": "∼(P ∧ Q)",
+   "explain": "At most one rules out only the case where both win.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "02:50"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "03:23"
+    }
+   ]
+  },
+  {
+   "id": "u3-d29",
+   "english": "At least two of Ann, Bob and Cy passed.",
+   "scheme": {
+    "P": "Ann passed",
+    "Q": "Bob passed",
+    "R": "Cy passed"
+   },
+   "answer": "(P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R)",
+   "explain": "List the pairs with ∨. The all-three case is already covered because ∨ is inclusive.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "06:08"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "06:41"
+    }
+   ]
+  },
+  {
+   "id": "u3-d30",
+   "english": "Exactly one of Ann, Bob and Cy passed.",
+   "scheme": {
+    "P": "Ann passed",
+    "Q": "Bob passed",
+    "R": "Cy passed"
+   },
+   "answer": "(P ∧ ∼Q ∧ ∼R) ∨ (Q ∧ ∼P ∧ ∼R) ∨ (R ∧ ∼P ∧ ∼Q)",
+   "explain": "Three cases, each with the other two letters negated.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "08:24"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "08:57"
+    }
+   ]
+  },
+  {
+   "id": "u3-d31",
+   "english": "Exactly two of Ann, Bob and Cy passed.",
+   "scheme": {
+    "P": "Ann passed",
+    "Q": "Bob passed",
+    "R": "Cy passed"
+   },
+   "answer": "((P ∧ Q) ∨ (P ∧ R) ∨ (Q ∧ R)) ∧ ∼(P ∧ Q ∧ R)",
+   "explain": "At least two but not all three. The three explicit cases, each with the third letter negated, are equivalent and also accepted.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "10:37"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "11:11"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-d32",
+   "english": "At most two of Ann, Bob and Cy passed.",
+   "scheme": {
+    "P": "Ann passed",
+    "Q": "Bob passed",
+    "R": "Cy passed"
+   },
+   "answer": "∼(P ∧ Q ∧ R)",
+   "explain": "Only the all-three case is ruled out.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "12:49"
+    },
+    {
+     "v": "lLQrr_lYtA8",
+     "t": "13:22"
+    }
+   ]
+  },
+  {
+   "id": "u3-d33",
+   "english": "Assuming that Ana is neither tired nor hungry, only if she has not had coffee does she bump into things.",
+   "scheme": {
+    "Q": "Ana is tired",
+    "R": "Ana is hungry",
+    "S": "Ana has had coffee",
+    "T": "Ana bumps into things"
+   },
+   "answer": "∼(Q ∨ R) → (T → ∼S)",
+   "explain": "The comma and \"assuming that\" make the conditional main. In the consequent, without \"only\" it is ∼S → T; \"only\" swaps the sides.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "09:23"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "09:57"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "10:31"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:02"
+    },
+    {
+     "v": "Ih_zH2_AWVc",
+     "t": "11:35"
+    }
+   ]
+  },
+  {
+   "id": "u3-d35",
+   "english": "Dogs, which are cuddly, make great pets.",
+   "scheme": {
+    "P": "dogs make great pets",
+    "Q": "dogs are cuddly"
+   },
+   "answer": "P ∧ Q",
+   "explain": "A non-restrictive clause makes an additional claim about the whole group, so it is joined with a conjunction.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "JQMmfGokL5g",
+     "t": "08:54"
+    },
+    {
+     "v": "JQMmfGokL5g",
+     "t": "09:28"
+    }
+   ]
+  },
+  {
+   "id": "u3-d36",
+   "english": "If it is Tuesday, which is required for Shannon to be sad, then Shannon goes to work.",
+   "scheme": {
+    "P": "it is Tuesday",
+    "Q": "Shannon is sad",
+    "R": "Shannon goes to work"
+   },
+   "answer": "(Q → P) ∧ (P → R)",
+   "explain": "The \"which\" clause is taken out and joined by ∧. \"Required for\" means necessary, so Shannon being sad is the antecedent and Tuesday the consequent.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "04:26"
+    },
+    {
+     "v": "1ofC-lxFOO0",
+     "t": "04:58"
+    }
+   ]
+  },
+  {
+   "id": "u3-d37",
+   "english": "Only if Sarah is in charge of hiring will exactly two of Rosie, Martha and Don get an interview.",
+   "scheme": {
+    "X": "Sarah is in charge of hiring",
+    "R": "Rosie gets an interview",
+    "T": "Martha gets an interview",
+    "P": "Don gets an interview"
+   },
+   "answer": "((R ∧ T ∧ ∼P) ∨ (R ∧ P ∧ ∼T) ∨ (T ∧ P ∧ ∼R)) → X",
+   "explain": "App adaptation of the board problem. The board's handwriting labels Don's interview Q, but the slide's own scheme gives P to \"Don gets an interview\" (Q is \"Don gets the job\"); this drill uses P throughout. Without \"only\" it would be X → (exactly two); \"only\" swaps the sides: (exactly two) → X. Exactly two of R, T, P is three explicit cases, each with the third letter negated.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:16"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "02:52"
+    }
+   ]
+  },
+  {
+   "id": "u3-d38",
+   "english": "Although Pam plays either defence, midfield or attack, only if she is the second of these will she score.",
+   "scheme": {
+    "P": "Pam plays defence",
+    "Q": "Pam plays midfield",
+    "R": "Pam plays attack",
+    "S": "Pam scores"
+   },
+   "answer": "(P ∨ Q ∨ R) ∧ (S → Q)",
+   "explain": "\"Although\" with its comma makes the conjunction main. \"Either ... or\" is an inclusive disjunction. \"The second of these\" is midfield, and \"only if\" swaps the sides.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "auPi_iWb9t8",
+     "t": "08:17"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "09:23"
+    },
+    {
+     "v": "auPi_iWb9t8",
+     "t": "09:58"
+    }
+   ]
+  },
+  {
+   "id": "u3-d39",
+   "english": "Rosie will get an interview exactly on the condition that not both Martha and Don get an interview, although Rosie will get the job only provided that Sarah is not the boss.",
+   "scheme": {
+    "R": "Rosie gets an interview",
+    "T": "Martha gets an interview",
+    "P": "Don gets an interview",
+    "S": "Rosie gets the job",
+    "Y": "Sarah is the boss"
+   },
+   "answer": "(R ↔ ∼(T ∧ P)) ∧ (S → ∼Y)",
+   "explain": "App exercise based on the board problem. \"Although\" with its comma makes the conjunction main. Left: biconditional with \"not both\". Right: without \"only\" ∼Y → S; \"only provided that\" swaps the sides. The key has brackets round each conjunct so that the ∧ is main, as the lecturer says (04:30, 05:05); the board's last line has no brackets round S → ∼Y. The slide prints \"Sara\" in this problem and \"Sarah\" in its scheme; the app writes Sarah.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "60QPd5TSqvg",
+     "t": "03:24"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "03:57"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "04:30"
+    },
+    {
+     "v": "60QPd5TSqvg",
+     "t": "05:05"
+    }
+   ]
+  },
+  {
+   "id": "u3-d40",
+   "english": "If exercising is necessary for Ricky to live long, then Ricky lives long only if a miracle occurs.",
+   "scheme": {
+    "P": "Ricky exercises",
+    "Q": "Ricky lives long",
+    "R": "a miracle occurs"
+   },
+   "answer": "(Q → P) → (Q → R)",
+   "explain": "The comma and if-then make the outer conditional main. Antecedent: the necessary condition (exercising) goes in the consequent, Q → P. Consequent: \"only if\" swaps, Q → R.",
+   "source": "app",
+   "certainty": "clear",
+   "cite": [
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "05:31"
+    },
+    {
+     "v": "KGuO3cBFBsw",
+     "t": "06:04"
+    }
+   ]
+  }
+ ]
+}
