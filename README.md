@@ -29,8 +29,8 @@ cd app
 flatpak run local.schoolapps.PHL245
 ```
 
-If the icon check cannot run on your system (`flatpak-validate-icon: Permission denied`), build without the icon:
-`PHL245_ICON=0 ./build.sh install`.
+If flatpak's icon check cannot run on your system (`flatpak-validate-icon: Permission denied`, as on secureblue),
+the build says so and carries on without the app icon. `PHL245_ICON=0 ./build.sh install` skips the icon outright.
 
 Remove: `flatpak uninstall --user local.schoolapps.PHL245` (add `--delete-data` to erase your progress too).
 
